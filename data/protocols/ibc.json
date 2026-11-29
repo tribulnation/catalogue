@@ -22,7 +22,11 @@
       "channel-3": "osmosis"
     },
     "dydx": {
-      "channel-0": "noble"
+      "channel-0": "noble",
+      "channel-62": "injective"
+    },
+    "injective": {
+      "channel-258": "dydx"
     },
     "noble": {
       "channel-1": "osmosis",
