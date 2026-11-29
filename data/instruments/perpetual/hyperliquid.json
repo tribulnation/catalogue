@@ -3358,12 +3358,14 @@
     "base": "direxion-daily-semiconductor-bear-3x",
     "exchange": "xyz",
     "quote": "tether",
-    "settlement": "usd-coin"
+    "settlement": "usd-coin",
+    "url": "https://app.hyperliquid.xyz/trade/xyz:SOXS"
   },
   "xyz:TQQQ": {
     "base": "proshares-ultrapro-qqq",
     "exchange": "xyz",
     "quote": "tether",
-    "settlement": "usd-coin"
+    "settlement": "usd-coin",
+    "url": "https://app.hyperliquid.xyz/trade/xyz:TQQQ"
   }
 }
