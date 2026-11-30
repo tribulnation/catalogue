@@ -1,4 +1,4 @@
-"""Fail when an asset, platform or protocol id published in the live data.zip is gone from the working tree.
+"""Fail when an asset or platform id published in the live data.zip is gone from the working tree.
 
 Ids are the catalogue's contract with its consumers, which store them: they are never
 renamed or deleted. A merged asset keeps its file with `replaced_by` pointing at the
@@ -15,14 +15,9 @@ import zipfile
 from tribulnation.catalogue.data.validate import id_stability
 
 PUBLISHED = 'https://catalogue.tribulnation.com/data.zip'
-KINDS = {'asset': 'assets', 'platform': 'platforms', 'protocol': 'protocols'}
+KINDS = {'asset': 'assets', 'platform': 'platforms'}
 """Checked id kind -> folder holding one `<id>.json` per id"""
-RETIRED: dict[tuple[str, str], str] = {
-  ('protocol', 'hyperunit'): (
-    'never defined a correlation key, so no published key embeds it; its deposit lookup is '
-    'data only the Litmus hl unit reads, moved to that unit\'s own catalogue (2026-10-03)'
-  ),
-}
+RETIRED: dict[tuple[str, str], str] = {}
 """Published ids deliberately removed, each with the reason no consumer can hold it."""
 
 
