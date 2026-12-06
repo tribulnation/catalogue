@@ -3353,5 +3353,40 @@
     "quote": "tether",
     "settlement": "usd-coin",
     "url": "https://app.hyperliquid.xyz/trade/io:INTC"
+  },
+  "xyz:SOXS": {
+    "base": "direxion-daily-semiconductor-bear-3x",
+    "exchange": "xyz",
+    "quote": "tether",
+    "settlement": "usd-coin",
+    "url": "https://app.hyperliquid.xyz/trade/xyz:SOXS"
+  },
+  "xyz:TQQQ": {
+    "base": "proshares-ultrapro-qqq",
+    "exchange": "xyz",
+    "quote": "tether",
+    "settlement": "usd-coin",
+    "url": "https://app.hyperliquid.xyz/trade/xyz:TQQQ"
+  },
+  "io:NVDL": {
+    "base": "graniteshares-2x-long-nvda-daily-etf",
+    "exchange": "io",
+    "quote": "tether",
+    "settlement": "usd-coin",
+    "url": "https://app.hyperliquid.xyz/trade/io:NVDL"
+  },
+  "xyz:SNOW": {
+    "base": "snowflake",
+    "exchange": "xyz",
+    "quote": "tether",
+    "settlement": "usd-coin",
+    "url": "https://app.hyperliquid.xyz/trade/xyz:SNOW"
+  },
+  "io:SOXS": {
+    "base": "direxion-daily-semiconductor-bear-3x",
+    "exchange": "io",
+    "quote": "tether",
+    "settlement": "usd-coin",
+    "url": "https://app.hyperliquid.xyz/trade/io:SOXS"
   }
 }
