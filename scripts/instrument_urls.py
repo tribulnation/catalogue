@@ -337,6 +337,7 @@ PERPETUAL_RULES: dict[str, Rule] = {
   'woox': woox_perpetual_url,
   'bitunix': lambda id, inst, sym: f'https://www.bitunix.com/contract-trade/{id}',
   'toobit': lambda id, inst, sym: f'https://www.toobit.com/futures/{id}',
+  'alphax': lambda id, inst, sym: f'https://www.alphax.com/futures/{id}',
   'weex': lambda id, inst, sym: 'https://www.weex.com/futures/{}-{}'.format(*sym.split('weex', id, inst)),
   'xt': lambda id, inst, sym: f'https://www.xt.com/en/futures/trade/{id}',
 }
