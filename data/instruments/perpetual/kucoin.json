@@ -4745,5 +4745,19 @@
     "settlement": "tether",
     "exchange": "perp",
     "url": "https://www.kucoin.com/trade/futures/XVSUSDTM"
+  },
+  "DATAUSDTM": {
+    "base": "story",
+    "quote": "tether",
+    "settlement": "tether",
+    "exchange": "perp",
+    "url": "https://www.kucoin.com/trade/futures/DATAUSDTM"
+  },
+  "HAJIMIUSDTM": {
+    "base": "hajimi",
+    "quote": "tether",
+    "settlement": "tether",
+    "exchange": "perp",
+    "url": "https://www.kucoin.com/trade/futures/HAJIMIUSDTM"
   }
 }
