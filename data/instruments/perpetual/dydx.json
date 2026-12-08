@@ -831,5 +831,12 @@
     "quote": "usd",
     "settlement": "usd-coin",
     "url": "https://dydx.trade/trade/ZORA-USD"
+  },
+  "USELESS-USD": {
+    "exchange": "perp",
+    "base": "useless-coin",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "delisted": true
   }
 }
