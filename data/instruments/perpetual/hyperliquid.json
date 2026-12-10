@@ -3176,7 +3176,8 @@
     "exchange": "xyz",
     "base": "accenture",
     "quote": "tether",
-    "settlement": "usd-coin"
+    "settlement": "usd-coin",
+    "url": "https://app.hyperliquid.xyz/trade/xyz:ACN"
   },
   "xyz:JIO": {
     "exchange": "xyz",
@@ -3287,7 +3288,8 @@
     "exchange": "xyz",
     "base": "seagate-technology",
     "quote": "tether",
-    "settlement": "usd-coin"
+    "settlement": "usd-coin",
+    "url": "https://app.hyperliquid.xyz/trade/xyz:STX"
   },
   "io:MU": {
     "exchange": "io",
@@ -3391,6 +3393,7 @@
     "base": "coherent-corp",
     "exchange": "xyz",
     "quote": "tether",
-    "settlement": "usd-coin"
+    "settlement": "usd-coin",
+    "url": "https://app.hyperliquid.xyz/trade/xyz:COHR"
   }
 }
