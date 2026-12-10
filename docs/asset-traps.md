@@ -102,6 +102,28 @@ SanDisk market. So one contract is 8 current shares: `"multiplier": 8`. If the
 field changes (another split, or Nado rebases the contract), change the multiplier
 with it.
 
+## Anthropic: the pre-IPO unit is not one ANT share
+
+Before Anthropic listed on Nasdaq as ANT (2026-11-19), venues priced pre-IPO
+perpetuals in a valuation unit: one share of an assumed 1 billion shares, i.e.
+one billionth of the company's value. Lighter's
+[market specifications](https://docs.lighter.xyz/trading/real-world-assets-rwas/market-specifications)
+still say so for ANTHROPIC (market 193) and give its oracle as `ANT/USD x
+17.615235684`. At the listing most venues switched their Anthropic market to the
+listed share (or listed a new ANT market), and those stay on `anthropic`. The
+markets that kept the old unit, about 17.6x the share price, map to
+`anthropic-pre-ipo` instead, so a price reference never compares them with ANT:
+
+| Market | State (2026-12-10) |
+| --- | --- |
+| Hyperliquid io:ANTH | trading, mark 2,048 against ANT 116.1 (17.64x; daily closes 17.57-17.64x since 11-26) |
+| Lighter 193 ANTHROPIC | `status: inactive`, open interest 0, last trade 1,616.8 → `delisted`; Lighter's per-share market is 10902 ANT |
+| edgeX ANTHROPICUSDC | `enableDisplay: false`, open interest 0, no trade since 2026-11-18, oracle frozen at 1,328.3 → `delisted`; edgeX's per-share market is ANTUSDC |
+| Hyperliquid vntl:ANTHROPIC | `isDelisted: true`, frozen mark 1,619.3 |
+
+The ratio is not a fixed multiplier of `anthropic`: it is the share count over 1
+billion and moves with issuance, so a `multiplier` of 17.6 would drift.
+
 ## Status changes worth knowing
 
 - **USDM (Mountain Protocol) is wound down.** Primary market closed August 2025,

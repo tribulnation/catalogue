@@ -81,10 +81,10 @@
   },
   "ANTHROPICUSDC": {
     "exchange": "perp",
-    "base": "anthropic",
+    "base": "anthropic-pre-ipo",
     "quote": "usd-coin",
     "settlement": "usd-coin",
-    "url": "https://pro.edgex.exchange/en-US/perpetuals/ANTHROPICUSDC"
+    "delisted": true
   },
   "ANTUSDC": {
     "exchange": "perp",
