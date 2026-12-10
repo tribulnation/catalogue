@@ -88,6 +88,20 @@ reports when the pair trades, the supply changes or the HyperEVM side gets a
 balance. Map it only if Quantus confirms the deployment, or the market trades near
 the Quantus price with the supply reconciled to the 21M cap.
 
+## Nado SNDK-PERP still trades in pre-split SanDisk shares
+
+SanDisk split 8-for-1 on 2026-11-20 (Hyperliquid xyz:SNDK closed at 753.69 on 11-19
+and opened at 92.58). Nado did not rebase its perpetual: per its docs
+([V2 Symbols, "Stock Splits on Perps"](https://docs.nado.xyz/developer-resources/api/v2/symbols.md#stock-splits-on-perps)),
+"after a stock split, a perp keeps trading in pre-split units and its
+`exchange_rate_x18` becomes the cumulative split ratio". On 2026-12-10
+`GET https://archive.prod.nado.xyz/v2/symbols?product_ids=138` returns
+`exchange_rate_x18: "8000000000000000000"` (8) for SNDK-PERP, the only perp that
+carries the field, and its index is 690.29 against about 86.3 for every per-share
+SanDisk market. So one contract is 8 current shares: `"multiplier": 8`. If the
+field changes (another split, or Nado rebases the contract), change the multiplier
+with it.
+
 ## Status changes worth knowing
 
 - **USDM (Mountain Protocol) is wound down.** Primary market closed August 2025,
