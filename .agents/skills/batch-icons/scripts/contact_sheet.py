@@ -3,8 +3,8 @@
 The circle sheet is the maskability check from `.agents/rules/icons.md`, and
 both belong in the PR description (see `.agents/rules/pull_requests.md`).
 
-    python3 .agents/skills/batch_icons/scripts/contact_sheet.py --ids ids.json --out sheet
-    python3 .agents/skills/batch_icons/scripts/contact_sheet.py --since origin/main --out sheet
+    python3 .agents/skills/batch-icons/scripts/contact_sheet.py --ids ids.json --out sheet
+    python3 .agents/skills/batch-icons/scripts/contact_sheet.py --since origin/main --out sheet
 
 Writes `<out>-square.png` and `<out>-circle.png`. Needs `cairosvg` and `pillow`.
 """

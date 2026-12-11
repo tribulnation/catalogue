@@ -1,4 +1,4 @@
-"""Shared SVG helpers for the batch_icons skill.
+"""Shared SVG helpers for the batch-icons skill.
 
 Pure stdlib except `measure`/`fit`, which need `cairosvg` and `pillow`.
 """

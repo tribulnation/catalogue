@@ -1,5 +1,5 @@
 ---
-name: Create Asset
+name: create-asset
 description: Create all data for a new asset.
 ---
 

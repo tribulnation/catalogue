@@ -1,11 +1,11 @@
 ---
-name: Batch Icons
+name: batch-icons
 description: Add icons for many assets at once — derive the mechanical ones, parallelize the rest across agents, and publish a review page for the maintainer.
 ---
 
 Use this when a lot of assets are missing an icon at once. For a single new
-asset, `create_asset` already covers it; for one Aave receipt token,
-`create_aave_icon` does. Follow `.agents/rules/icons.md` for every icon and
+asset, `create-asset` already covers it; for one Aave receipt token,
+`create-aave-icon` does. Follow `.agents/rules/icons.md` for every icon and
 `.agents/rules/pull_requests.md` for the PR.
 
 Scripts live in `scripts/` next to this file and expect to be run from the repo
@@ -15,7 +15,7 @@ root. `fit_icon.py`, `contact_sheet.py`, `build_review.py` and `derive_icons.py`
 ## 1. See what is missing, and how much of it is mechanical
 
 ```sh
-python3 .agents/skills/batch_icons/scripts/missing_icons.py
+python3 .agents/skills/batch-icons/scripts/missing_icons.py
 ```
 
 It groups every asset with no usable icon into four kinds:
@@ -36,8 +36,8 @@ It groups every asset with no usable icon into four kinds:
 ## 2. Build the mechanical ones
 
 ```sh
-python3 .agents/skills/batch_icons/scripts/derive_icons.py            # plan
-python3 .agents/skills/batch_icons/scripts/derive_icons.py --apply
+python3 .agents/skills/batch-icons/scripts/derive_icons.py            # plan
+python3 .agents/skills/batch-icons/scripts/derive_icons.py --apply
 ```
 
 bStocks are built first, then shared icons, so an Aave frame can be built on
@@ -66,7 +66,7 @@ Two rules make the parallelism safe:
 - You wire the `icon` fields yourself afterwards, in one pass:
 
 ```sh
-python3 .agents/skills/batch_icons/scripts/wire_icons.py
+python3 .agents/skills/batch-icons/scripts/wire_icons.py
 PYTHONPATH=lib/src .venv/bin/python scripts/validate.py
 ```
 
@@ -75,7 +75,7 @@ Commit as agents land rather than waiting for all of them.
 ## 4. Look at what you got
 
 ```sh
-python3 .agents/skills/batch_icons/scripts/contact_sheet.py --since origin/main --out /tmp/sheet
+python3 .agents/skills/batch-icons/scripts/contact_sheet.py --since origin/main --out /tmp/sheet
 ```
 
 Two PNGs: as authored, and clipped to the inscribed circle. Read the circle
@@ -84,13 +84,13 @@ that measures 80% wide but whose corners still poke through the mask. Fix those
 without re-sourcing:
 
 ```sh
-python3 .agents/skills/batch_icons/scripts/fit_icon.py --radius icons/asset/<id>.svg
+python3 .agents/skills/batch-icons/scripts/fit_icon.py --radius icons/asset/<id>.svg
 ```
 
 ## 5. Let the maintainer review the batch
 
 ```sh
-python3 .agents/skills/batch_icons/scripts/build_review.py \
+python3 .agents/skills/batch-icons/scripts/build_review.py \
   --since origin/main --sources <reports-folder> --round r1 --out /tmp/review.html
 ```
 

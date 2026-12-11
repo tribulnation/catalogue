@@ -6,14 +6,14 @@ Three kinds:
   underlying stock's glyph in black on Binance yellow (`#F0B90B`), per
   `.agents/rules/icons.md`.
 - **Aave receipt tokens** (`aave-<x>`, `wrapped-aave-<x>`) get the Aave gradient
-  frame from `.agents/skills/create_aave_icon`, wrapping `<x>`'s glyph.
+  frame from `.agents/skills/create-aave-icon`, wrapping `<x>`'s glyph.
 - **Wrapped / pegged / bridged representations** (`wrapped-<x>`, `binance-peg-<x>`,
   `bridged-<x>`, ...) share `<x>`'s icon file: the `icon` field points at it
   instead of duplicating the artwork. The repo already does this elsewhere
   (`usual` and `frax-usd` are each referenced by two assets).
 
-    python3 .agents/skills/batch_icons/scripts/derive_icons.py          # plan only
-    python3 .agents/skills/batch_icons/scripts/derive_icons.py --apply
+    python3 .agents/skills/batch-icons/scripts/derive_icons.py          # plan only
+    python3 .agents/skills/batch-icons/scripts/derive_icons.py --apply
 """
 import collections
 import json

@@ -1,5 +1,5 @@
 ---
-name: Propose Catalogue Additions
+name: propose-catalogue-additions
 description: Survey the catalogue for notable missing assets, networks, or trading platforms and add them, one PR per item.
 ---
 
@@ -16,7 +16,7 @@ Use this for open-ended "find something to add" runs (e.g. a scheduled sweep), a
    - A genuine, findable SVG icon (see `.agents/rules/icons.md` — skip or flag items with no suitable vector logo rather than fabricating one).
    - Avoiding anything requiring subjective/contested judgment calls (e.g. disputed rebrands, unverifiable chain IDs) — skip those and note why.
 
-4. For each candidate, use the matching skill (`create_asset`, `create_network`, or `create_platform`), which in turn follows `.agents/rules/pull_requests.md` and `.agents/rules/icons.md`.
+4. For each candidate, use the matching skill (`create-asset`, `create-network`, or `create-platform`), which in turn follows `.agents/rules/pull_requests.md` and `.agents/rules/icons.md`.
 
 5. Open **one PR per item**, not a combined PR — this keeps review small and independent per candidate. Restart the branch from the latest default branch before each item if a previous item in the same run has already merged (see the branching section of `.agents/rules/pull_requests.md`).
 

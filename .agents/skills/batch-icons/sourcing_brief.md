@@ -31,7 +31,7 @@ For each asset id assigned to you:
    a circle on transparent: keep the art, add the square background behind it.
    `icons/asset/xrp.svg`, `tether.svg` and `wrapped-bitcoin.svg` are the house
    style. Measure the glyph rather than eyeballing it —
-   `.agents/skills/batch_icons/scripts/fit_icon.py` does the centring and scaling.
+   `.agents/skills/batch-icons/scripts/fit_icon.py` does the centring and scaling.
 5. Save as `icons/asset/<id>.svg`. **Do not edit any JSON and do not run git** —
    the orchestrator wires the `icon` fields in one pass (`wire_icons.py`), which
    is what keeps parallel agents from fighting over the same files.

@@ -1,7 +1,7 @@
 """Re-centre and re-scale an icon's glyph inside the maskable safe zone.
 
-    python3 .agents/skills/batch_icons/scripts/fit_icon.py icons/asset/<id>.svg
-    python3 .agents/skills/batch_icons/scripts/fit_icon.py --radius icons/asset/<id>.svg
+    python3 .agents/skills/batch-icons/scripts/fit_icon.py icons/asset/<id>.svg
+    python3 .agents/skills/batch-icons/scripts/fit_icon.py --radius icons/asset/<id>.svg
 
 Default mode sizes the glyph's longest side to 80% of the canvas. `--radius`
 sizes its diagonal to 78% instead — use it when a glyph measures 80% wide but

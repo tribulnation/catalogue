@@ -5,7 +5,7 @@ circle, its name/symbol/id, where the artwork came from, a "not accepted"
 toggle and a notes box. A Copy results button hands back a markdown list of
 what was rejected, which is what the next round works from.
 
-    python3 .agents/skills/batch_icons/scripts/build_review.py \
+    python3 .agents/skills/batch-icons/scripts/build_review.py \
       --since origin/main --sources reports/ --round r1 --out review.html
 
 Publish the result with the Artifact tool. `--round` names the review round:
