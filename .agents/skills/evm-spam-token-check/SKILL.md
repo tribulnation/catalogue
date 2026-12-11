@@ -1,5 +1,5 @@
 ---
-name: EVM Spam Token Check
+name: evm-spam-token-check
 description: Investigate whether an EVM contract address on a specified network is a spam, scam, phishing, honeypot, or suspicious token/NFT using web search, block explorers, reputation APIs, and direct RPC calls. Use when given a chain/network and token or NFT contract address and asked to classify risk with evidence.
 ---
 

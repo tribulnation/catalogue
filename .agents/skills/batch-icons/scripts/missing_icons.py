@@ -1,6 +1,6 @@
 """List catalogue assets with no usable icon, classified by how to get one.
 
-    python3 .agents/skills/batch_icons/scripts/missing_icons.py [--json]
+    python3 .agents/skills/batch-icons/scripts/missing_icons.py [--json]
 """
 import json
 import os

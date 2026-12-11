@@ -1,5 +1,5 @@
 ---
-name: Create Aave Icon
+name: create-aave-icon
 description: Create an icon for an Aave receipt token asset (e.g. aave-eth, aave-eurc) by compositing the underlying asset's icon inside the Aave gradient frame.
 ---
 

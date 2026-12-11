@@ -1,5 +1,5 @@
 ---
-name: Create Platform
+name: create-platform
 description: Create all catalogue data for a non-blockchain trading platform, such as a centralized exchange or decentralized exchange.
 ---
 

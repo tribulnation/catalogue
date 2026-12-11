@@ -1,5 +1,5 @@
 ---
-name: Create Network
+name: create-network
 description: Create all catalogue data for a blockchain network/platform, including data/platforms entries, platform order, icons, native asset linkage, and optional exchange network translations.
 ---
 

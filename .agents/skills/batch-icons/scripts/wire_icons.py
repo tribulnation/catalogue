@@ -3,7 +3,7 @@
 Sourcing agents write SVGs only; this wires them up in one pass, so several
 agents never edit the same JSON file concurrently.
 
-    python3 .agents/skills/batch_icons/scripts/wire_icons.py
+    python3 .agents/skills/batch-icons/scripts/wire_icons.py
 """
 import os
 
