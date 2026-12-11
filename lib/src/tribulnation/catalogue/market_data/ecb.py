@@ -85,7 +85,7 @@ class EcbPricing(Pricing):
     q = quote.upper()
     if q not in ('USD', 'EUR'):
       raise ValueError('ECB pricing only supports USD and EUR quotes')
-    return cls(quote=q) # type: ignore
+    return cls(quote=q)
 
   @SDK.method
   @wrap_exceptions

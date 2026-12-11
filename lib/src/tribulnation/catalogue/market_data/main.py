@@ -108,7 +108,7 @@ class MarketData:
         all_stats.update(result)
         if error:
           all_errors.update(error)
-          failed_sources.add(src) # type: ignore
+          failed_sources.add(src)  # pyright: ignore[reportArgumentType]
           had_failure = True
         else:
           for asset_id in map.values():

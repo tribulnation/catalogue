@@ -1,7 +1,7 @@
 """Reference USD prices from the provider quotes in `prices.json`."""
 
 from statistics import median
-from typing import Any
+from typing_extensions import Any
 
 from .catalogue import Catalogue
 from .observations import Observations

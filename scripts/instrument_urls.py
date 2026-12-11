@@ -11,13 +11,12 @@ Existing URLs are kept as-is unless `--overwrite` is passed, so hand-written
 URLs survive a regeneration. Delisted instruments are left without a URL: their
 trading pages are gone.
 """
-from __future__ import annotations
 
 import argparse
 import json
 import re
 from pathlib import Path
-from typing import Callable, Mapping
+from typing_extensions import Callable, Mapping
 
 Instrument = Mapping[str, object]
 

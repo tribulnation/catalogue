@@ -1,4 +1,4 @@
-from typing import Collection
+from typing_extensions import Collection
 
 from tribulnation.catalogue.market_data.sdk import Stats
 from typing_extensions import Literal, Mapping, Any

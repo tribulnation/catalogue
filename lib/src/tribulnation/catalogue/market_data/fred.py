@@ -97,7 +97,7 @@ class FredPricing(Pricing):
       if value in {None, '', '.'}:
         continue
       try:
-        price = _apply_transform(Decimal(value), transform) # type: ignore
+        price = _apply_transform(Decimal(value), transform)  # pyright: ignore[reportArgumentType]
       except Exception as e:
         raise ApiError(f'Invalid FRED observation for {series_id}: {value!r}') from e
       rows.append((datetime.strptime(row['observation_date'], '%Y-%m-%d'), price))
