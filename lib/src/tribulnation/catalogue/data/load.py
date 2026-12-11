@@ -4,7 +4,7 @@ import io
 import json
 from pathlib import Path
 import logging
-from typing import Any, Callable, Iterator, TypeVar, get_args
+from typing_extensions import Any, Callable, Iterator, TypeVar, get_args
 from typing_extensions import Literal, Protocol
 import zipfile
 

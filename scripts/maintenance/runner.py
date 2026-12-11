@@ -1,6 +1,6 @@
 """Run the checks over a catalogue and its observations, then apply the exceptions."""
 
-from typing import Any, Iterable, Literal, NotRequired, TypedDict
+from typing_extensions import Any, Iterable, Literal, NotRequired, TypedDict
 
 from . import base_quote, exceptions as exceptions_, external, status, untranslated
 from .catalogue import Catalogue

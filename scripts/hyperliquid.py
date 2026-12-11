@@ -53,14 +53,13 @@ with HYPE and PURR the documented exceptions), `settlement` from the dex collate
 `exchange` the dex prefix (`""` on the main dex) and `delisted: true` when the venue
 says so.
 """
-from __future__ import annotations
 
 import argparse
 from dataclasses import dataclass, field
 import json
 from pathlib import Path
 import sys
-from typing import Callable
+from typing_extensions import Callable
 import urllib.parse
 import urllib.request
 

@@ -1,6 +1,6 @@
 import os as _os
 import re as _re
-from typing import Collection, Mapping, get_args
+from typing_extensions import Collection, Mapping, get_args
 from typing_extensions import Literal
 from .schema import (
   Asset, Platform, Spot, Margin, Perpetual, Debt, Pool, AssetCategory, BlockchainCategory,
@@ -250,7 +250,7 @@ def ranks(kind: str, items: Mapping[str, Mapping]):
   if any(rank is None for rank in ranks):
     errors.append(f'[{kind} RANK ERROR] Missing rank value(s)')
     return errors
-  sorted_items = sorted(items.values(), key=lambda item: item.get('rank')) # type: ignore
+  sorted_items = sorted(items.values(), key=lambda item: item.get('rank'))  # pyright: ignore[reportArgumentType, reportCallIssue]
   ranks = [item['rank'] for item in sorted_items]
   expected = list(range(1, len(ranks) + 1))
   if ranks != expected:
