@@ -1,0 +1,14 @@
+{
+  "id": "anthropic-pre-ipo",
+  "display_name": "Anthropic (pre-IPO unit)",
+  "symbol": "ANTHROPIC",
+  "category": "stock",
+  "about": {
+    "en": "The pre-IPO valuation unit of Anthropic PBC, the US artificial-intelligence company that develops the Claude models: one billionth of the company's value, the unit pre-IPO perpetuals priced Anthropic in before its Nasdaq listing as ANT on 19 November 2026. It is not one listed share. Lighter specifies its ANTHROPIC market as one share of an assumed 1 billion shares, priced since the listing at ANT/USD x 17.615235684, so this unit trades at roughly 17.6 times the ANT share price. Perpetuals that switched to the listed share after the IPO map to the anthropic asset instead."
+  },
+  "icon": "icons/asset/anthropic.svg",
+  "urls": {
+    "Website": "https://www.anthropic.com/",
+    "Lighter market specifications": "https://docs.lighter.xyz/trading/real-world-assets-rwas/market-specifications"
+  }
+}
