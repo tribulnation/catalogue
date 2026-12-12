@@ -15,6 +15,13 @@
     "multiplier": 1000,
     "url": "https://exchange.evedex.com/en/trade/1000PEPEUSD"
   },
+  "AAPLUSD": {
+    "exchange": "perp",
+    "base": "apple",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://exchange.evedex.com/en/trade/AAPLUSD"
+  },
   "AAVEUSD": {
     "exchange": "perp",
     "base": "aave",
@@ -22,12 +29,33 @@
     "settlement": "tether",
     "url": "https://exchange.evedex.com/en/trade/AAVEUSD"
   },
+  "AMDUSD": {
+    "exchange": "perp",
+    "base": "advanced-micro-devices",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://exchange.evedex.com/en/trade/AMDUSD"
+  },
+  "AMZNUSD": {
+    "exchange": "perp",
+    "base": "amazon",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://exchange.evedex.com/en/trade/AMZNUSD"
+  },
   "ANTHROPICUSD": {
     "exchange": "perp",
     "base": "anthropic",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://exchange.evedex.com/en/trade/ANTHROPICUSD"
+  },
+  "ANTUSD": {
+    "exchange": "perp",
+    "base": "anthropic",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://exchange.evedex.com/en/trade/ANTUSD"
   },
   "APTUSD": {
     "exchange": "perp",
@@ -176,6 +204,13 @@
     "settlement": "tether",
     "url": "https://exchange.evedex.com/en/trade/GBPUSD"
   },
+  "GOOGLUSD": {
+    "exchange": "perp",
+    "base": "alphabet",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://exchange.evedex.com/en/trade/GOOGLUSD"
+  },
   "GRAMUSD": {
     "exchange": "perp",
     "base": "toncoin",
@@ -190,6 +225,13 @@
     "settlement": "tether",
     "url": "https://exchange.evedex.com/en/trade/HYPEUSD"
   },
+  "INTCUSD": {
+    "exchange": "perp",
+    "base": "intel",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://exchange.evedex.com/en/trade/INTCUSD"
+  },
   "LINKUSD": {
     "exchange": "perp",
     "base": "chainlink",
@@ -203,6 +245,20 @@
     "quote": "tether",
     "settlement": "tether",
     "url": "https://exchange.evedex.com/en/trade/LTCUSD"
+  },
+  "METAUSD": {
+    "exchange": "perp",
+    "base": "meta-platforms",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://exchange.evedex.com/en/trade/METAUSD"
+  },
+  "MSFTUSD": {
+    "exchange": "perp",
+    "base": "microsoft",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://exchange.evedex.com/en/trade/MSFTUSD"
   },
   "MSTRUSD": {
     "exchange": "perp",
@@ -232,6 +288,13 @@
     "settlement": "tether",
     "url": "https://exchange.evedex.com/en/trade/NATGASUSD"
   },
+  "NBISUSD": {
+    "exchange": "perp",
+    "base": "nebius-group",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://exchange.evedex.com/en/trade/NBISUSD"
+  },
   "NEARUSD": {
     "exchange": "perp",
     "base": "near",
@@ -245,6 +308,13 @@
     "quote": "tether",
     "settlement": "tether",
     "url": "https://exchange.evedex.com/en/trade/NVDAUSD"
+  },
+  "NZDUSD": {
+    "exchange": "perp",
+    "base": "new-zealand-dollar",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://exchange.evedex.com/en/trade/NZDUSD"
   },
   "OPENAIUSD": {
     "exchange": "perp",
@@ -260,6 +330,13 @@
     "settlement": "tether",
     "url": "https://exchange.evedex.com/en/trade/OPUSD"
   },
+  "ORCLUSD": {
+    "exchange": "perp",
+    "base": "oracle",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://exchange.evedex.com/en/trade/ORCLUSD"
+  },
   "PENGUUSD": {
     "exchange": "perp",
     "base": "pudgy-penguins",
@@ -273,6 +350,13 @@
     "quote": "tether",
     "settlement": "tether",
     "url": "https://exchange.evedex.com/en/trade/PIPPINUSD"
+  },
+  "PLTRUSD": {
+    "exchange": "perp",
+    "base": "palantir-technologies",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://exchange.evedex.com/en/trade/PLTRUSD"
   },
   "PUMPFUNUSD": {
     "exchange": "perp",
@@ -295,12 +379,33 @@
     "settlement": "tether",
     "url": "https://exchange.evedex.com/en/trade/SAHARAUSD"
   },
+  "SAMSUNGUSD": {
+    "exchange": "perp",
+    "base": "samsung-electronics",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://exchange.evedex.com/en/trade/SAMSUNGUSD"
+  },
+  "SNDKUSD": {
+    "exchange": "perp",
+    "base": "sandisk",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://exchange.evedex.com/en/trade/SNDKUSD"
+  },
   "SOLUSD": {
     "exchange": "perp",
     "base": "solana",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://exchange.evedex.com/en/trade/SOLUSD"
+  },
+  "SP500USD": {
+    "exchange": "perp",
+    "base": "sp-500-index",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://exchange.evedex.com/en/trade/SP500USD"
   },
   "SPCXUSD": {
     "exchange": "perp",
@@ -351,6 +456,13 @@
     "settlement": "tether",
     "url": "https://exchange.evedex.com/en/trade/TSLAUSD"
   },
+  "TSMUSD": {
+    "exchange": "perp",
+    "base": "taiwan-semiconductor-adr",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://exchange.evedex.com/en/trade/TSMUSD"
+  },
   "US30USD": {
     "exchange": "perp",
     "base": "dow-jones-industrial-average-index",
@@ -364,6 +476,13 @@
     "quote": "canadian-dollar",
     "settlement": "tether",
     "url": "https://exchange.evedex.com/en/trade/USDCADUSD"
+  },
+  "USDCNHUSD": {
+    "exchange": "perp",
+    "base": "usd",
+    "quote": "chinese-yuan",
+    "settlement": "tether",
+    "url": "https://exchange.evedex.com/en/trade/USDCNHUSD"
   },
   "USDJPYUSD": {
     "exchange": "perp",
