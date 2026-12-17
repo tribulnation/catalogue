@@ -15,7 +15,7 @@ class PlatformSummary(BaseModel):
   """Platform icon URL"""
   
 class BlockchainSummary(PlatformSummary):
-  kind: Literal['blockchain'] # type: ignore
+  kind: Literal['blockchain']  # pyright: ignore[reportIncompatibleVariableOverride]
   """Platform kind"""
   native_asset: str | None = None
   """Platform native asset"""
@@ -27,11 +27,11 @@ class BlockchainSummary(PlatformSummary):
   """Platform chain ID"""
 
 class CexSummary(PlatformSummary):
-  kind: Literal['cex'] # type: ignore
+  kind: Literal['cex']  # pyright: ignore[reportIncompatibleVariableOverride]
   """Platform kind"""
 
 class DexSummary(PlatformSummary):
-  kind: Literal['dex'] # type: ignore
+  kind: Literal['dex']  # pyright: ignore[reportIncompatibleVariableOverride]
   """Platform kind"""
 
 class BasePlatformDetail(PlatformSummary):

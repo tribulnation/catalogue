@@ -1,13 +1,18 @@
 # AGENTS.md
 
+<!-- BEGIN vendored from workspace/.agents — do not edit; run `python scripts/sync.py agents` -->
+## Shared rules
+
+- Writing, reviewing or refactoring Python code: read `.agents/rules/python.md`.
+- Writing, reviewing or refactoring TypeScript code: read `.agents/rules/typescript.md`.
+- Building or changing any UI (internal tools, product apps, landing pages): read `.agents/rules/ui.md`.
+<!-- END vendored -->
+
 NEVER INCLUDE YOURSELF AS AUTHOR IN GIT COMMITS, OR ELSEWHERE.
 
 ## Schema
 
 The schema is defined in `lib/src/tribulnation/catalogue/data/schema.py`.
-
-## Scope
-These instructions apply to the repository at `/home/m4rs/github/tribulnation/catalogue`.
 
 ## Local guidance
 - When running validation (or other local scripts), use the repo virtualenv: `PYTHONPATH=lib/src .venv/bin/python scripts/validate.py`.

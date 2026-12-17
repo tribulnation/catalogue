@@ -2397,7 +2397,7 @@
   },
   "io:ANTH": {
     "exchange": "io",
-    "base": "anthropic",
+    "base": "anthropic-pre-ipo",
     "quote": "tether",
     "settlement": "usd-coin",
     "url": "https://app.hyperliquid.xyz/trade/io:ANTH"
@@ -3139,7 +3139,7 @@
   },
   "vntl:ANTHROPIC": {
     "exchange": "vntl",
-    "base": "anthropic",
+    "base": "anthropic-pre-ipo",
     "quote": "tether",
     "settlement": "hyperliquid-usd",
     "delisted": true

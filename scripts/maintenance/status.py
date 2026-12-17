@@ -3,7 +3,7 @@
 from dataclasses import dataclass
 from datetime import timedelta
 from types import SimpleNamespace
-from typing import Any, Literal
+from typing_extensions import Any, Literal
 
 from .catalogue import Catalogue, MarketKey
 from .finding import Finding, Severity, make, market_subject

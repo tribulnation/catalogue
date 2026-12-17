@@ -11,7 +11,7 @@ is not fresh, which skips it all the same.
 """
 
 from datetime import datetime, time, timedelta
-from typing import Any
+from typing_extensions import Any
 from zoneinfo import ZoneInfo
 
 from .catalogue import Catalogue

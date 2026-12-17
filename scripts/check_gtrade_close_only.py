@@ -20,14 +20,13 @@ Read-only, no key, network required. `.github/workflows/gtrade-sync.yml` runs it
 
     PYTHONPATH=lib/src .venv/bin/python scripts/check_gtrade_close_only.py [--markdown PATH]
 """
-from __future__ import annotations
 
 import argparse
 import json
 from pathlib import Path
 import re
 import sys
-from typing import Any, Iterable, Mapping
+from typing_extensions import Any, Iterable, Mapping
 import urllib.request
 
 from gtrade import CHAINS, CLOSE_ONLY

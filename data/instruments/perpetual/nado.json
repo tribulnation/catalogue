@@ -403,6 +403,7 @@
     "base": "sandisk",
     "quote": "usd",
     "settlement": "tether",
+    "multiplier": 8,
     "url": "https://app.nado.xyz/perpetuals?market=SNDK"
   },
   "SOL-PERP": {
@@ -411,6 +412,13 @@
     "quote": "usd",
     "settlement": "tether",
     "url": "https://app.nado.xyz/perpetuals?market=SOL"
+  },
+  "SOXL-PERP": {
+    "exchange": "perp",
+    "base": "direxion-daily-semiconductor-bull-3x",
+    "quote": "usd",
+    "settlement": "tether",
+    "url": "https://app.nado.xyz/perpetuals?market=SOXL"
   },
   "SPCX-PERP": {
     "exchange": "perp",

@@ -17,7 +17,7 @@ the same exceptions and the same output.
 from datetime import datetime, timezone
 import json
 from pathlib import Path
-from typing import Any, Iterable
+from typing_extensions import Any, Iterable
 
 from .finding import Finding, make, market_subject
 

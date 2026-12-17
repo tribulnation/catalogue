@@ -3,7 +3,7 @@ and liquid markets far from the price their catalogue assets imply."""
 
 from statistics import median
 from types import SimpleNamespace
-from typing import Any, TypedDict
+from typing_extensions import Any, TypedDict
 
 from datetime import timedelta
 

@@ -11,13 +11,12 @@ Existing URLs are kept as-is unless `--overwrite` is passed, so hand-written
 URLs survive a regeneration. Delisted instruments are left without a URL: their
 trading pages are gone.
 """
-from __future__ import annotations
 
 import argparse
 import json
 import re
 from pathlib import Path
-from typing import Callable, Mapping
+from typing_extensions import Callable, Mapping
 
 Instrument = Mapping[str, object]
 
@@ -152,6 +151,9 @@ _RISEX_SYMBOLS = {
   'west-texas-intermediate': 'CL',
   'brent': 'BZ',
   'sk-hynix': 'SKHYNIX',
+  'anthropic': 'ANT',
+  'pearl': 'PEARL',
+  'samsung-electronics': 'SAMSUNG',
 }
 
 
@@ -337,6 +339,7 @@ PERPETUAL_RULES: dict[str, Rule] = {
   'woox': woox_perpetual_url,
   'bitunix': lambda id, inst, sym: f'https://www.bitunix.com/contract-trade/{id}',
   'toobit': lambda id, inst, sym: f'https://www.toobit.com/futures/{id}',
+  'alphax': lambda id, inst, sym: f'https://www.alphax.com/futures/{id}',
   'weex': lambda id, inst, sym: 'https://www.weex.com/futures/{}-{}'.format(*sym.split('weex', id, inst)),
   'xt': lambda id, inst, sym: f'https://www.xt.com/en/futures/trade/{id}',
 }

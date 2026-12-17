@@ -1,7 +1,7 @@
 """Catalogue instruments whose base, quote or settlement asset disagrees with the venue."""
 
 from types import SimpleNamespace
-from typing import Any
+from typing_extensions import Any
 
 import check_perp_quotes
 

@@ -20,10 +20,10 @@ colours. Follow these instead of the general background rule above:
   the underlying stock's glyph in solid black (`#000`) on a Binance-yellow
   (`#F0B90B`) square. Never point a bStock's `icon` at the underlying stock's
   file, and never keep the stock's own colours. Once the stock has an icon,
-  build it with `.agents/skills/batch_icons/scripts/derive_icons.py --apply`
+  build it with `.agents/skills/batch-icons/scripts/derive_icons.py --apply`
   rather than by hand.
 - **Aave receipt tokens** (`aave-<x>`, `wrapped-aave-<x>`): the underlying's
-  icon inside the Aave gradient frame; see `.agents/skills/create_aave_icon`.
+  icon inside the Aave gradient frame; see `.agents/skills/create-aave-icon`.
 
 ## SVG Format
 

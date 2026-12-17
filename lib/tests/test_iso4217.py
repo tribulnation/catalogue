@@ -81,11 +81,11 @@ class ValidateTest(unittest.TestCase):
     }
     for name, assets in cases.items():
       with self.subTest(name):
-        self.assertEqual(len(validate.iso4217_codes(assets)), 1) # type: ignore
+        self.assertEqual(len(validate.iso4217_codes(assets)), 1)  # pyright: ignore[reportArgumentType]
 
   def test_accepts_metals(self):
     """Gold carries its ISO 4217 code."""
-    self.assertEqual(validate.iso4217_codes({'gold': asset('gold', 'XAU', 'commodity', 'XAU')}), []) # type: ignore
+    self.assertEqual(validate.iso4217_codes({'gold': asset('gold', 'XAU', 'commodity', 'XAU')}), [])  # pyright: ignore[reportArgumentType]
 
 
 class LoadTest(unittest.TestCase):
@@ -117,7 +117,7 @@ class EcbPricingTest(unittest.IsolatedAsyncioTestCase):
   async def test_current_usd(self):
     """Current prices cross through EUR; USD is 1 and unpublished codes are absent."""
     http = StubHttp({DAILY_URL: ECB_DAILY})
-    stats = await EcbPricing(quote='USD', client=http).current_stats(['EUR', 'JPY', 'USD', 'XAU']) # type: ignore
+    stats = await EcbPricing(quote='USD', client=http).current_stats(['EUR', 'JPY', 'USD', 'XAU'])  # pyright: ignore[reportArgumentType]
     self.assertEqual(set(stats), {'EUR', 'JPY', 'USD'})
     self.assertEqual(stats['EUR'].price, Decimal('1.1193'))
     self.assertEqual(stats['USD'].price, Decimal(1))
@@ -128,16 +128,16 @@ class EcbPricingTest(unittest.IsolatedAsyncioTestCase):
   async def test_current_eur(self):
     """EUR quotes invert the published rate."""
     http = StubHttp({DAILY_URL: ECB_DAILY})
-    stats = await EcbPricing(quote='EUR', client=http).current_stats(['CHF', 'EUR']) # type: ignore
+    stats = await EcbPricing(quote='EUR', client=http).current_stats(['CHF', 'EUR'])  # pyright: ignore[reportArgumentType]
     self.assertEqual(stats['CHF'].price, Decimal(1) / Decimal('0.9227'))
     self.assertEqual(stats['EUR'].price, Decimal(1))
 
   async def test_historical(self):
     """Historical prices use that day's series for the asset and the quote."""
     http = StubHttp({DATA_URL: ECB_CSV})
-    price = await EcbPricing(quote='USD', client=http).historical_price('JPY', datetime(2026, 10, 22, 15)) # type: ignore
-    self.assertEqual(price.price, Decimal('1.1205') / Decimal('175.97')) # type: ignore
-    self.assertEqual(price.time, datetime(2026, 10, 22)) # type: ignore
+    price = await EcbPricing(quote='USD', client=http).historical_price('JPY', datetime(2026, 10, 22, 15))  # pyright: ignore[reportArgumentType]
+    self.assertEqual(price.price, Decimal('1.1205') / Decimal('175.97'))  # pyright: ignore[reportOptionalMemberAccess]
+    self.assertEqual(price.time, datetime(2026, 10, 22))  # pyright: ignore[reportOptionalMemberAccess]
     url, params = http.calls[0]
     self.assertEqual(url, f'{DATA_URL}/D.JPY+USD.EUR.SP00.A')
     self.assertEqual(params, {'startPeriod': '2026-10-22', 'endPeriod': '2026-10-22', 'format': 'csvdata'})
@@ -145,13 +145,13 @@ class EcbPricingTest(unittest.IsolatedAsyncioTestCase):
   async def test_no_observation(self):
     """Weekends and holidays have no reference rate and are not forward-filled."""
     http = StubHttp({DATA_URL: ''})
-    self.assertIsNone(await EcbPricing(quote='USD', client=http).historical_price('JPY', datetime(2026, 10, 24))) # type: ignore
+    self.assertIsNone(await EcbPricing(quote='USD', client=http).historical_price('JPY', datetime(2026, 10, 24)))  # pyright: ignore[reportArgumentType]
 
   async def test_invalid_code(self):
     """IDs must be ISO 4217 codes, so nothing else reaches the series key."""
     from tribulnation.sdk import ApiError
     with self.assertRaises(ApiError):
-      await EcbPricing(quote='USD', client=StubHttp({})).historical_price('jpy+USD', datetime(2026, 10, 22)) # type: ignore
+      await EcbPricing(quote='USD', client=StubHttp({})).historical_price('jpy+USD', datetime(2026, 10, 22))  # pyright: ignore[reportArgumentType]
 
 
 if __name__ == '__main__':

@@ -52,7 +52,7 @@ knows to be liquidly traded, on top of those the listings show.
 from datetime import datetime
 import json
 from pathlib import Path
-from typing import Any, Literal, NotRequired, TypedDict
+from typing_extensions import Any, Literal, NotRequired, TypedDict
 
 Status = Literal['trading', 'halted', 'pending', 'settled', 'delisted', 'unknown']
 STATUSES: tuple[Status, ...] = ('trading', 'halted', 'pending', 'settled', 'delisted', 'unknown')

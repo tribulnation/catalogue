@@ -8,7 +8,7 @@ from dataclasses import dataclass, field
 import json
 from pathlib import Path
 import re
-from typing import Any, Literal
+from typing_extensions import Any, Literal
 
 Kind = Literal['spot', 'perp']
 MarketKey = tuple[str, str]

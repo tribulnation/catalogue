@@ -14,7 +14,7 @@ from fnmatch import fnmatchcase
 from pathlib import Path
 import re
 import tomllib
-from typing import Iterable, NotRequired, TypedDict
+from typing_extensions import Iterable, NotRequired, TypedDict
 
 from .finding import CHECKS, Finding
 

@@ -1,6 +1,6 @@
 """The finding type every check returns, and its fingerprint."""
 
-from typing import Any, Literal, Mapping, TypedDict
+from typing_extensions import Any, Literal, Mapping, TypedDict
 
 Severity = Literal['high', 'medium', 'low']
 SEVERITIES: tuple[Severity, ...] = ('high', 'medium', 'low')

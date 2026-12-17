@@ -1,0 +1,23 @@
+{
+  "id": "aster-usdf",
+  "display_name": "Aster USDF",
+  "symbol": "USDF",
+  "category": "stablecoin",
+  "about": {
+    "en": "USDF is the stablecoin issued by Aster, a decentralized perpetuals exchange. It is minted with USDT and convertible with it at 1:1 on Aster, and the USDT backing it is deployed in delta-neutral strategies whose yield goes to staked USDF (asUSDF). Aster also accepts USDF as margin, crediting USDT sent to its BNB Chain vault as USDF."
+  },
+  "external": {
+    "coingecko": "astherus-usdf",
+    "coinmarketcap": "35437"
+  },
+  "pegged_to": {
+    "asset": "usd"
+  },
+  "tags": [
+    "USD"
+  ],
+  "urls": {
+    "Website": "https://www.asterdex.com/en/usdf",
+    "Docs": "https://docs.asterdexcorp.com/usdf-stablecoin/overview"
+  }
+}

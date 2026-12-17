@@ -27,7 +27,6 @@ Usage:
   PYTHONPATH=lib/src .venv/bin/python scripts/check_external_ids.py --provider coingecko
 """
 
-from __future__ import annotations
 
 import argparse
 import json

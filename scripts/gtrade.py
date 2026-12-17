@@ -60,14 +60,13 @@ DEGEN pairs (`BTCDEGEN/USD`, ...) track the same index as the plain pair but tra
 gTrade's `crypto-degen` group (500x leverage, different fees). The schema has no field
 for that, so they stay separate instruments told apart by their own id.
 """
-from __future__ import annotations
 
 import argparse
 import json
 from pathlib import Path
 import re
 import sys
-from typing import Any, Mapping
+from typing_extensions import Any, Mapping
 import urllib.request
 
 from instrument_urls import gtrade_url

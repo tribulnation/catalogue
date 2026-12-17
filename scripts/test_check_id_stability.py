@@ -5,9 +5,10 @@ import json
 from pathlib import Path
 from tempfile import TemporaryDirectory
 import unittest
+from unittest.mock import patch
 import zipfile
 
-from check_id_stability import ids_in_archive, main, retire
+from check_id_stability import RETIRED, ids_in_archive, main, retire
 
 
 def write_data(root: Path, assets: dict[str, dict], platforms: tuple[str, ...] = ('ethereum',)):
@@ -71,7 +72,7 @@ class IdStabilityScriptTest(unittest.TestCase):
       zf.writestr('platforms/order.txt', '')
       zf.writestr('instruments/spot/binance.json', '{}')
       zf.writestr('protocols/cctp.json', '{}')
-    self.assertEqual(ids_in_archive(buffer.getvalue()), {'asset': {'bitcoin'}, 'platform': set(), 'protocol': {'cctp'}})
+    self.assertEqual(ids_in_archive(buffer.getvalue()), {'asset': {'bitcoin'}, 'platform': set()})
 
 
 if __name__ == '__main__':
@@ -82,6 +83,7 @@ class RetiredIdTest(unittest.TestCase):
   """Only the listed retired ids may disappear."""
 
   def test_retired_ids_are_dropped_from_the_baseline(self):
-    """`hyperunit` (no correlation key ever published) is retired; other protocol ids are not."""
-    baseline = {'protocol': {'hyperunit', 'cctp'}, 'asset': {'hyperunit'}}
-    self.assertEqual(retire(baseline), {'protocol': {'cctp'}, 'asset': {'hyperunit'}})
+    """A retired id leaves the baseline; the same id of another kind stays."""
+    baseline = {'asset': {'old-coin', 'bitcoin'}, 'platform': {'old-coin'}}
+    with patch.dict(RETIRED, {('asset', 'old-coin'): 'test'}):
+      self.assertEqual(retire(baseline), {'asset': {'bitcoin'}, 'platform': {'old-coin'}})

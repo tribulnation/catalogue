@@ -1496,10 +1496,10 @@
   },
   "193": {
     "exchange": "perp",
-    "base": "anthropic",
+    "base": "anthropic-pre-ipo",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://app.lighter.xyz/trade/ANTHROPIC"
+    "delisted": true
   },
   "202": {
     "exchange": "perp",

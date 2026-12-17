@@ -87,7 +87,7 @@ def yahoo_charts(charts: dict[str, dict]):
 def yahoo(handler) -> tuple[YahooPricing, StubHttp]:
   """Yahoo pricing over a stub client, with the crumb already fetched."""
   http = StubHttp(handler)
-  pricing = YahooPricing(quote='USD', client=http)  # type: ignore
+  pricing = YahooPricing(quote='USD', client=http)  # pyright: ignore[reportArgumentType]
   pricing._crumb = 'crumb'
   return pricing, http
 
@@ -115,7 +115,7 @@ class YahooCurrentStatsTest(unittest.IsolatedAsyncioTestCase):
     self.assertEqual(stats['0992.HK'].market_cap, round(Decimal(440117297152) * Decimal('0.12744617'), 2))
     self.assertEqual(stats['AAPL'].price, Decimal('331.2414'))
     # TSMC is a ~$2T company, not $64T.
-    self.assertTrue(Decimal('1.9e12') < stats['2330.TW'].market_cap < Decimal('2.1e12'))  # type: ignore
+    self.assertTrue(Decimal('1.9e12') < stats['2330.TW'].market_cap < Decimal('2.1e12'))  # pyright: ignore[reportOperatorIssue, reportOptionalOperand]
     self.assertEqual(len(http.calls), 2)
     self.assertEqual(sorted(http.calls[1][1]['symbols'].split(',')), ['HKDUSD=X', 'JPYUSD=X', 'TWDUSD=X'])
 
@@ -194,7 +194,7 @@ class YahooHistoricalPriceTest(unittest.IsolatedAsyncioTestCase):
     pricing, http = yahoo(yahoo_charts({'AAPL': AAPL_CHART}))
     price = await pricing.historical_price('AAPL', datetime(2026, 9, 24))
     self.assertIsNotNone(price)
-    self.assertEqual(price.price, Decimal('330.5'))  # type: ignore
+    self.assertEqual(price.price, Decimal('330.5'))  # pyright: ignore[reportOptionalMemberAccess]
     self.assertEqual(len(http.calls), 1)
 
   async def test_converts_with_same_day_rate(self):
@@ -202,8 +202,8 @@ class YahooHistoricalPriceTest(unittest.IsolatedAsyncioTestCase):
     pricing, _ = yahoo(yahoo_charts({'2330.TW': TSMC_CHART, 'TWDUSD=X': TWDUSD_CHART}))
     price = await pricing.historical_price('2330.TW', datetime(2026, 9, 24))
     self.assertIsNotNone(price)
-    self.assertEqual(price.price, Decimal('2475.0') * Decimal('0.031456928700208664'))  # type: ignore
-    self.assertEqual(price.time, datetime(2026, 9, 24))  # type: ignore
+    self.assertEqual(price.price, Decimal('2475.0') * Decimal('0.031456928700208664'))  # pyright: ignore[reportOptionalMemberAccess]
+    self.assertEqual(price.time, datetime(2026, 9, 24))  # pyright: ignore[reportOptionalMemberAccess]
 
   async def test_missing_rate_returns_none(self):
     """Without an FX series the historical price is omitted."""
@@ -216,7 +216,7 @@ class YahooHistoricalPriceTest(unittest.IsolatedAsyncioTestCase):
 def twelvedata(handler) -> tuple[TwelveDataPricing, StubHttp]:
   """TwelveData pricing over a stub client."""
   http = StubHttp(handler)
-  return TwelveDataPricing(quote='USD', params={}, client=http), http  # type: ignore
+  return TwelveDataPricing(quote='USD', params={}, client=http), http  # pyright: ignore[reportArgumentType]
 
 
 TD_QUOTES = {
@@ -248,7 +248,7 @@ class TwelveDataCurrencyTest(unittest.IsolatedAsyncioTestCase):
   async def test_eur_quote_omits_usd(self):
     """With an EUR quote, USD listings are not relabelled as EUR."""
     http = StubHttp(lambda url, params: (200, TD_QUOTES['AAPL']))
-    pricing = TwelveDataPricing(quote='EUR', params={}, client=http)  # type: ignore
+    pricing = TwelveDataPricing(quote='EUR', params={}, client=http)  # pyright: ignore[reportArgumentType]
     with self.assertLogs('tribulnation.catalogue', 'WARNING'):
       self.assertEqual(await pricing.current_stats(['AAPL']), {})
 
@@ -258,7 +258,7 @@ class TwelveDataCurrencyTest(unittest.IsolatedAsyncioTestCase):
       return {'meta': {'currency': currency}, 'values': [{'datetime': '2026-09-24', 'close': '100'}], 'status': 'ok'}
     pricing, _ = twelvedata(lambda url, params: (200, series('USD' if params['symbol'] == 'AAPL' else 'JPY')))
     price = await pricing.historical_price('AAPL', datetime(2026, 9, 24))
-    self.assertEqual(price.price, Decimal('100'))  # type: ignore
+    self.assertEqual(price.price, Decimal('100'))  # pyright: ignore[reportOptionalMemberAccess]
     with self.assertLogs('tribulnation.catalogue', 'WARNING'):
       self.assertIsNone(await pricing.historical_price('6525', datetime(2026, 9, 24)))
 

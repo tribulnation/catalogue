@@ -398,6 +398,13 @@
     "url": "https://www.mexc.com/futures/PI_USDT",
     "exchange": "perp"
   },
+  "PI_USDC": {
+    "base": "pi",
+    "quote": "usd-coin",
+    "settlement": "usd-coin",
+    "exchange": "perp",
+    "delisted": true
+  },
   "1INCH_USDT": {
     "base": "1inch",
     "quote": "tether",
