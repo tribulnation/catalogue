@@ -151,6 +151,9 @@ _RISEX_SYMBOLS = {
   'west-texas-intermediate': 'CL',
   'brent': 'BZ',
   'sk-hynix': 'SKHYNIX',
+  'anthropic': 'ANT',
+  'pearl': 'PEARL',
+  'samsung-electronics': 'SAMSUNG',
 }
 
 
