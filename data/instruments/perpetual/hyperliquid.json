@@ -3177,7 +3177,7 @@
     "base": "accenture",
     "quote": "tether",
     "settlement": "usd-coin",
-    "delisted": true
+    "url": "https://app.hyperliquid.xyz/trade/xyz:ACN"
   },
   "xyz:JIO": {
     "exchange": "xyz",
@@ -3275,7 +3275,7 @@
     "base": "hyperliquid",
     "quote": "tether",
     "settlement": "usd-coin",
-    "delisted": true
+    "url": "https://app.hyperliquid.xyz/trade/para:HYPE2"
   },
   "io:GOOGL": {
     "exchange": "io",
@@ -3289,7 +3289,7 @@
     "base": "seagate-technology",
     "quote": "tether",
     "settlement": "usd-coin",
-    "delisted": true
+    "url": "https://app.hyperliquid.xyz/trade/xyz:STX"
   },
   "io:MU": {
     "exchange": "io",
@@ -3353,5 +3353,54 @@
     "quote": "tether",
     "settlement": "usd-coin",
     "url": "https://app.hyperliquid.xyz/trade/io:INTC"
+  },
+  "xyz:SOXS": {
+    "base": "direxion-daily-semiconductor-bear-3x",
+    "exchange": "xyz",
+    "quote": "tether",
+    "settlement": "usd-coin",
+    "url": "https://app.hyperliquid.xyz/trade/xyz:SOXS"
+  },
+  "xyz:TQQQ": {
+    "base": "proshares-ultrapro-qqq",
+    "exchange": "xyz",
+    "quote": "tether",
+    "settlement": "usd-coin",
+    "url": "https://app.hyperliquid.xyz/trade/xyz:TQQQ"
+  },
+  "io:NVDL": {
+    "base": "graniteshares-2x-long-nvda-daily-etf",
+    "exchange": "io",
+    "quote": "tether",
+    "settlement": "usd-coin",
+    "url": "https://app.hyperliquid.xyz/trade/io:NVDL"
+  },
+  "xyz:SNOW": {
+    "base": "snowflake",
+    "exchange": "xyz",
+    "quote": "tether",
+    "settlement": "usd-coin",
+    "url": "https://app.hyperliquid.xyz/trade/xyz:SNOW"
+  },
+  "io:SOXS": {
+    "base": "direxion-daily-semiconductor-bear-3x",
+    "exchange": "io",
+    "quote": "tether",
+    "settlement": "usd-coin",
+    "url": "https://app.hyperliquid.xyz/trade/io:SOXS"
+  },
+  "xyz:COHR": {
+    "base": "coherent-corp",
+    "exchange": "xyz",
+    "quote": "tether",
+    "settlement": "usd-coin",
+    "url": "https://app.hyperliquid.xyz/trade/xyz:COHR"
+  },
+  "io:AMD": {
+    "base": "advanced-micro-devices",
+    "exchange": "io",
+    "quote": "tether",
+    "settlement": "usd-coin",
+    "url": "https://app.hyperliquid.xyz/trade/io:AMD"
   }
 }
