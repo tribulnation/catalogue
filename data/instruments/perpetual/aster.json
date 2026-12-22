@@ -279,7 +279,7 @@
     "base": "anthropic",
     "quote": "tether",
     "settlement": "tether",
-    "url": "https://www.asterdex.com/en/trade/pro/futures/ANTHROPICUSDT"
+    "delisted": true
   },
   "APEUSDT": {
     "exchange": "perp",
@@ -3786,7 +3786,7 @@
     "base": "anthropic",
     "quote": "usd1",
     "settlement": "usd1",
-    "url": "https://www.asterdex.com/en/trade/pro/futures/ANTHROPICUSD1"
+    "delisted": true
   },
   "OPENAIUSD1": {
     "exchange": "perp",
