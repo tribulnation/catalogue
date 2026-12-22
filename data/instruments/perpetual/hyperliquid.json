@@ -3246,7 +3246,8 @@
     "exchange": "xyz",
     "base": "nu-holdings",
     "quote": "tether",
-    "settlement": "usd-coin"
+    "settlement": "usd-coin",
+    "url": "https://app.hyperliquid.xyz/trade/xyz:NU"
   },
   "io:AAPL": {
     "exchange": "io",
@@ -3266,7 +3267,8 @@
     "exchange": "xyz",
     "base": "mercadolibre",
     "quote": "tether",
-    "settlement": "usd-coin"
+    "settlement": "usd-coin",
+    "url": "https://app.hyperliquid.xyz/trade/xyz:MELI"
   },
   "para:HYPE2": {
     "exchange": "para",
@@ -3412,6 +3414,7 @@
     "base": "tesla",
     "exchange": "io",
     "quote": "tether",
-    "settlement": "usd-coin"
+    "settlement": "usd-coin",
+    "url": "https://app.hyperliquid.xyz/trade/io:TSLA"
   }
 }
