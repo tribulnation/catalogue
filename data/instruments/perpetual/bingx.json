@@ -136,7 +136,7 @@
     "base": "4stock",
     "quote": "tether",
     "settlement": "tether",
-    "url": "https://bingx.com/en/perpetual/4STOCK-USDT/"
+    "delisted": true
   },
   "A-USDT": {
     "exchange": "perp",
@@ -234,14 +234,14 @@
     "base": "agency",
     "quote": "tether",
     "settlement": "tether",
-    "url": "https://bingx.com/en/perpetual/AGENCY-USDT/"
+    "delisted": true
   },
   "AGI-USDT": {
     "exchange": "perp",
     "base": "delysium",
     "quote": "tether",
     "settlement": "tether",
-    "url": "https://bingx.com/en/perpetual/AGI-USDT/"
+    "delisted": true
   },
   "AGLD-USDT": {
     "exchange": "perp",
@@ -367,7 +367,7 @@
     "base": "the-black-bull",
     "quote": "tether",
     "settlement": "tether",
-    "url": "https://bingx.com/en/perpetual/ANSEM-USDT/"
+    "delisted": true
   },
   "APE-USDT": {
     "exchange": "perp",
@@ -668,7 +668,7 @@
     "base": "baton",
     "quote": "tether",
     "settlement": "tether",
-    "url": "https://bingx.com/en/perpetual/BATON-USDT/"
+    "delisted": true
   },
   "BB-USDT": {
     "exchange": "perp",
@@ -710,7 +710,7 @@
     "base": "ben",
     "quote": "tether",
     "settlement": "tether",
-    "url": "https://bingx.com/en/perpetual/BEN-USDT/"
+    "delisted": true
   },
   "BERA-USDT": {
     "exchange": "perp",
@@ -955,7 +955,7 @@
     "base": "catecoin-cate-meme",
     "quote": "tether",
     "settlement": "tether",
-    "url": "https://bingx.com/en/perpetual/CATE-USDT/"
+    "delisted": true
   },
   "CATI-USDT": {
     "exchange": "perp",
@@ -990,7 +990,7 @@
     "base": "incentiv",
     "quote": "tether",
     "settlement": "tether",
-    "url": "https://bingx.com/en/perpetual/CENT-USDT/"
+    "delisted": true
   },
   "CETUS-USDT": {
     "exchange": "perp",
@@ -1074,7 +1074,7 @@
     "base": "claudia",
     "quote": "tether",
     "settlement": "tether",
-    "url": "https://bingx.com/en/perpetual/CLAUDIA-USDT/"
+    "delisted": true
   },
   "CLAUS-USDT": {
     "exchange": "perp",
@@ -1788,7 +1788,7 @@
     "base": "superfortune",
     "quote": "tether",
     "settlement": "tether",
-    "url": "https://bingx.com/en/perpetual/GUA-USDT/"
+    "delisted": true
   },
   "GUN-USDT": {
     "exchange": "perp",
@@ -1851,7 +1851,7 @@
     "base": "heima",
     "quote": "tether",
     "settlement": "tether",
-    "url": "https://bingx.com/en/perpetual/HEI-USDT/"
+    "delisted": true
   },
   "HEMI-USDT": {
     "exchange": "perp",
@@ -1893,7 +1893,7 @@
     "base": "hooked",
     "quote": "tether",
     "settlement": "tether",
-    "url": "https://bingx.com/en/perpetual/HOOKED-USDT/"
+    "delisted": true
   },
   "HOT-USDT": {
     "exchange": "perp",
@@ -2138,7 +2138,7 @@
     "base": "aura-final-boss",
     "quote": "tether",
     "settlement": "tether",
-    "url": "https://bingx.com/en/perpetual/KIMCHI-USDT/"
+    "delisted": true
   },
   "KITE-USDT": {
     "exchange": "perp",
@@ -2306,7 +2306,7 @@
     "base": "everlyn",
     "quote": "tether",
     "settlement": "tether",
-    "url": "https://bingx.com/en/perpetual/LYN-USDT/"
+    "delisted": true
   },
   "M-USDT": {
     "exchange": "perp",
@@ -2495,7 +2495,7 @@
     "base": "moonriver",
     "quote": "tether",
     "settlement": "tether",
-    "url": "https://bingx.com/en/perpetual/MOVR-USDT/"
+    "delisted": true
   },
   "MTL-USDT": {
     "exchange": "perp",
@@ -3132,14 +3132,14 @@
     "base": "peanut-the-squirrel",
     "quote": "usd-coin",
     "settlement": "usd-coin",
-    "url": "https://bingx.com/en/perpetual/PNUT-USDC/"
+    "delisted": true
   },
   "PNUT-USDT": {
     "exchange": "perp",
     "base": "peanut-the-squirrel",
     "quote": "tether",
     "settlement": "tether",
-    "url": "https://bingx.com/en/perpetual/PNUT-USDT/"
+    "delisted": true
   },
   "POL-USDC": {
     "exchange": "perp",
@@ -3503,7 +3503,7 @@
     "base": "super-inu",
     "quote": "tether",
     "settlement": "tether",
-    "url": "https://bingx.com/en/perpetual/SI-USDT/"
+    "delisted": true
   },
   "SIGN-USDT": {
     "exchange": "perp",
@@ -4322,7 +4322,7 @@
     "base": "anonymous-cat",
     "quote": "tether",
     "settlement": "tether",
-    "url": "https://bingx.com/en/perpetual/ZCAT-USDT/"
+    "delisted": true
   },
   "ZEC-USDC": {
     "exchange": "perp",

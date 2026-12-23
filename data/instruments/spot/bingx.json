@@ -3,7 +3,7 @@
     "exchange": "spot",
     "base": "zero-gravity",
     "quote": "tether",
-    "url": "https://bingx.com/en/spot/0GUSDT/"
+    "delisted": true
   },
   "1INCH-USDT": {
     "exchange": "spot",
@@ -45,7 +45,7 @@
     "exchange": "spot",
     "base": "apple-xstock",
     "quote": "tether",
-    "url": "https://bingx.com/en/spot/AAPLXUSDT/"
+    "delisted": true
   },
   "AAVE-USDT": {
     "exchange": "spot",
@@ -63,7 +63,7 @@
     "exchange": "spot",
     "base": "fusionist",
     "quote": "tether",
-    "url": "https://bingx.com/en/spot/ACEUSDT/"
+    "delisted": true
   },
   "ACH-USDT": {
     "exchange": "spot",
@@ -87,13 +87,13 @@
     "exchange": "spot",
     "base": "acurast",
     "quote": "tether",
-    "url": "https://bingx.com/en/spot/ACUUSDT/"
+    "delisted": true
   },
   "ACX-USDT": {
     "exchange": "spot",
     "base": "across-protocol",
     "quote": "tether",
-    "url": "https://bingx.com/en/spot/ACXUSDT/"
+    "delisted": true
   },
   "ADA-USDC": {
     "exchange": "spot",
@@ -183,19 +183,19 @@
     "exchange": "spot",
     "base": "alethea-artificial-liquid-intelligence-token",
     "quote": "tether",
-    "url": "https://bingx.com/en/spot/ALIUSDT/"
+    "delisted": true
   },
   "ALICE-USDT": {
     "exchange": "spot",
     "base": "my-neighbor-alice",
     "quote": "tether",
-    "url": "https://bingx.com/en/spot/ALICEUSDT/"
+    "delisted": true
   },
   "ALIGN-USDT": {
     "exchange": "spot",
     "base": "aligned",
     "quote": "tether",
-    "url": "https://bingx.com/en/spot/ALIGNUSDT/"
+    "delisted": true
   },
   "ALLO-USDT": {
     "exchange": "spot",
@@ -225,7 +225,7 @@
     "exchange": "spot",
     "base": "amazon-ondo-tokenized-stock",
     "quote": "tether",
-    "url": "https://bingx.com/en/spot/AMZNONUSDT/"
+    "delisted": true
   },
   "ANKR-USDT": {
     "exchange": "spot",
@@ -315,7 +315,7 @@
     "exchange": "spot",
     "base": "arpa-chain",
     "quote": "tether",
-    "url": "https://bingx.com/en/spot/ARPAUSDT/"
+    "delisted": true
   },
   "ARTX-USDT": {
     "exchange": "spot",
@@ -327,7 +327,7 @@
     "exchange": "spot",
     "base": "arcium",
     "quote": "tether",
-    "url": "https://bingx.com/en/spot/ARXUSDT/"
+    "delisted": true
   },
   "ASM-USDT": {
     "exchange": "spot",
@@ -339,7 +339,7 @@
     "exchange": "spot",
     "base": "aspecta",
     "quote": "tether",
-    "url": "https://bingx.com/en/spot/ASPUSDT/"
+    "delisted": true
   },
   "ASTER-USDT": {
     "exchange": "spot",
@@ -357,7 +357,7 @@
     "exchange": "spot",
     "base": "atletico-madrid-fan-token",
     "quote": "tether",
-    "url": "https://bingx.com/en/spot/ATMUSDT/"
+    "delisted": true
   },
   "ATOM-USDT": {
     "exchange": "spot",
@@ -381,13 +381,13 @@
     "exchange": "spot",
     "base": "audius",
     "quote": "tether",
-    "url": "https://bingx.com/en/spot/AUDIOUSDT/"
+    "delisted": true
   },
   "AVA-USDT": {
     "exchange": "spot",
     "base": "travala",
     "quote": "tether",
-    "url": "https://bingx.com/en/spot/AVAUSDT/"
+    "delisted": true
   },
   "AVAX-USDT": {
     "exchange": "spot",
@@ -405,7 +405,7 @@
     "exchange": "spot",
     "base": "avantis",
     "quote": "tether",
-    "url": "https://bingx.com/en/spot/AVNTUSDT/"
+    "delisted": true
   },
   "AXIS-USDT": {
     "exchange": "spot",
@@ -423,13 +423,13 @@
     "exchange": "spot",
     "base": "build-on",
     "quote": "tether",
-    "url": "https://bingx.com/en/spot/BUSDT/"
+    "delisted": true
   },
   "BABAON-USDT": {
     "exchange": "spot",
     "base": "alibaba-ondo-tokenized-stock",
     "quote": "tether",
-    "url": "https://bingx.com/en/spot/BABAONUSDT/"
+    "delisted": true
   },
   "BABY-USDT": {
     "exchange": "spot",
@@ -447,19 +447,19 @@
     "exchange": "spot",
     "base": "comedian",
     "quote": "tether",
-    "url": "https://bingx.com/en/spot/BANUSDT/"
+    "delisted": true
   },
   "BANANA-USDT": {
     "exchange": "spot",
     "base": "banana-gun",
     "quote": "tether",
-    "url": "https://bingx.com/en/spot/BANANAUSDT/"
+    "delisted": true
   },
   "BANANAS31-USDT": {
     "exchange": "spot",
     "base": "banana-for-scale",
     "quote": "tether",
-    "url": "https://bingx.com/en/spot/BANANAS31USDT/"
+    "delisted": true
   },
   "BARD-USDT": {
     "exchange": "spot",
@@ -501,7 +501,7 @@
     "exchange": "spot",
     "base": "bella-protocol",
     "quote": "tether",
-    "url": "https://bingx.com/en/spot/BELUSDT/"
+    "delisted": true
   },
   "BELDEX-USDT": {
     "exchange": "spot",
@@ -603,7 +603,7 @@
     "exchange": "spot",
     "base": "boner-coin",
     "quote": "tether",
-    "url": "https://bingx.com/en/spot/BONERUSDT/"
+    "delisted": true
   },
   "BONK-USDT": {
     "exchange": "spot",
@@ -663,7 +663,7 @@
     "exchange": "spot",
     "base": "chainbase",
     "quote": "tether",
-    "url": "https://bingx.com/en/spot/CUSDT/"
+    "delisted": true
   },
   "C98-USDT": {
     "exchange": "spot",
@@ -705,7 +705,7 @@
     "exchange": "spot",
     "base": "catizen",
     "quote": "tether",
-    "url": "https://bingx.com/en/spot/CATIUSDT/"
+    "delisted": true
   },
   "CELL-USDT": {
     "exchange": "spot",
@@ -717,7 +717,7 @@
     "exchange": "spot",
     "base": "celer-network",
     "quote": "tether",
-    "url": "https://bingx.com/en/spot/CELRUSDT/"
+    "delisted": true
   },
   "CETUS-USDT": {
     "exchange": "spot",
@@ -789,7 +789,7 @@
     "exchange": "spot",
     "base": "canopy",
     "quote": "tether",
-    "url": "https://bingx.com/en/spot/CNPYUSDT/"
+    "delisted": true
   },
   "COAI-USDT": {
     "exchange": "spot",
@@ -807,7 +807,7 @@
     "exchange": "spot",
     "base": "coinbase-ondo-tokenized-stock",
     "quote": "tether",
-    "url": "https://bingx.com/en/spot/COINONUSDT/"
+    "delisted": true
   },
   "COINX-USDT": {
     "exchange": "spot",
@@ -981,7 +981,7 @@
     "exchange": "spot",
     "base": "dia-data",
     "quote": "tether",
-    "url": "https://bingx.com/en/spot/DIAUSDT/"
+    "delisted": true
   },
   "DMTR-USDT": {
     "exchange": "spot",
@@ -1203,7 +1203,7 @@
     "exchange": "spot",
     "base": "first-digital-usd",
     "quote": "tether",
-    "url": "https://bingx.com/en/spot/FDUSDUSDT/"
+    "delisted": true
   },
   "FET-USDT": {
     "exchange": "spot",
@@ -1293,7 +1293,7 @@
     "exchange": "spot",
     "base": "gravity",
     "quote": "tether",
-    "url": "https://bingx.com/en/spot/GUSDT/"
+    "delisted": true
   },
   "GALA-USDT": {
     "exchange": "spot",
@@ -1311,7 +1311,7 @@
     "exchange": "spot",
     "base": "golem",
     "quote": "tether",
-    "url": "https://bingx.com/en/spot/GLMUSDT/"
+    "delisted": true
   },
   "GLMR-USDT": {
     "exchange": "spot",
@@ -1341,7 +1341,7 @@
     "exchange": "spot",
     "base": "gnosis",
     "quote": "tether",
-    "url": "https://bingx.com/en/spot/GNOUSDT/"
+    "delisted": true
   },
   "GOHOME-USDT": {
     "exchange": "spot",
@@ -1389,7 +1389,7 @@
     "exchange": "spot",
     "base": "griffain",
     "quote": "tether",
-    "url": "https://bingx.com/en/spot/GRIFFAINUSDT/"
+    "delisted": true
   },
   "GRT-USDT": {
     "exchange": "spot",
@@ -1413,7 +1413,7 @@
     "exchange": "spot",
     "base": "superfortune",
     "quote": "tether",
-    "url": "https://bingx.com/en/spot/GUAUSDT/"
+    "delisted": true
   },
   "GWEI-USDT": {
     "exchange": "spot",
@@ -1443,7 +1443,7 @@
     "exchange": "spot",
     "base": "highstreet",
     "quote": "tether",
-    "url": "https://bingx.com/en/spot/HIGHUSDT/"
+    "delisted": true
   },
   "HINT-USDT": {
     "exchange": "spot",
@@ -1467,13 +1467,13 @@
     "exchange": "spot",
     "base": "holoworld",
     "quote": "tether",
-    "url": "https://bingx.com/en/spot/HOLOUSDT/"
+    "delisted": true
   },
   "HOME-USDT": {
     "exchange": "spot",
     "base": "defi-app",
     "quote": "tether",
-    "url": "https://bingx.com/en/spot/HOMEUSDT/"
+    "delisted": true
   },
   "HOODX-USDT": {
     "exchange": "spot",
@@ -1635,7 +1635,7 @@
     "exchange": "spot",
     "base": "katana-network-token",
     "quote": "tether",
-    "url": "https://bingx.com/en/spot/KATUSDT/"
+    "delisted": true
   },
   "KAVA-USDT": {
     "exchange": "spot",
@@ -1671,7 +1671,7 @@
     "exchange": "spot",
     "base": "lagrange",
     "quote": "tether",
-    "url": "https://bingx.com/en/spot/LAUSDT/"
+    "delisted": true
   },
   "LAB-USDT": {
     "exchange": "spot",
@@ -1719,7 +1719,7 @@
     "exchange": "spot",
     "base": "eli-lilly-ondo-tokenized-stock",
     "quote": "tether",
-    "url": "https://bingx.com/en/spot/LLYONUSDT/"
+    "delisted": true
   },
   "LNQ-USDT": {
     "exchange": "spot",
@@ -1743,7 +1743,7 @@
     "exchange": "spot",
     "base": "liquity",
     "quote": "tether",
-    "url": "https://bingx.com/en/spot/LQTYUSDT/"
+    "delisted": true
   },
   "LSK-USDT": {
     "exchange": "spot",
@@ -1791,7 +1791,7 @@
     "exchange": "spot",
     "base": "decentraland",
     "quote": "tether",
-    "url": "https://bingx.com/en/spot/MANAUSDT/"
+    "delisted": true
   },
   "MANTA-USDT": {
     "exchange": "spot",
@@ -1815,7 +1815,7 @@
     "exchange": "spot",
     "base": "mask-network",
     "quote": "tether",
-    "url": "https://bingx.com/en/spot/MASKUSDT/"
+    "delisted": true
   },
   "MBG-USDT": {
     "exchange": "spot",
@@ -1827,7 +1827,7 @@
     "exchange": "spot",
     "base": "magic-eden",
     "quote": "tether",
-    "url": "https://bingx.com/en/spot/MEUSDT/"
+    "delisted": true
   },
   "MEGA-USDT": {
     "exchange": "spot",
@@ -1839,7 +1839,7 @@
     "exchange": "spot",
     "base": "melania-meme",
     "quote": "tether",
-    "url": "https://bingx.com/en/spot/MELANIAUSDT/"
+    "delisted": true
   },
   "MEME-USDT": {
     "exchange": "spot",
@@ -1857,7 +1857,7 @@
     "exchange": "spot",
     "base": "meta-xstock",
     "quote": "tether",
-    "url": "https://bingx.com/en/spot/METAXUSDT/"
+    "delisted": true
   },
   "METEORA-USDT": {
     "exchange": "spot",
@@ -1875,7 +1875,7 @@
     "exchange": "spot",
     "base": "cat-in-a-dogs-world",
     "quote": "tether",
-    "url": "https://bingx.com/en/spot/MEWUSDT/"
+    "delisted": true
   },
   "MITO-USDT": {
     "exchange": "spot",
@@ -1941,7 +1941,7 @@
     "exchange": "spot",
     "base": "microsoft-ondo-tokenized-stock",
     "quote": "tether",
-    "url": "https://bingx.com/en/spot/MSFTONUSDT/"
+    "delisted": true
   },
   "MSTRON-USDT": {
     "exchange": "spot",
@@ -1959,7 +1959,7 @@
     "exchange": "spot",
     "base": "metal",
     "quote": "tether",
-    "url": "https://bingx.com/en/spot/MTLUSDT/"
+    "delisted": true
   },
   "MTV-USDT": {
     "exchange": "spot",
@@ -2079,7 +2079,7 @@
     "exchange": "spot",
     "base": "origin-protocol",
     "quote": "tether",
-    "url": "https://bingx.com/en/spot/OGNUSDT/"
+    "delisted": true
   },
   "OKB-USDT": {
     "exchange": "spot",
@@ -2229,7 +2229,7 @@
     "exchange": "spot",
     "base": "palantir-technologies-ondo-tokenized-stock",
     "quote": "tether",
-    "url": "https://bingx.com/en/spot/PLTRONUSDT/"
+    "delisted": true
   },
   "PLUME-USDT": {
     "exchange": "spot",
@@ -2241,7 +2241,7 @@
     "exchange": "spot",
     "base": "peanut-the-squirrel",
     "quote": "tether",
-    "url": "https://bingx.com/en/spot/PNUTUSDT/"
+    "delisted": true
   },
   "POL-USDT": {
     "exchange": "spot",
@@ -2283,7 +2283,7 @@
     "exchange": "spot",
     "base": "perle",
     "quote": "tether",
-    "url": "https://bingx.com/en/spot/PRLUSDT/"
+    "delisted": true
   },
   "PROM-USDT": {
     "exchange": "spot",
@@ -2325,7 +2325,7 @@
     "exchange": "spot",
     "base": "vulcan-forged",
     "quote": "tether",
-    "url": "https://bingx.com/en/spot/PYRUSDT/"
+    "delisted": true
   },
   "PYTH-USDT": {
     "exchange": "spot",
@@ -2361,7 +2361,7 @@
     "exchange": "spot",
     "base": "invesco-qqq-etf-ondo-tokenized-etf",
     "quote": "tether",
-    "url": "https://bingx.com/en/spot/QQQONUSDT/"
+    "delisted": true
   },
   "RAD-USDT": {
     "exchange": "spot",
@@ -2379,13 +2379,13 @@
     "exchange": "spot",
     "base": "rats",
     "quote": "tether",
-    "url": "https://bingx.com/en/spot/RATSUSDT/"
+    "delisted": true
   },
   "RAVE-USDT": {
     "exchange": "spot",
     "base": "ravedao",
     "quote": "tether",
-    "url": "https://bingx.com/en/spot/RAVEUSDT/"
+    "delisted": true
   },
   "RAY-USDT": {
     "exchange": "spot",
@@ -2403,7 +2403,7 @@
     "exchange": "spot",
     "base": "recall",
     "quote": "tether",
-    "url": "https://bingx.com/en/spot/RECALLUSDT/"
+    "delisted": true
   },
   "RENDER-USDT": {
     "exchange": "spot",
@@ -2439,13 +2439,13 @@
     "exchange": "spot",
     "base": "ronin",
     "quote": "tether",
-    "url": "https://bingx.com/en/spot/RONUSDT/"
+    "delisted": true
   },
   "RPL-USDT": {
     "exchange": "spot",
     "base": "rocket-pool",
     "quote": "tether",
-    "url": "https://bingx.com/en/spot/RPLUSDT/"
+    "delisted": true
   },
   "RSR-USDT": {
     "exchange": "spot",
@@ -2505,7 +2505,7 @@
     "exchange": "spot",
     "base": "sats-ordinals",
     "quote": "tether",
-    "url": "https://bingx.com/en/spot/SATSUSDT/"
+    "delisted": true
   },
   "SCR-USDT": {
     "exchange": "spot",
@@ -2529,7 +2529,7 @@
     "exchange": "spot",
     "base": "safepal",
     "quote": "tether",
-    "url": "https://bingx.com/en/spot/SFPUSDT/"
+    "delisted": true
   },
   "SHELL-USDT": {
     "exchange": "spot",
@@ -2601,7 +2601,7 @@
     "exchange": "spot",
     "base": "smooth-love-potion",
     "quote": "tether",
-    "url": "https://bingx.com/en/spot/SLPUSDT/"
+    "delisted": true
   },
   "SLVON-USDT": {
     "exchange": "spot",
@@ -2613,7 +2613,7 @@
     "exchange": "spot",
     "base": "solstice",
     "quote": "tether",
-    "url": "https://bingx.com/en/spot/SLXUSDT/"
+    "delisted": true
   },
   "SMART-USDT": {
     "exchange": "spot",
@@ -2655,7 +2655,7 @@
     "exchange": "spot",
     "base": "sonic-svm",
     "quote": "tether",
-    "url": "https://bingx.com/en/spot/SONICUSDT/"
+    "delisted": true
   },
   "SOSO-USDT": {
     "exchange": "spot",
@@ -2673,7 +2673,7 @@
     "exchange": "spot",
     "base": "spark",
     "quote": "tether",
-    "url": "https://bingx.com/en/spot/SPKUSDT/"
+    "delisted": true
   },
   "SPORTFUN-USDT": {
     "exchange": "spot",
@@ -2709,7 +2709,7 @@
     "exchange": "spot",
     "base": "stable",
     "quote": "tether",
-    "url": "https://bingx.com/en/spot/STABLEUSDT/"
+    "delisted": true
   },
   "STBL-USDT": {
     "exchange": "spot",
@@ -2727,7 +2727,7 @@
     "exchange": "spot",
     "base": "stakestone",
     "quote": "tether",
-    "url": "https://bingx.com/en/spot/STOUSDT/"
+    "delisted": true
   },
   "STONK-USDT": {
     "exchange": "spot",
@@ -2775,7 +2775,7 @@
     "exchange": "spot",
     "base": "sun-token",
     "quote": "tether",
-    "url": "https://bingx.com/en/spot/SUNUSDT/"
+    "delisted": true
   },
   "SUPER-USDT": {
     "exchange": "spot",
@@ -2799,7 +2799,7 @@
     "exchange": "spot",
     "base": "swarms",
     "quote": "tether",
-    "url": "https://bingx.com/en/spot/SWARMSUSDT/"
+    "delisted": true
   },
   "SWCH-USDT": {
     "exchange": "spot",
@@ -2829,7 +2829,7 @@
     "exchange": "spot",
     "base": "threshold-network",
     "quote": "tether",
-    "url": "https://bingx.com/en/spot/TUSDT/"
+    "delisted": true
   },
   "TA-USDT": {
     "exchange": "spot",
@@ -2859,7 +2859,7 @@
     "exchange": "spot",
     "base": "thena",
     "quote": "tether",
-    "url": "https://bingx.com/en/spot/THEUSDT/"
+    "delisted": true
   },
   "THETA-USDT": {
     "exchange": "spot",
@@ -2871,7 +2871,7 @@
     "exchange": "spot",
     "base": "theoriq",
     "quote": "tether",
-    "url": "https://bingx.com/en/spot/THQUSDT/"
+    "delisted": true
   },
   "TIA-USDT": {
     "exchange": "spot",
@@ -2985,7 +2985,7 @@
     "exchange": "spot",
     "base": "tesla-xstock",
     "quote": "tether",
-    "url": "https://bingx.com/en/spot/TSLAXUSDT/"
+    "delisted": true
   },
   "TST-USDT": {
     "exchange": "spot",
@@ -3003,7 +3003,7 @@
     "exchange": "spot",
     "base": "true-usd",
     "quote": "tether",
-    "url": "https://bingx.com/en/spot/TUSDUSDT/"
+    "delisted": true
   },
   "TUT-USDT": {
     "exchange": "spot",
@@ -3033,7 +3033,7 @@
     "exchange": "spot",
     "base": "unibase",
     "quote": "tether",
-    "url": "https://bingx.com/en/spot/UBUSDT/"
+    "delisted": true
   },
   "ULTIMA-USDC": {
     "exchange": "spot",
@@ -3177,7 +3177,7 @@
     "exchange": "spot",
     "base": "vision",
     "quote": "tether",
-    "url": "https://bingx.com/en/spot/VSNUSDT/"
+    "delisted": true
   },
   "VVV-USDT": {
     "exchange": "spot",
@@ -3201,7 +3201,7 @@
     "exchange": "spot",
     "base": "wax",
     "quote": "tether",
-    "url": "https://bingx.com/en/spot/WAXPUSDT/"
+    "delisted": true
   },
   "WBTC-USDT": {
     "exchange": "spot",
@@ -3345,7 +3345,7 @@
     "exchange": "spot",
     "base": "straitsx-xusd",
     "quote": "tether",
-    "url": "https://bingx.com/en/spot/XUSDUSDT/"
+    "delisted": true
   },
   "XVG-USDT": {
     "exchange": "spot",
@@ -3387,7 +3387,7 @@
     "exchange": "spot",
     "base": "zerobase",
     "quote": "tether",
-    "url": "https://bingx.com/en/spot/ZBTUSDT/"
+    "delisted": true
   },
   "ZEC-USDT": {
     "exchange": "spot",
@@ -3435,7 +3435,7 @@
     "exchange": "spot",
     "base": "zora",
     "quote": "tether",
-    "url": "https://bingx.com/en/spot/ZORAUSDT/"
+    "delisted": true
   },
   "ZRO-USDT": {
     "exchange": "spot",
@@ -3447,6 +3447,6 @@
     "exchange": "spot",
     "base": "0x",
     "quote": "tether",
-    "url": "https://bingx.com/en/spot/ZRXUSDT/"
+    "delisted": true
   }
 }
