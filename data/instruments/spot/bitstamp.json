@@ -179,6 +179,18 @@
     "quote": "usd",
     "url": "https://www.bitstamp.net/trade/billusd/"
   },
+  "BIO/EUR": {
+    "exchange": "spot",
+    "base": "bio-protocol",
+    "quote": "euro",
+    "url": "https://www.bitstamp.net/trade/bioeur/"
+  },
+  "BIO/USD": {
+    "exchange": "spot",
+    "base": "bio-protocol",
+    "quote": "usd",
+    "url": "https://www.bitstamp.net/trade/biousd/"
+  },
   "BNB/EUR": {
     "exchange": "spot",
     "base": "bnb",
@@ -473,6 +485,12 @@
     "quote": "tether",
     "url": "https://www.bitstamp.net/trade/eurcvusdt/"
   },
+  "FARTCOIN/EUR": {
+    "exchange": "spot",
+    "base": "fartcoin",
+    "quote": "euro",
+    "url": "https://www.bitstamp.net/trade/fartcoineur/"
+  },
   "FARTCOIN/USD": {
     "exchange": "spot",
     "base": "fartcoin",
@@ -520,6 +538,18 @@
     "base": "british-pound",
     "quote": "usd",
     "url": "https://www.bitstamp.net/trade/gbpusd/"
+  },
+  "GRAM/EUR": {
+    "exchange": "spot",
+    "base": "toncoin",
+    "quote": "euro",
+    "url": "https://www.bitstamp.net/trade/grameur/"
+  },
+  "GRAM/USD": {
+    "exchange": "spot",
+    "base": "toncoin",
+    "quote": "usd",
+    "url": "https://www.bitstamp.net/trade/gramusd/"
   },
   "GRT/EUR": {
     "exchange": "spot",
@@ -869,6 +899,18 @@
     "quote": "usd",
     "url": "https://www.bitstamp.net/trade/polusd/"
   },
+  "PONS/EUR": {
+    "exchange": "spot",
+    "base": "pons",
+    "quote": "euro",
+    "url": "https://www.bitstamp.net/trade/ponseur/"
+  },
+  "PONS/USD": {
+    "exchange": "spot",
+    "base": "pons",
+    "quote": "usd",
+    "url": "https://www.bitstamp.net/trade/ponsusd/"
+  },
   "POPCAT/EUR": {
     "exchange": "spot",
     "base": "popcat",
@@ -1001,6 +1043,18 @@
     "quote": "usd",
     "url": "https://www.bitstamp.net/trade/seiusd/"
   },
+  "SENT/EUR": {
+    "exchange": "spot",
+    "base": "sentient",
+    "quote": "euro",
+    "url": "https://www.bitstamp.net/trade/senteur/"
+  },
+  "SENT/USD": {
+    "exchange": "spot",
+    "base": "sentient",
+    "quote": "usd",
+    "url": "https://www.bitstamp.net/trade/sentusd/"
+  },
   "SGD/USD": {
     "exchange": "spot",
     "base": "singapore-dollar",
@@ -1125,13 +1179,13 @@
     "exchange": "spot",
     "base": "toncoin",
     "quote": "euro",
-    "url": "https://www.bitstamp.net/trade/toneur/"
+    "delisted": true
   },
   "TON/USD": {
     "exchange": "spot",
     "base": "toncoin",
     "quote": "usd",
-    "url": "https://www.bitstamp.net/trade/tonusd/"
+    "delisted": true
   },
   "TRAC/EUR": {
     "exchange": "spot",
@@ -1252,6 +1306,18 @@
     "base": "wormhole",
     "quote": "usd",
     "url": "https://www.bitstamp.net/trade/wusd/"
+  },
+  "WECAN/EUR": {
+    "exchange": "spot",
+    "base": "wecan",
+    "quote": "euro",
+    "url": "https://www.bitstamp.net/trade/wecaneur/"
+  },
+  "WECAN/USD": {
+    "exchange": "spot",
+    "base": "wecan",
+    "quote": "usd",
+    "url": "https://www.bitstamp.net/trade/wecanusd/"
   },
   "WIF/EUR": {
     "exchange": "spot",
@@ -1414,6 +1480,18 @@
     "base": "zcash",
     "quote": "usd",
     "url": "https://www.bitstamp.net/trade/zecusd/"
+  },
+  "ZK/EUR": {
+    "exchange": "spot",
+    "base": "zksync",
+    "quote": "euro",
+    "url": "https://www.bitstamp.net/trade/zkeur/"
+  },
+  "ZK/USD": {
+    "exchange": "spot",
+    "base": "zksync",
+    "quote": "usd",
+    "url": "https://www.bitstamp.net/trade/zkusd/"
   },
   "ZORA/EUR": {
     "exchange": "spot",
