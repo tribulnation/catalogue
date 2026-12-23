@@ -36,16 +36,18 @@ Settlement is the vault's collateral, resolved by its contract address through t
 chain's own asset translations (`data/asset_translations/<chain>.json`).
 
 A pair is listed in a vault when:
-- the chain lists it: `pairInfos.maxLeverages[i]` is not 1 (1 marks a delisted pair).
-  MegaETH reports 1 for every pair, so there a pair is listed when any active vault
-  charges it funding or borrowing, or holds open interest in it;
+- the chain lists it: `pairInfos.maxLeverages[i]` is not 1 (1 marks a delisted pair);
 - and the vault gives it an open-interest cap (`pairOis[i].beforeV10.max` > 0).
 
-A vault that takes no new trades keeps its instruments, marked `delisted` (and without a
-`url`), so positions still open on it map: one whose collateral the backend reports
-inactive (`isActive` false: the contracts refuse new trades on it), and one in
-`CLOSE_ONLY`. DAI is close-only since 2025-11-12 although the backend and the contracts
-still report it active (no machine-readable signal exists, see `CLOSE_ONLY`).
+A delisted pair keeps its instruments too, marked `delisted` (and without a `url`), because
+trades opened before can still be open. One whose ticker is not mapped is skipped.
+
+A vault that takes no new trades keeps its instruments the same way: every vault of a chain
+whose `tradingState` is not 0 (MegaETH is close-only, 1, since 2026-09-28), one whose
+collateral the backend reports inactive (`isActive` false: the contracts refuse new trades
+on it), and one in `CLOSE_ONLY`. DAI is close-only since 2025-11-12 although the backend
+and the contracts still report it active (no machine-readable signal exists, see
+`CLOSE_ONLY`).
 
 `quote` is the index currency (`usd`, or the FX pair's quote). `quanto` is left out when
 the collateral is pegged to the quote, and is `true` on every other instrument: dollar
@@ -142,6 +144,7 @@ def record(raw: Mapping[str, Any]) -> dict[str, Any]:
     vaults.append({'symbol': c['symbol'], 'address': c['collateral'], 'active': bool(c.get('isActive')), 'pairs': rows})
   return {
     'refreshed': raw.get('lastRefreshed'),
+    'trading_state': raw['tradingState'],
     'groups': [g['name'] for g in raw['groups']],
     'pairs': pairs,
     'collaterals': vaults,
@@ -168,6 +171,7 @@ def dump_fixture(fixture: Mapping[str, Any]) -> str:
     chains.append(
       f'  {json.dumps(chain)}: {{\n'
       f'    "refreshed": {json.dumps(f["refreshed"])},\n'
+      f'    "trading_state": {json.dumps(f["trading_state"])},\n'
       f'    "groups": {json.dumps(f["groups"])},\n'
       f'    "pairs": {rows(f["pairs"], "    ")},\n'
       f'    "collaterals": [\n{vaults}\n    ]\n'
@@ -177,20 +181,6 @@ def dump_fixture(fixture: Mapping[str, Any]) -> str:
 
 
 # --- generation --------------------------------------------------------------
-
-def listed(chain: Mapping[str, Any]) -> list[list[bool]]:
-  """`[vault][pair]`: whether each vault lists each pair (module docstring)."""
-  pairs = chain['pairs']
-  vaults = chain['collaterals']
-  if all(p[3] == 1 for p in pairs):
-    on_chain = [
-      any(c['pairs'][i][1] or int(c['pairs'][i][2]) > 0 or int(c['pairs'][i][3]) > 0 for c in vaults)
-      for i in range(len(pairs))
-    ]
-  else:
-    on_chain = [p[3] != 1 for p in pairs]
-  return [[on_chain[i] and int(c['pairs'][i][0]) > 0 for i in range(len(pairs))] for c in vaults]
-
 
 def app_pair(pairs: list[list], fragment: str) -> int | None:
   """The pair index gains.trade opens for `/trading#<fragment>` on a chain with `pairs`,
@@ -235,21 +225,24 @@ def instruments(fixture: Mapping[str, Any], tickers: Mapping[str, str] | None = 
   for chain_id in sorted(fixture):
     chain = fixture[chain_id]
     addresses = {k.lower(): v for k, v in _translations(chain_id).items()}
-    for vault, flags in zip(chain['collaterals'], listed(chain)):
+    for vault in chain['collaterals']:
       exchange = f'{chain_id}-{vault["symbol"].lower()}'
-      close_only = not vault['active'] or vault['symbol'] in CLOSE_ONLY
+      close_only = chain['trading_state'] != 0 or not vault['active'] or vault['symbol'] in CLOSE_ONLY
       settlement = addresses.get(vault['address'].lower())
       if settlement is None:
         unknown.setdefault(f'collateral {vault["address"]} ({vault["symbol"]})', set()).add(chain_id)
         continue
       peg = _pegged_to(settlement)
-      for i, (base_ticker, quote_ticker, _, _) in enumerate(chain['pairs']):
-        if not flags[i]:
+      for i, (base_ticker, quote_ticker, _, max_leverage) in enumerate(chain['pairs']):
+        if int(vault['pairs'][i][0]) == 0:
           continue
+        delisted = max_leverage == 1
         ticker = _SECOND_LISTING.sub('', base_ticker)
         if ticker in EXCLUDED:
           continue
         missing = [t for t in (ticker, quote_ticker) if t not in tickers]
+        if missing and delisted:
+          continue
         for t in missing:
           unknown.setdefault(t, set()).add(f'{exchange}:{base_ticker}/{quote_ticker}')
         if missing:
@@ -259,7 +252,7 @@ def instruments(fixture: Mapping[str, Any], tickers: Mapping[str, str] | None = 
         if inst['quote'] != peg:
           # P&L is a fixed share of the collateral per index point: no exchange rate applied.
           inst['quanto'] = True
-        if close_only:
+        if close_only or delisted:
           inst['delisted'] = True
         else:
           inst['url'] = gtrade_url(id, inst, {})

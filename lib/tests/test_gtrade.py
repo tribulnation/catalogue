@@ -15,12 +15,14 @@ sys.path.insert(0, str(ROOT / 'scripts'))
 import gtrade  # noqa: E402  # pyright: ignore[reportMissingImports]
 
 
-def chain(pairs: list[list], vaults: dict[str, list[list]], inactive: tuple[str, ...] = ()) -> dict:
+def chain(pairs: list[list], vaults: dict[str, list[list]], inactive: tuple[str, ...] = (),
+          trading_state: int = 0) -> dict:
   """A minimal recorded chain: `pairs` as `[from, to, group, maxLeverage]`, each vault's
   rows as `[oiCap, fundingEnabled, borrowingRate, oiTokens]`; `inactive` names the
-  collateral symbols the backend reports `isActive` false."""
+  collateral symbols the backend reports `isActive` false; `trading_state` 1 is a
+  close-only chain."""
   return {
-    'refreshed': None, 'groups': ['crypto'], 'pairs': pairs,
+    'refreshed': None, 'trading_state': trading_state, 'groups': ['crypto'], 'pairs': pairs,
     'collaterals': [{'symbol': s, 'address': a, 'active': s not in inactive, 'pairs': rows} for (s, a), rows in
                     ((tuple(k.split('@')), v) for k, v in vaults.items())],
   }
@@ -46,8 +48,9 @@ class GtradeTest(unittest.TestCase):
     self.assertEqual(text, gtrade.dump_fixture(json.loads(text)))
 
   def test_listing_vaults_and_quanto(self):
-    """One instrument per vault; delisted pairs (maxLeverage 1) and vaults without an OI
-    cap are left out; quanto wherever the quote is not the collateral's peg (FX on USDC,
+    """One instrument per vault; vaults without an OI cap are left out; a delisted pair
+    (maxLeverage 1) is kept as `delisted` without a URL, or skipped when its ticker is not
+    mapped; quanto wherever the quote is not the collateral's peg (FX on USDC,
     dollar pairs and FX on WETH alike)."""
     fx = {'arbitrum': chain(
       [['BTC', 'USD', 0, 0], ['ETH', 'USD', 0, 1], ['USD', 'JPY', 0, 0], ['TSLA_1', 'USD', 0, 0], ['TSLA', 'USD', 0, 1]],
@@ -55,8 +58,12 @@ class GtradeTest(unittest.TestCase):
        WETH: [['1', False, '0', '0'], ['1', False, '0', '0'], ['1', False, '0', '0'], ['1', False, '0', '0'], ['1', False, '0', '0']]},
     )}
     out = gtrade.instruments(fx, TICKERS)
-    self.assertEqual(list(out), ['arbitrum-usdc:BTC/USD', 'arbitrum-usdc:USD/JPY',
-                                 'arbitrum-weth:BTC/USD', 'arbitrum-weth:TSLA_1/USD', 'arbitrum-weth:USD/JPY'])
+    self.assertEqual(list(out), ['arbitrum-usdc:BTC/USD', 'arbitrum-usdc:TSLA/USD', 'arbitrum-usdc:USD/JPY',
+                                 'arbitrum-weth:BTC/USD', 'arbitrum-weth:TSLA/USD', 'arbitrum-weth:TSLA_1/USD',
+                                 'arbitrum-weth:USD/JPY'])
+    self.assertIs(out['arbitrum-usdc:TSLA/USD']['delisted'], True)
+    self.assertNotIn('url', out['arbitrum-usdc:TSLA/USD'])
+    self.assertNotIn('delisted', out['arbitrum-weth:TSLA_1/USD'])
     self.assertNotIn('quanto', out['arbitrum-usdc:BTC/USD'])
     self.assertIs(out['arbitrum-usdc:USD/JPY']['quanto'], True)
     self.assertIs(out['arbitrum-weth:BTC/USD']['quanto'], True)
@@ -94,14 +101,16 @@ class GtradeTest(unittest.TestCase):
     for id, inst in seconds.items():
       self.assertEqual(inst.get('url'), 'https://gains.trade/trading#' + id.split(':')[1].split('_')[0] + '-USD', id)
 
-  def test_chain_reporting_max_leverage_1_everywhere_lists_by_activity(self):
-    """MegaETH reports maxLeverage 1 for every pair; there funding, borrowing or open
-    interest marks a listed pair."""
-    fx = {'arbitrum': chain(
-      [['BTC', 'USD', 0, 1], ['TSLA', 'USD', 0, 1], ['USD', 'JPY', 0, 1]],
-      {USDC: [['1', True, '0', '0'], ['1', False, '0', '0'], ['1', False, '0', '7']]},
-    )}
-    self.assertEqual(list(gtrade.instruments(fx, TICKERS)), ['arbitrum-usdc:BTC/USD', 'arbitrum-usdc:USD/JPY'])
+  def test_close_only_chain_is_kept_delisted(self):
+    """On a chain that only takes closes (MegaETH) every instrument is delisted, also a
+    pair whose maxLeverage is not 1."""
+    fx = {'arbitrum': chain([['BTC', 'USD', 0, 1], ['USD', 'JPY', 0, 0]], {USDC: [['1', True, '0', '7']] * 2},
+                            trading_state=1)}
+    out = gtrade.instruments(fx, TICKERS)
+    self.assertEqual(list(out), ['arbitrum-usdc:BTC/USD', 'arbitrum-usdc:USD/JPY'])
+    for id, inst in out.items():
+      self.assertIs(inst['delisted'], True, id)
+      self.assertNotIn('url', inst)
 
   def test_unknown_ticker_fails_with_list(self):
     """A new listing is not guessed: the run fails naming every unmapped ticker."""
@@ -132,11 +141,11 @@ class GtradeTest(unittest.TestCase):
     self.assertIn('url', out['arbitrum-usdc:BTC/USD'])
 
   def test_committed_dai_instruments_are_delisted(self):
-    """Every DAI instrument in the committed file is delisted, and only those."""
+    """Every DAI instrument in the committed file is delisted."""
     out = json.loads(gtrade.OUTPUT.read_text())
     dai = {k for k, v in out.items() if v['exchange'].endswith('-dai')}
     self.assertTrue(dai)
-    self.assertEqual({k for k, v in out.items() if v.get('delisted')}, dai)
+    self.assertTrue(all(out[k].get('delisted') for k in dai))
 
   def test_committed_quanto_is_uniform(self):
     """gTrade pays every pair the same way, so every committed instrument whose quote
