@@ -117,9 +117,8 @@ def _int(x: Any) -> int:
 def record(raw: Mapping[str, Any]) -> dict[str, Any]:
   """The fields of one chain's `trading-variables` response that the generator reads.
 
-  `pairs[i]` is `[from, to, groupIndex, maxLeverage]`; a vault's `pairs[i]` is
-  `[oiCap, fundingFeesEnabled, borrowingRatePerSecondP, oiTokens]`, all aligned on
-  gTrade's pair index.
+  `pairs[i]` is `[from, to, groupIndex, maxLeverage]`; a vault's `pairs[i]` is its
+  open-interest cap, aligned on gTrade's pair index.
   """
   max_leverages = raw['pairInfos']['maxLeverages']
   pairs = [
@@ -129,19 +128,8 @@ def record(raw: Mapping[str, Any]) -> dict[str, Any]:
   vaults = []
   for c in raw['collaterals']:
     ois = c['pairOis']
-    funding = c['fundingFees']['pairParams']
-    borrowing = c['borrowingFees'].get('v2', {}).get('pairParams', [])
-    rows = []
-    for i in range(len(pairs)):
-      oi = ois[i] if i < len(ois) else {}
-      tokens = oi.get('token', {})
-      rows.append([
-        str(_int(oi.get('beforeV10', {}).get('max'))),
-        bool(funding[i].get('fundingFeesEnabled')) if i < len(funding) else False,
-        str(_int(borrowing[i].get('borrowingRatePerSecondP'))) if i < len(borrowing) else '0',
-        str(_int(tokens.get('oiLongToken')) + _int(tokens.get('oiShortToken'))),
-      ])
-    vaults.append({'symbol': c['symbol'], 'address': c['collateral'], 'active': bool(c.get('isActive')), 'pairs': rows})
+    caps = [str(_int(ois[i].get('beforeV10', {}).get('max'))) if i < len(ois) else '0' for i in range(len(pairs))]
+    vaults.append({'symbol': c['symbol'], 'address': c['collateral'], 'active': bool(c.get('isActive')), 'pairs': caps})
   return {
     'refreshed': raw.get('lastRefreshed'),
     'trading_state': raw['tradingState'],
@@ -234,7 +222,7 @@ def instruments(fixture: Mapping[str, Any], tickers: Mapping[str, str] | None = 
         continue
       peg = _pegged_to(settlement)
       for i, (base_ticker, quote_ticker, _, max_leverage) in enumerate(chain['pairs']):
-        if int(vault['pairs'][i][0]) == 0:
+        if int(vault['pairs'][i]) == 0:
           continue
         delisted = max_leverage == 1
         ticker = _SECOND_LISTING.sub('', base_ticker)

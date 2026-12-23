@@ -18,7 +18,7 @@ import gtrade  # noqa: E402  # pyright: ignore[reportMissingImports]
 def chain(pairs: list[list], vaults: dict[str, list[list]], inactive: tuple[str, ...] = (),
           trading_state: int = 0) -> dict:
   """A minimal recorded chain: `pairs` as `[from, to, group, maxLeverage]`, each vault's
-  rows as `[oiCap, fundingEnabled, borrowingRate, oiTokens]`; `inactive` names the
+  open-interest caps; `inactive` names the
   collateral symbols the backend reports `isActive` false; `trading_state` 1 is a
   close-only chain."""
   return {
@@ -54,8 +54,8 @@ class GtradeTest(unittest.TestCase):
     dollar pairs and FX on WETH alike)."""
     fx = {'arbitrum': chain(
       [['BTC', 'USD', 0, 0], ['ETH', 'USD', 0, 1], ['USD', 'JPY', 0, 0], ['TSLA_1', 'USD', 0, 0], ['TSLA', 'USD', 0, 1]],
-      {USDC: [['1', False, '0', '0'], ['1', False, '0', '0'], ['1', False, '0', '0'], ['0', False, '0', '0'], ['1', False, '0', '0']],
-       WETH: [['1', False, '0', '0'], ['1', False, '0', '0'], ['1', False, '0', '0'], ['1', False, '0', '0'], ['1', False, '0', '0']]},
+      {USDC: ['1', '1', '1', '0', '1'],
+       WETH: ['1', '1', '1', '1', '1']},
     )}
     out = gtrade.instruments(fx, TICKERS)
     self.assertEqual(list(out), ['arbitrum-usdc:BTC/USD', 'arbitrum-usdc:TSLA/USD', 'arbitrum-usdc:USD/JPY',
@@ -87,7 +87,7 @@ class GtradeTest(unittest.TestCase):
   def test_url_the_app_opens_elsewhere_fails(self):
     """A listed pair whose URL the app routes to another pair index fails the run: here
     the plain TSLA, which `#TSLA-USD` no longer opens once TSLA_1 exists."""
-    fx = {'arbitrum': chain([['TSLA', 'USD', 0, 0], ['TSLA_1', 'USD', 0, 0]], {USDC: [['1', False, '0', '0']] * 2})}
+    fx = {'arbitrum': chain([['TSLA', 'USD', 0, 0], ['TSLA_1', 'USD', 0, 0]], {USDC: ['1'] * 2})}
     with self.assertRaises(ValueError) as e:
       gtrade.instruments(fx, TICKERS)
     self.assertIn('arbitrum-usdc:TSLA/USD: https://gains.trade/trading#TSLA-USD', str(e.exception))
@@ -104,7 +104,7 @@ class GtradeTest(unittest.TestCase):
   def test_close_only_chain_is_kept_delisted(self):
     """On a chain that only takes closes (MegaETH) every instrument is delisted, also a
     pair whose maxLeverage is not 1."""
-    fx = {'arbitrum': chain([['BTC', 'USD', 0, 1], ['USD', 'JPY', 0, 0]], {USDC: [['1', True, '0', '7']] * 2},
+    fx = {'arbitrum': chain([['BTC', 'USD', 0, 1], ['USD', 'JPY', 0, 0]], {USDC: ['1'] * 2},
                             trading_state=1)}
     out = gtrade.instruments(fx, TICKERS)
     self.assertEqual(list(out), ['arbitrum-usdc:BTC/USD', 'arbitrum-usdc:USD/JPY'])
@@ -116,7 +116,7 @@ class GtradeTest(unittest.TestCase):
     """A new listing is not guessed: the run fails naming every unmapped ticker."""
     fx = {'arbitrum': chain(
       [['NEWCOIN', 'USD', 0, 0], ['BRUN', 'USD', 0, 0], ['BTC', 'CHF', 0, 0]],
-      {USDC: [['1', False, '0', '0']] * 3},
+      {USDC: ['1'] * 3},
     )}
     with self.assertRaises(ValueError) as e:
       gtrade.instruments(fx, TICKERS)
@@ -129,7 +129,7 @@ class GtradeTest(unittest.TestCase):
     """A vault that takes no new trades (DAI, in CLOSE_ONLY; or one the backend reports
     inactive) keeps its instruments, so open positions still map, marked `delisted` and
     without a trading-page URL; the other vaults are untouched."""
-    rows = [['1', False, '0', '0'], ['1', False, '0', '0']]
+    rows = ['1', '1']
     fx = {'arbitrum': chain([['BTC', 'USD', 0, 0], ['ETH', 'USD', 0, 1]], {USDC: rows, DAI: rows, WETH: rows},
                             inactive=('WETH',))}
     out = gtrade.instruments(fx, TICKERS)
