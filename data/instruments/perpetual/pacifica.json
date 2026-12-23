@@ -20,6 +20,13 @@
     "settlement": "usd-coin",
     "url": "https://app.pacifica.fi/trade/ADA"
   },
+  "ANT": {
+    "exchange": "perp",
+    "base": "anthropic",
+    "quote": "usd-coin",
+    "settlement": "usd-coin",
+    "url": "https://app.pacifica.fi/trade/ANT"
+  },
   "ARB": {
     "exchange": "perp",
     "base": "arbitrum",
@@ -321,6 +328,13 @@
     "settlement": "usd-coin",
     "url": "https://app.pacifica.fi/trade/PUMP"
   },
+  "QQQ": {
+    "exchange": "perp",
+    "base": "invesco-qqq",
+    "quote": "usd-coin",
+    "settlement": "usd-coin",
+    "url": "https://app.pacifica.fi/trade/QQQ"
+  },
   "SAMSUNG": {
     "exchange": "perp",
     "base": "samsung-electronics",
@@ -348,6 +362,13 @@
     "quote": "tether",
     "settlement": "usd-coin",
     "url": "https://app.pacifica.fi/trade/SOL"
+  },
+  "SP500": {
+    "exchange": "perp",
+    "base": "sp-500-index",
+    "quote": "usd-coin",
+    "settlement": "usd-coin",
+    "url": "https://app.pacifica.fi/trade/SP500"
   },
   "SPCX": {
     "exchange": "perp",
@@ -488,6 +509,13 @@
     "quote": "tether",
     "settlement": "usd-coin",
     "url": "https://app.pacifica.fi/trade/XRP"
+  },
+  "XTEN": {
+    "exchange": "perp",
+    "base": "extended",
+    "quote": "tether",
+    "settlement": "usd-coin",
+    "url": "https://app.pacifica.fi/trade/XTEN"
   },
   "ZEC": {
     "exchange": "perp",
