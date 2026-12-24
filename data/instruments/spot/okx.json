@@ -9,7 +9,7 @@
     "exchange": "spot",
     "base": "1inch",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/1inch-usd"
+    "delisted": true
   },
   "1INCH-USDC": {
     "exchange": "spot",
@@ -75,7 +75,7 @@
     "exchange": "spot",
     "base": "aave",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/aave-usd"
+    "delisted": true
   },
   "AAVE-USDC": {
     "exchange": "spot",
@@ -93,25 +93,25 @@
     "exchange": "spot",
     "base": "fusionist",
     "quote": "euro",
-    "url": "https://www.okx.com/trade-spot/ace-eur"
+    "delisted": true
   },
   "ACE-USD": {
     "exchange": "spot",
     "base": "fusionist",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/ace-usd"
+    "delisted": true
   },
   "ACE-USDC": {
     "exchange": "spot",
     "base": "fusionist",
     "quote": "usd-coin",
-    "url": "https://www.okx.com/trade-spot/ace-usdc"
+    "delisted": true
   },
   "ACE-USDT": {
     "exchange": "spot",
     "base": "fusionist",
     "quote": "tether",
-    "url": "https://www.okx.com/trade-spot/ace-usdt"
+    "delisted": true
   },
   "ACH-EUR": {
     "exchange": "spot",
@@ -141,7 +141,7 @@
     "exchange": "spot",
     "base": "act-i-the-ai-prophecy",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/act-usd"
+    "delisted": true
   },
   "ACT-USDT": {
     "exchange": "spot",
@@ -165,7 +165,7 @@
     "exchange": "spot",
     "base": "cardano",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/ada-usd"
+    "delisted": true
   },
   "ADA-USDC": {
     "exchange": "spot",
@@ -309,7 +309,7 @@
     "exchange": "spot",
     "base": "algorand",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/algo-usd"
+    "delisted": true
   },
   "ALGO-USDC": {
     "exchange": "spot",
@@ -387,7 +387,7 @@
     "exchange": "spot",
     "base": "apecoin",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/ape-usd"
+    "delisted": true
   },
   "APE-USDC": {
     "exchange": "spot",
@@ -441,7 +441,7 @@
     "exchange": "spot",
     "base": "aptos",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/apt-usd"
+    "delisted": true
   },
   "APT-USDC": {
     "exchange": "spot",
@@ -465,7 +465,7 @@
     "exchange": "spot",
     "base": "arweave",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/ar-usd"
+    "delisted": true
   },
   "AR-USDC": {
     "exchange": "spot",
@@ -495,7 +495,7 @@
     "exchange": "spot",
     "base": "arbitrum",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/arb-usd"
+    "delisted": true
   },
   "ARB-USDC": {
     "exchange": "spot",
@@ -543,7 +543,7 @@
     "exchange": "spot",
     "base": "arkham",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/arkm-usd"
+    "delisted": true
   },
   "ARKM-USDC": {
     "exchange": "spot",
@@ -591,7 +591,7 @@
     "exchange": "spot",
     "base": "aster",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/aster-usd"
+    "delisted": true
   },
   "ASTER-USDC": {
     "exchange": "spot",
@@ -615,7 +615,7 @@
     "exchange": "spot",
     "base": "astar",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/astr-usd"
+    "delisted": true
   },
   "ASTR-USDC": {
     "exchange": "spot",
@@ -645,7 +645,7 @@
     "exchange": "spot",
     "base": "aethir",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/ath-usd"
+    "delisted": true
   },
   "ATH-USDC": {
     "exchange": "spot",
@@ -669,7 +669,7 @@
     "exchange": "spot",
     "base": "cosmos",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/atom-usd"
+    "delisted": true
   },
   "ATOM-USDC": {
     "exchange": "spot",
@@ -729,7 +729,7 @@
     "exchange": "spot",
     "base": "avalanche",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/avax-usd"
+    "delisted": true
   },
   "AVAX-USDC": {
     "exchange": "spot",
@@ -753,7 +753,7 @@
     "exchange": "spot",
     "base": "avantis",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/avnt-usd"
+    "delisted": true
   },
   "AVNT-USDC": {
     "exchange": "spot",
@@ -783,7 +783,7 @@
     "exchange": "spot",
     "base": "axie-infinity",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/axs-usd"
+    "delisted": true
   },
   "AXS-USDC": {
     "exchange": "spot",
@@ -927,7 +927,7 @@
     "exchange": "spot",
     "base": "basic-attention-token",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/bat-usd"
+    "delisted": true
   },
   "BAT-USDC": {
     "exchange": "spot",
@@ -951,7 +951,7 @@
     "exchange": "spot",
     "base": "bitcoin-cash",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/bch-usd"
+    "delisted": true
   },
   "BCH-USDC": {
     "exchange": "spot",
@@ -981,7 +981,7 @@
     "exchange": "spot",
     "base": "berachain",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/bera-usd"
+    "delisted": true
   },
   "BERA-USDC": {
     "exchange": "spot",
@@ -1059,7 +1059,7 @@
     "exchange": "spot",
     "base": "bio-protocol",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/bio-usd"
+    "delisted": true
   },
   "BIO-USDC": {
     "exchange": "spot",
@@ -1083,7 +1083,7 @@
     "exchange": "spot",
     "base": "blur",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/blur-usd"
+    "delisted": true
   },
   "BLUR-USDC": {
     "exchange": "spot",
@@ -1107,7 +1107,7 @@
     "exchange": "spot",
     "base": "bnb",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/bnb-usd"
+    "delisted": true
   },
   "BNB-USDC": {
     "exchange": "spot",
@@ -1173,7 +1173,7 @@
     "exchange": "spot",
     "base": "bonk",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/bonk-usd"
+    "delisted": true
   },
   "BONK-USDC": {
     "exchange": "spot",
@@ -1221,7 +1221,7 @@
     "exchange": "spot",
     "base": "brl1",
     "quote": "tether",
-    "url": "https://www.okx.com/trade-spot/brl1-usdt"
+    "delisted": true
   },
   "BTC-AED": {
     "exchange": "spot",
@@ -1263,7 +1263,7 @@
     "exchange": "spot",
     "base": "bitcoin",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/btc-usd"
+    "delisted": true
   },
   "BTC-USDC": {
     "exchange": "spot",
@@ -1329,7 +1329,7 @@
     "exchange": "spot",
     "base": "catizen",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/cati-usd"
+    "delisted": true
   },
   "CATI-USDC": {
     "exchange": "spot",
@@ -1359,7 +1359,7 @@
     "exchange": "spot",
     "base": "canton",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/cc-usd"
+    "delisted": true
   },
   "CC-USDC": {
     "exchange": "spot",
@@ -1383,7 +1383,7 @@
     "exchange": "spot",
     "base": "celo",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/celo-usd"
+    "delisted": true
   },
   "CELO-USDC": {
     "exchange": "spot",
@@ -1467,7 +1467,7 @@
     "exchange": "spot",
     "base": "conflux",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/cfx-usd"
+    "delisted": true
   },
   "CFX-USDC": {
     "exchange": "spot",
@@ -1521,7 +1521,7 @@
     "exchange": "spot",
     "base": "chiliz",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/chz-usd"
+    "delisted": true
   },
   "CHZ-USDC": {
     "exchange": "spot",
@@ -1563,7 +1563,7 @@
     "exchange": "spot",
     "base": "compound",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/comp-usd"
+    "delisted": true
   },
   "COMP-USDC": {
     "exchange": "spot",
@@ -1593,7 +1593,7 @@
     "exchange": "spot",
     "base": "core",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/core-usd"
+    "delisted": true
   },
   "CORE-USDC": {
     "exchange": "spot",
@@ -1647,7 +1647,7 @@
     "exchange": "spot",
     "base": "cronos",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/cro-usd"
+    "delisted": true
   },
   "CRO-USDC": {
     "exchange": "spot",
@@ -1671,7 +1671,7 @@
     "exchange": "spot",
     "base": "curve-dao",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/crv-usd"
+    "delisted": true
   },
   "CRV-USDC": {
     "exchange": "spot",
@@ -1773,7 +1773,7 @@
     "exchange": "spot",
     "base": "convex-finance",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/cvx-usd"
+    "delisted": true
   },
   "CVX-USDC": {
     "exchange": "spot",
@@ -1797,7 +1797,7 @@
     "exchange": "spot",
     "base": "dash",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/dash-usd"
+    "delisted": true
   },
   "DASH-USDC": {
     "exchange": "spot",
@@ -1887,7 +1887,7 @@
     "exchange": "spot",
     "base": "dogecoin",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/doge-usd"
+    "delisted": true
   },
   "DOGE-USDC": {
     "exchange": "spot",
@@ -1977,7 +1977,7 @@
     "exchange": "spot",
     "base": "polkadot",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/dot-usd"
+    "delisted": true
   },
   "DOT-USDC": {
     "exchange": "spot",
@@ -2001,7 +2001,7 @@
     "exchange": "spot",
     "base": "dydx",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/dydx-usd"
+    "delisted": true
   },
   "DYDX-USDC": {
     "exchange": "spot",
@@ -2073,7 +2073,7 @@
     "exchange": "spot",
     "base": "eigen-layer",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/eigen-usd"
+    "delisted": true
   },
   "EIGEN-USDC": {
     "exchange": "spot",
@@ -2103,7 +2103,7 @@
     "exchange": "spot",
     "base": "ethena",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/ena-usd"
+    "delisted": true
   },
   "ENA-USDC": {
     "exchange": "spot",
@@ -2151,7 +2151,7 @@
     "exchange": "spot",
     "base": "ethereum-name-service",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/ens-usd"
+    "delisted": true
   },
   "ENS-USDC": {
     "exchange": "spot",
@@ -2175,7 +2175,7 @@
     "exchange": "spot",
     "base": "ethereum-classic",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/etc-usd"
+    "delisted": true
   },
   "ETC-USDC": {
     "exchange": "spot",
@@ -2235,7 +2235,7 @@
     "exchange": "spot",
     "base": "ethereum",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/eth-usd"
+    "delisted": true
   },
   "ETH-USDC": {
     "exchange": "spot",
@@ -2265,7 +2265,7 @@
     "exchange": "spot",
     "base": "ether-fi",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/ethfi-usd"
+    "delisted": true
   },
   "ETHFI-USDC": {
     "exchange": "spot",
@@ -2301,7 +2301,7 @@
     "exchange": "spot",
     "base": "euro-coin",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/eurc-usd"
+    "delisted": true
   },
   "EURC-USDC": {
     "exchange": "spot",
@@ -2325,7 +2325,7 @@
     "exchange": "spot",
     "base": "fetch-ai",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/fet-usd"
+    "delisted": true
   },
   "FET-USDC": {
     "exchange": "spot",
@@ -2355,7 +2355,7 @@
     "exchange": "spot",
     "base": "filecoin",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/fil-usd"
+    "delisted": true
   },
   "FIL-USDC": {
     "exchange": "spot",
@@ -2385,7 +2385,7 @@
     "exchange": "spot",
     "base": "floki",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/floki-usd"
+    "delisted": true
   },
   "FLOKI-USDC": {
     "exchange": "spot",
@@ -2427,7 +2427,7 @@
     "exchange": "spot",
     "base": "flare",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/flr-usd"
+    "delisted": true
   },
   "FLR-USDC": {
     "exchange": "spot",
@@ -2493,7 +2493,7 @@
     "exchange": "spot",
     "base": "gravity",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/g-usd"
+    "delisted": true
   },
   "G-USDC": {
     "exchange": "spot",
@@ -2523,7 +2523,7 @@
     "exchange": "spot",
     "base": "gala",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/gala-usd"
+    "delisted": true
   },
   "GALA-USDC": {
     "exchange": "spot",
@@ -2571,7 +2571,7 @@
     "exchange": "spot",
     "base": "golem",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/glm-usd"
+    "delisted": true
   },
   "GLM-USDC": {
     "exchange": "spot",
@@ -2595,7 +2595,7 @@
     "exchange": "spot",
     "base": "green-metaverse-token",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/gmt-usd"
+    "delisted": true
   },
   "GMT-USDC": {
     "exchange": "spot",
@@ -2613,7 +2613,7 @@
     "exchange": "spot",
     "base": "gmx",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/gmx-usd"
+    "delisted": true
   },
   "GMX-USDT": {
     "exchange": "spot",
@@ -2679,7 +2679,7 @@
     "exchange": "spot",
     "base": "grass",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/grass-usd"
+    "delisted": true
   },
   "GRASS-USDC": {
     "exchange": "spot",
@@ -2703,7 +2703,7 @@
     "exchange": "spot",
     "base": "the-graph",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/grt-usd"
+    "delisted": true
   },
   "GRT-USDC": {
     "exchange": "spot",
@@ -2757,7 +2757,7 @@
     "exchange": "spot",
     "base": "hedera",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/hbar-usd"
+    "delisted": true
   },
   "HBAR-USDC": {
     "exchange": "spot",
@@ -2835,7 +2835,7 @@
     "exchange": "spot",
     "base": "hyperliquid",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/hype-usd"
+    "delisted": true
   },
   "HYPE-USDC": {
     "exchange": "spot",
@@ -2865,7 +2865,7 @@
     "exchange": "spot",
     "base": "internet-computer",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/icp-usd"
+    "delisted": true
   },
   "ICP-USDC": {
     "exchange": "spot",
@@ -2925,7 +2925,7 @@
     "exchange": "spot",
     "base": "immutable-x",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/imx-usd"
+    "delisted": true
   },
   "IMX-USDC": {
     "exchange": "spot",
@@ -2949,7 +2949,7 @@
     "exchange": "spot",
     "base": "injective",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/inj-usd"
+    "delisted": true
   },
   "INJ-USDC": {
     "exchange": "spot",
@@ -2973,7 +2973,7 @@
     "exchange": "spot",
     "base": "iost",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/iost-usd"
+    "delisted": true
   },
   "IOST-USDC": {
     "exchange": "spot",
@@ -2997,7 +2997,7 @@
     "exchange": "spot",
     "base": "iota",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/iota-usd"
+    "delisted": true
   },
   "IOTA-USDC": {
     "exchange": "spot",
@@ -3069,7 +3069,7 @@
     "exchange": "spot",
     "base": "jito",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/jto-usd"
+    "delisted": true
   },
   "JTO-USDC": {
     "exchange": "spot",
@@ -3099,7 +3099,7 @@
     "exchange": "spot",
     "base": "jupiter",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/jup-usd"
+    "delisted": true
   },
   "JUP-USDC": {
     "exchange": "spot",
@@ -3123,7 +3123,7 @@
     "exchange": "spot",
     "base": "kaia",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/kaia-usd"
+    "delisted": true
   },
   "KAIA-USDC": {
     "exchange": "spot",
@@ -3153,7 +3153,7 @@
     "exchange": "spot",
     "base": "kaito",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/kaito-usd"
+    "delisted": true
   },
   "KAITO-USDC": {
     "exchange": "spot",
@@ -3297,7 +3297,7 @@
     "exchange": "spot",
     "base": "solayer",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/layer-usd"
+    "delisted": true
   },
   "LAYER-USDC": {
     "exchange": "spot",
@@ -3321,7 +3321,7 @@
     "exchange": "spot",
     "base": "lido-dao",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/ldo-usd"
+    "delisted": true
   },
   "LDO-USDC": {
     "exchange": "spot",
@@ -3345,7 +3345,7 @@
     "exchange": "spot",
     "base": "leo-token",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/leo-usd"
+    "delisted": true
   },
   "LEO-USDC": {
     "exchange": "spot",
@@ -3375,7 +3375,7 @@
     "exchange": "spot",
     "base": "linea",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/linea-usd"
+    "delisted": true
   },
   "LINEA-USDC": {
     "exchange": "spot",
@@ -3405,7 +3405,7 @@
     "exchange": "spot",
     "base": "chainlink",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/link-usd"
+    "delisted": true
   },
   "LINK-USDC": {
     "exchange": "spot",
@@ -3435,7 +3435,7 @@
     "exchange": "spot",
     "base": "lighter",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/lit-usd"
+    "delisted": true
   },
   "LIT-USDC": {
     "exchange": "spot",
@@ -3537,7 +3537,7 @@
     "exchange": "spot",
     "base": "litecoin",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/ltc-usd"
+    "delisted": true
   },
   "LTC-USDC": {
     "exchange": "spot",
@@ -3609,7 +3609,7 @@
     "exchange": "spot",
     "base": "decentraland",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/mana-usd"
+    "delisted": true
   },
   "MANA-USDC": {
     "exchange": "spot",
@@ -3633,7 +3633,7 @@
     "exchange": "spot",
     "base": "mask-network",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/mask-usd"
+    "delisted": true
   },
   "MASK-USDC": {
     "exchange": "spot",
@@ -3657,7 +3657,7 @@
     "exchange": "spot",
     "base": "magic-eden",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/me-usd"
+    "delisted": true
   },
   "ME-USDC": {
     "exchange": "spot",
@@ -3843,7 +3843,7 @@
     "exchange": "spot",
     "base": "monad",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/mon-usd"
+    "delisted": true
   },
   "MON-USDC": {
     "exchange": "spot",
@@ -3885,7 +3885,7 @@
     "exchange": "spot",
     "base": "morpho",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/morpho-usd"
+    "delisted": true
   },
   "MORPHO-USDC": {
     "exchange": "spot",
@@ -3921,19 +3921,19 @@
     "exchange": "spot",
     "base": "navi-protocol",
     "quote": "euro",
-    "url": "https://www.okx.com/trade-spot/navx-eur"
+    "delisted": true
   },
   "NAVX-USDC": {
     "exchange": "spot",
     "base": "navi-protocol",
     "quote": "usd-coin",
-    "url": "https://www.okx.com/trade-spot/navx-usdc"
+    "delisted": true
   },
   "NAVX-USDT": {
     "exchange": "spot",
     "base": "navi-protocol",
     "quote": "tether",
-    "url": "https://www.okx.com/trade-spot/navx-usdt"
+    "delisted": true
   },
   "NEAR-EUR": {
     "exchange": "spot",
@@ -3951,7 +3951,7 @@
     "exchange": "spot",
     "base": "near",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/near-usd"
+    "delisted": true
   },
   "NEAR-USDC": {
     "exchange": "spot",
@@ -3999,7 +3999,7 @@
     "exchange": "spot",
     "base": "neo",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/neo-usd"
+    "delisted": true
   },
   "NEO-USDC": {
     "exchange": "spot",
@@ -4095,7 +4095,7 @@
     "exchange": "spot",
     "base": "notcoin",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/not-usd"
+    "delisted": true
   },
   "NOT-USDC": {
     "exchange": "spot",
@@ -4227,7 +4227,7 @@
     "exchange": "spot",
     "base": "ondo",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/ondo-usd"
+    "delisted": true
   },
   "ONDO-USDC": {
     "exchange": "spot",
@@ -4299,7 +4299,7 @@
     "exchange": "spot",
     "base": "optimism",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/op-usd"
+    "delisted": true
   },
   "OP-USDC": {
     "exchange": "spot",
@@ -4353,7 +4353,7 @@
     "exchange": "spot",
     "base": "ordi",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/ordi-usd"
+    "delisted": true
   },
   "ORDI-USDC": {
     "exchange": "spot",
@@ -4401,7 +4401,7 @@
     "exchange": "spot",
     "base": "pax-gold",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/paxg-usd"
+    "delisted": true
   },
   "PAXG-USDT": {
     "exchange": "spot",
@@ -4419,7 +4419,7 @@
     "exchange": "spot",
     "base": "pendle",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/pendle-usd"
+    "delisted": true
   },
   "PENDLE-USDC": {
     "exchange": "spot",
@@ -4449,7 +4449,7 @@
     "exchange": "spot",
     "base": "pudgy-penguins",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/pengu-usd"
+    "delisted": true
   },
   "PENGU-USDC": {
     "exchange": "spot",
@@ -4503,7 +4503,7 @@
     "exchange": "spot",
     "base": "pepe",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/pepe-usd"
+    "delisted": true
   },
   "PEPE-USDC": {
     "exchange": "spot",
@@ -4551,7 +4551,7 @@
     "exchange": "spot",
     "base": "pi",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/pi-usd"
+    "delisted": true
   },
   "PI-USDC": {
     "exchange": "spot",
@@ -4575,7 +4575,7 @@
     "exchange": "spot",
     "base": "pixels",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/pixel-usd"
+    "delisted": true
   },
   "PIXEL-USDT": {
     "exchange": "spot",
@@ -4599,7 +4599,7 @@
     "exchange": "spot",
     "base": "peanut-the-squirrel",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/pnut-usd"
+    "delisted": true
   },
   "PNUT-USDC": {
     "exchange": "spot",
@@ -4629,7 +4629,7 @@
     "exchange": "spot",
     "base": "polygon",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/pol-usd"
+    "delisted": true
   },
   "POL-USDC": {
     "exchange": "spot",
@@ -4749,7 +4749,7 @@
     "exchange": "spot",
     "base": "pump",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/pump-usd"
+    "delisted": true
   },
   "PUMP-USDC": {
     "exchange": "spot",
@@ -4773,7 +4773,7 @@
     "exchange": "spot",
     "base": "pyth-network",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/pyth-usd"
+    "delisted": true
   },
   "PYTH-USDC": {
     "exchange": "spot",
@@ -4821,7 +4821,7 @@
     "exchange": "spot",
     "base": "raydium",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/ray-usd"
+    "delisted": true
   },
   "RAY-USDC": {
     "exchange": "spot",
@@ -4875,7 +4875,7 @@
     "exchange": "spot",
     "base": "render",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/render-usd"
+    "delisted": true
   },
   "RENDER-USDC": {
     "exchange": "spot",
@@ -5001,19 +5001,19 @@
     "exchange": "spot",
     "base": "ravencoin",
     "quote": "euro",
-    "url": "https://www.okx.com/trade-spot/rvn-eur"
+    "delisted": true
   },
   "RVN-USDC": {
     "exchange": "spot",
     "base": "ravencoin",
     "quote": "usd-coin",
-    "url": "https://www.okx.com/trade-spot/rvn-usdc"
+    "delisted": true
   },
   "RVN-USDT": {
     "exchange": "spot",
     "base": "ravencoin",
     "quote": "tether",
-    "url": "https://www.okx.com/trade-spot/rvn-usdt"
+    "delisted": true
   },
   "S-EUR": {
     "exchange": "spot",
@@ -5025,7 +5025,7 @@
     "exchange": "spot",
     "base": "sonic",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/s-usd"
+    "delisted": true
   },
   "S-USDC": {
     "exchange": "spot",
@@ -5097,7 +5097,7 @@
     "exchange": "spot",
     "base": "the-sandbox",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/sand-usd"
+    "delisted": true
   },
   "SAND-USDC": {
     "exchange": "spot",
@@ -5151,7 +5151,7 @@
     "exchange": "spot",
     "base": "stader",
     "quote": "tether",
-    "url": "https://www.okx.com/trade-spot/sd-usdt"
+    "delisted": true
   },
   "SEI-EUR": {
     "exchange": "spot",
@@ -5169,7 +5169,7 @@
     "exchange": "spot",
     "base": "sei",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/sei-usd"
+    "delisted": true
   },
   "SEI-USDC": {
     "exchange": "spot",
@@ -5223,7 +5223,7 @@
     "exchange": "spot",
     "base": "shiba-inu",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/shib-usd"
+    "delisted": true
   },
   "SHIB-USDC": {
     "exchange": "spot",
@@ -5265,7 +5265,7 @@
     "exchange": "spot",
     "base": "sky",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/sky-usd"
+    "delisted": true
   },
   "SKY-USDC": {
     "exchange": "spot",
@@ -5343,7 +5343,7 @@
     "exchange": "spot",
     "base": "synthetix",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/snx-usd"
+    "delisted": true
   },
   "SNX-USDC": {
     "exchange": "spot",
@@ -5397,7 +5397,7 @@
     "exchange": "spot",
     "base": "solana",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/sol-usd"
+    "delisted": true
   },
   "SOL-USDC": {
     "exchange": "spot",
@@ -5535,7 +5535,7 @@
     "exchange": "spot",
     "base": "lido-staked-ether",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/steth-usd"
+    "delisted": true
   },
   "STETH-USDT": {
     "exchange": "spot",
@@ -5559,7 +5559,7 @@
     "exchange": "spot",
     "base": "starknet",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/strk-usd"
+    "delisted": true
   },
   "STRK-USDC": {
     "exchange": "spot",
@@ -5613,7 +5613,7 @@
     "exchange": "spot",
     "base": "stacks",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/stx-usd"
+    "delisted": true
   },
   "STX-USDC": {
     "exchange": "spot",
@@ -5643,7 +5643,7 @@
     "exchange": "spot",
     "base": "sui",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/sui-usd"
+    "delisted": true
   },
   "SUI-USDC": {
     "exchange": "spot",
@@ -5703,7 +5703,7 @@
     "exchange": "spot",
     "base": "threshold-network",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/t-usd"
+    "delisted": true
   },
   "T-USDC": {
     "exchange": "spot",
@@ -5733,7 +5733,7 @@
     "exchange": "spot",
     "base": "bittensor",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/tao-usd"
+    "delisted": true
   },
   "TAO-USDC": {
     "exchange": "spot",
@@ -5757,7 +5757,7 @@
     "exchange": "spot",
     "base": "theta-token",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/theta-usd"
+    "delisted": true
   },
   "THETA-USDC": {
     "exchange": "spot",
@@ -5787,7 +5787,7 @@
     "exchange": "spot",
     "base": "celestia",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/tia-usd"
+    "delisted": true
   },
   "TIA-USDC": {
     "exchange": "spot",
@@ -5871,7 +5871,7 @@
     "exchange": "spot",
     "base": "tellor",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/trb-usd"
+    "delisted": true
   },
   "TRB-USDC": {
     "exchange": "spot",
@@ -5913,7 +5913,7 @@
     "exchange": "spot",
     "base": "official-trump",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/trump-usd"
+    "delisted": true
   },
   "TRUMP-USDC": {
     "exchange": "spot",
@@ -5943,7 +5943,7 @@
     "exchange": "spot",
     "base": "tron",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/trx-usd"
+    "delisted": true
   },
   "TRX-USDC": {
     "exchange": "spot",
@@ -5991,7 +5991,7 @@
     "exchange": "spot",
     "base": "uma",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/uma-usd"
+    "delisted": true
   },
   "UMA-USDC": {
     "exchange": "spot",
@@ -6021,7 +6021,7 @@
     "exchange": "spot",
     "base": "uniswap",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/uni-usd"
+    "delisted": true
   },
   "UNI-USDC": {
     "exchange": "spot",
@@ -6123,7 +6123,7 @@
     "exchange": "spot",
     "base": "sky-usd",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/usds-usd"
+    "delisted": true
   },
   "USDS-USDT": {
     "exchange": "spot",
@@ -6201,19 +6201,19 @@
     "exchange": "spot",
     "base": "velodrome",
     "quote": "euro",
-    "url": "https://www.okx.com/trade-spot/velodrome-eur"
+    "delisted": true
   },
   "VELODROME-USDC": {
     "exchange": "spot",
     "base": "velodrome",
     "quote": "usd-coin",
-    "url": "https://www.okx.com/trade-spot/velodrome-usdc"
+    "delisted": true
   },
   "VELODROME-USDT": {
     "exchange": "spot",
     "base": "velodrome",
     "quote": "tether",
-    "url": "https://www.okx.com/trade-spot/velodrome-usdt"
+    "delisted": true
   },
   "VINE-USDT": {
     "exchange": "spot",
@@ -6231,7 +6231,7 @@
     "exchange": "spot",
     "base": "virtuals-protocol",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/virtual-usd"
+    "delisted": true
   },
   "VIRTUAL-USDC": {
     "exchange": "spot",
@@ -6273,7 +6273,7 @@
     "exchange": "spot",
     "base": "wormhole",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/w-usd"
+    "delisted": true
   },
   "W-USDC": {
     "exchange": "spot",
@@ -6351,7 +6351,7 @@
     "exchange": "spot",
     "base": "dogwifcoin",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/wif-usd"
+    "delisted": true
   },
   "WIF-USDC": {
     "exchange": "spot",
@@ -6375,7 +6375,7 @@
     "exchange": "spot",
     "base": "winklink",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/win-usd"
+    "delisted": true
   },
   "WIN-USDC": {
     "exchange": "spot",
@@ -6405,7 +6405,7 @@
     "exchange": "spot",
     "base": "worldcoin",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/wld-usd"
+    "delisted": true
   },
   "WLD-USDC": {
     "exchange": "spot",
@@ -6435,7 +6435,7 @@
     "exchange": "spot",
     "base": "world-liberty-financial",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/wlfi-usd"
+    "delisted": true
   },
   "WLFI-USDC": {
     "exchange": "spot",
@@ -6537,7 +6537,7 @@
     "exchange": "spot",
     "base": "stellar",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/xlm-usd"
+    "delisted": true
   },
   "XLM-USDC": {
     "exchange": "spot",
@@ -6567,7 +6567,7 @@
     "exchange": "spot",
     "base": "plasma",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/xpl-usd"
+    "delisted": true
   },
   "XPL-USDC": {
     "exchange": "spot",
@@ -6615,7 +6615,7 @@
     "exchange": "spot",
     "base": "xrp",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/xrp-usd"
+    "delisted": true
   },
   "XRP-USDC": {
     "exchange": "spot",
@@ -6639,7 +6639,7 @@
     "exchange": "spot",
     "base": "tezos",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/xtz-usd"
+    "delisted": true
   },
   "XTZ-USDC": {
     "exchange": "spot",
@@ -6681,7 +6681,7 @@
     "exchange": "spot",
     "base": "yearn-finance",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/yfi-usd"
+    "delisted": true
   },
   "YFI-USDC": {
     "exchange": "spot",
@@ -6765,7 +6765,7 @@
     "exchange": "spot",
     "base": "zcash",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/zec-usd"
+    "delisted": true
   },
   "ZEC-USDC": {
     "exchange": "spot",
@@ -6873,7 +6873,7 @@
     "exchange": "spot",
     "base": "zksync",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/zk-usd"
+    "delisted": true
   },
   "ZK-USDC": {
     "exchange": "spot",
@@ -6891,7 +6891,7 @@
     "exchange": "spot",
     "base": "polyhedra",
     "quote": "tether",
-    "url": "https://www.okx.com/trade-spot/zkj-usdt"
+    "delisted": true
   },
   "ZORA-EUR": {
     "exchange": "spot",
@@ -6927,7 +6927,7 @@
     "exchange": "spot",
     "base": "layer-zero",
     "quote": "usd",
-    "url": "https://www.okx.com/trade-spot/zro-usd"
+    "delisted": true
   },
   "ZRO-USDC": {
     "exchange": "spot",
