@@ -3421,12 +3421,14 @@
     "base": "boeing",
     "exchange": "io",
     "quote": "tether",
-    "settlement": "usd-coin"
+    "settlement": "usd-coin",
+    "url": "https://app.hyperliquid.xyz/trade/io:BA"
   },
   "io:LMT": {
     "base": "lockheed-martin",
     "exchange": "io",
     "quote": "tether",
-    "settlement": "usd-coin"
+    "settlement": "usd-coin",
+    "url": "https://app.hyperliquid.xyz/trade/io:LMT"
   }
 }
