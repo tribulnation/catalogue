@@ -20,7 +20,7 @@ The input is each chain's `GET https://backend-<chain>.gains.trade/trading-varia
     # this through lib/tests/test_gtrade.py)
     PYTHONPATH=lib/src .venv/bin/python scripts/gtrade.py --check
 
-`--markdown PATH` also writes the ids added, removed and changed against the committed
+`--markdown PATH` also writes the ids added and changed against the committed
 file. `.github/workflows/gtrade-sync.yml` runs `--refresh` weekly and opens a pull
 request when the instruments change; `scripts/check_gtrade_close_only.py` checks
 `CLOSE_ONLY` against the venue in the same workflow.
@@ -36,16 +36,21 @@ Settlement is the vault's collateral, resolved by its contract address through t
 chain's own asset translations (`data/asset_translations/<chain>.json`).
 
 A pair is listed in a vault when:
-- the chain lists it: `pairInfos.maxLeverages[i]` is not 1 (1 marks a delisted pair).
-  MegaETH reports 1 for every pair, so there a pair is listed when any active vault
-  charges it funding or borrowing, or holds open interest in it;
+- the chain lists it: `pairInfos.maxLeverages[i]` is not 1 (1 marks a delisted pair);
 - and the vault gives it an open-interest cap (`pairOis[i].beforeV10.max` > 0).
 
-A vault that takes no new trades keeps its instruments, marked `delisted` (and without a
-`url`), so positions still open on it map: one whose collateral the backend reports
-inactive (`isActive` false: the contracts refuse new trades on it), and one in
-`CLOSE_ONLY`. DAI is close-only since 2025-11-12 although the backend and the contracts
-still report it active (no machine-readable signal exists, see `CLOSE_ONLY`).
+A delisted pair keeps its instruments too, marked `delisted` (and without a `url`), because
+trades opened before can still be open. One whose ticker is not mapped is skipped. For the
+same reason, an instrument in the committed file is never removed: one that no longer meets
+the two conditions, such as a pair whose cap drops to 0, is marked `delisted`. Those are
+carried over from the committed file, so `--check` does not cover them.
+
+A vault that takes no new trades keeps its instruments the same way: every vault of a chain
+whose `tradingState` is not 0 (MegaETH is close-only, 1, since 2026-09-28), one whose
+collateral the backend reports inactive (`isActive` false: the contracts refuse new trades
+on it), and one in `CLOSE_ONLY`. DAI is close-only since 2025-11-12 although the backend
+and the contracts still report it active (no machine-readable signal exists, see
+`CLOSE_ONLY`).
 
 `quote` is the index currency (`usd`, or the FX pair's quote). `quanto` is left out when
 the collateral is pegged to the quote, and is `true` on every other instrument: dollar
@@ -115,9 +120,8 @@ def _int(x: Any) -> int:
 def record(raw: Mapping[str, Any]) -> dict[str, Any]:
   """The fields of one chain's `trading-variables` response that the generator reads.
 
-  `pairs[i]` is `[from, to, groupIndex, maxLeverage]`; a vault's `pairs[i]` is
-  `[oiCap, fundingFeesEnabled, borrowingRatePerSecondP, oiTokens]`, all aligned on
-  gTrade's pair index.
+  `pairs[i]` is `[from, to, groupIndex, maxLeverage]`; a vault's `pairs[i]` is its
+  open-interest cap, aligned on gTrade's pair index.
   """
   max_leverages = raw['pairInfos']['maxLeverages']
   pairs = [
@@ -127,21 +131,11 @@ def record(raw: Mapping[str, Any]) -> dict[str, Any]:
   vaults = []
   for c in raw['collaterals']:
     ois = c['pairOis']
-    funding = c['fundingFees']['pairParams']
-    borrowing = c['borrowingFees'].get('v2', {}).get('pairParams', [])
-    rows = []
-    for i in range(len(pairs)):
-      oi = ois[i] if i < len(ois) else {}
-      tokens = oi.get('token', {})
-      rows.append([
-        str(_int(oi.get('beforeV10', {}).get('max'))),
-        bool(funding[i].get('fundingFeesEnabled')) if i < len(funding) else False,
-        str(_int(borrowing[i].get('borrowingRatePerSecondP'))) if i < len(borrowing) else '0',
-        str(_int(tokens.get('oiLongToken')) + _int(tokens.get('oiShortToken'))),
-      ])
-    vaults.append({'symbol': c['symbol'], 'address': c['collateral'], 'active': bool(c.get('isActive')), 'pairs': rows})
+    caps = [str(_int(ois[i].get('beforeV10', {}).get('max'))) if i < len(ois) else '0' for i in range(len(pairs))]
+    vaults.append({'symbol': c['symbol'], 'address': c['collateral'], 'active': bool(c.get('isActive')), 'pairs': caps})
   return {
     'refreshed': raw.get('lastRefreshed'),
+    'trading_state': raw['tradingState'],
     'groups': [g['name'] for g in raw['groups']],
     'pairs': pairs,
     'collaterals': vaults,
@@ -168,6 +162,7 @@ def dump_fixture(fixture: Mapping[str, Any]) -> str:
     chains.append(
       f'  {json.dumps(chain)}: {{\n'
       f'    "refreshed": {json.dumps(f["refreshed"])},\n'
+      f'    "trading_state": {json.dumps(f["trading_state"])},\n'
       f'    "groups": {json.dumps(f["groups"])},\n'
       f'    "pairs": {rows(f["pairs"], "    ")},\n'
       f'    "collaterals": [\n{vaults}\n    ]\n'
@@ -177,20 +172,6 @@ def dump_fixture(fixture: Mapping[str, Any]) -> str:
 
 
 # --- generation --------------------------------------------------------------
-
-def listed(chain: Mapping[str, Any]) -> list[list[bool]]:
-  """`[vault][pair]`: whether each vault lists each pair (module docstring)."""
-  pairs = chain['pairs']
-  vaults = chain['collaterals']
-  if all(p[3] == 1 for p in pairs):
-    on_chain = [
-      any(c['pairs'][i][1] or int(c['pairs'][i][2]) > 0 or int(c['pairs'][i][3]) > 0 for c in vaults)
-      for i in range(len(pairs))
-    ]
-  else:
-    on_chain = [p[3] != 1 for p in pairs]
-  return [[on_chain[i] and int(c['pairs'][i][0]) > 0 for i in range(len(pairs))] for c in vaults]
-
 
 def app_pair(pairs: list[list], fragment: str) -> int | None:
   """The pair index gains.trade opens for `/trading#<fragment>` on a chain with `pairs`,
@@ -222,8 +203,11 @@ def _pegged_to(asset: str) -> str | None:
   return (record.get('pegged_to') or {}).get('asset')
 
 
-def instruments(fixture: Mapping[str, Any], tickers: Mapping[str, str] | None = None) -> dict[str, dict[str, Any]]:
-  """The perpetuals the fixture lists, keyed and ordered as in the committed file.
+def instruments(
+  fixture: Mapping[str, Any], committed: Mapping[str, Mapping[str, Any]], tickers: Mapping[str, str] | None = None,
+) -> dict[str, dict[str, Any]]:
+  """The perpetuals the fixture lists, and as `delisted` those in the `committed` file it no
+  longer does, keyed and ordered as in that file.
 
   Raises `ValueError` naming every listed ticker or collateral with no mapping, or every
   trading-page URL the app would open on another pair.
@@ -235,21 +219,24 @@ def instruments(fixture: Mapping[str, Any], tickers: Mapping[str, str] | None = 
   for chain_id in sorted(fixture):
     chain = fixture[chain_id]
     addresses = {k.lower(): v for k, v in _translations(chain_id).items()}
-    for vault, flags in zip(chain['collaterals'], listed(chain)):
+    for vault in chain['collaterals']:
       exchange = f'{chain_id}-{vault["symbol"].lower()}'
-      close_only = not vault['active'] or vault['symbol'] in CLOSE_ONLY
+      close_only = chain['trading_state'] != 0 or not vault['active'] or vault['symbol'] in CLOSE_ONLY
       settlement = addresses.get(vault['address'].lower())
       if settlement is None:
         unknown.setdefault(f'collateral {vault["address"]} ({vault["symbol"]})', set()).add(chain_id)
         continue
       peg = _pegged_to(settlement)
-      for i, (base_ticker, quote_ticker, _, _) in enumerate(chain['pairs']):
-        if not flags[i]:
+      for i, (base_ticker, quote_ticker, _, max_leverage) in enumerate(chain['pairs']):
+        if int(vault['pairs'][i]) == 0:
           continue
+        delisted = max_leverage == 1
         ticker = _SECOND_LISTING.sub('', base_ticker)
         if ticker in EXCLUDED:
           continue
         missing = [t for t in (ticker, quote_ticker) if t not in tickers]
+        if missing and delisted:
+          continue
         for t in missing:
           unknown.setdefault(t, set()).add(f'{exchange}:{base_ticker}/{quote_ticker}')
         if missing:
@@ -259,7 +246,7 @@ def instruments(fixture: Mapping[str, Any], tickers: Mapping[str, str] | None = 
         if inst['quote'] != peg:
           # P&L is a fixed share of the collateral per index point: no exchange rate applied.
           inst['quanto'] = True
-        if close_only:
+        if close_only or delisted:
           inst['delisted'] = True
         else:
           inst['url'] = gtrade_url(id, inst, {})
@@ -278,6 +265,9 @@ def instruments(fixture: Mapping[str, Any], tickers: Mapping[str, str] | None = 
       'gains.trade would open another pair for these URLs (see `app_pair`); fix `gtrade_url` '
       'in scripts/instrument_urls.py:\n' + '\n'.join(misrouted)
     )
+  for id, inst in committed.items():
+    if id not in out:
+      out[id] = {k: v for k, v in inst.items() if k != 'url'} | {'delisted': True}
   return dict(sorted(out.items(), key=lambda kv: kv[0].split(':', 1)))
 
 
@@ -287,21 +277,19 @@ def render(items: Mapping[str, Any]) -> str:
 
 def changes(old: Mapping[str, Any], new: Mapping[str, Any], limit: int = 50) -> str:
   """Markdown summary of how a regenerated file differs from the committed one: the ids
-  added, removed and changed (with the fields that changed), `limit` per list."""
+  added and changed (with the fields that changed), `limit` per list."""
   added = [id for id in new if id not in old]
-  removed = [id for id in old if id not in new]
   changed = {
     id: sorted(k for k in old[id].keys() | new[id].keys() if old[id].get(k) != new[id].get(k))
     for id in new if id in old and old[id] != new[id]
   }
-  if not (added or removed or changed):
+  if not (added or changed):
     return 'No change to `gtrade.json`.\n'
   def section(title: str, lines: list[str]) -> list[str]:
     more = [f'- ... and {len(lines) - limit} more'] if len(lines) > limit else []
     return [f'### {title} ({len(lines)})', '', *lines[:limit], *more, ''] if lines else []
-  out = [f'`gtrade.json`: {len(added)} added, {len(removed)} removed, {len(changed)} changed.', '']
+  out = [f'`gtrade.json`: {len(added)} added, {len(changed)} changed.', '']
   out += section('Added', [f'- `{id}`' for id in added])
-  out += section('Removed', [f'- `{id}`' for id in removed])
   out += section('Changed', [f'- `{id}`: {", ".join(f"`{k}`" for k in keys)}' for id, keys in changed.items()])
   return '\n'.join(out)
 
@@ -314,9 +302,9 @@ def findings(old: Mapping[str, Any], new: Mapping[str, Any]) -> list[dict]:
   """How the regenerated file differs from the committed one, as maintenance findings
   (`--report-json`), each with the draft that regenerating would apply.
 
-  An added id is `untranslated-market`, a removed one `stale-listing`, a flipped
-  `delisted` flag `stale-listing` or `delisted-live`, and any other changed field
-  (base, quote, settlement, quanto) `base-quote`.
+  An added id is `untranslated-market`, a flipped `delisted` flag `stale-listing` or
+  `delisted-live`, and any other changed field (base, quote, settlement, quanto)
+  `base-quote`.
   """
   file = 'data/instruments/perpetual/gtrade.json'
   out = []
@@ -325,13 +313,6 @@ def findings(old: Mapping[str, Any], new: Mapping[str, Any]) -> list[dict]:
       out.append(generators.missing('gtrade', file, id, instrument['exchange'], instrument=instrument, volume_usd=None, evidence={}))
   for id, instrument in old.items():
     subject = market_subject(instrument.get('exchange', ''), id)
-    if id not in new:
-      out.append(make(
-        'stale-listing', platform='gtrade', subject=subject, severity='medium',
-        summary=f'gtrade {subject} is listed in the catalogue but no longer generated from the backend',
-        evidence={'venue_lists_it': False, 'draft': {'file': file, 'id': id, 'remove': True}},
-      ))
-      continue
     target = new[id]
     flipped = generators.flag(
       'gtrade', file, id, instrument.get('exchange', ''),
@@ -372,14 +353,15 @@ def main() -> None:
     FIXTURE.write_text(dump_fixture(fixture))
     print(f'Recorded {FIXTURE.relative_to(ROOT)}')
   fixture = json.loads(FIXTURE.read_text())
+  committed = json.loads(OUTPUT.read_text())
   try:
-    text = render(instruments(fixture))
+    text = render(instruments(fixture, committed))
   except ValueError as e:
     sys.exit(str(e))
   if args.markdown:
-    args.markdown.write_text(changes(json.loads(OUTPUT.read_text()), json.loads(text)))
+    args.markdown.write_text(changes(committed, json.loads(text)))
   if args.report_json:
-    generators.write(args.report_json, 'scripts/gtrade.py', ['gtrade'], CHECKS, findings(json.loads(OUTPUT.read_text()), json.loads(text)))
+    generators.write(args.report_json, 'scripts/gtrade.py', ['gtrade'], CHECKS, findings(committed, json.loads(text)))
   if args.check:
     if OUTPUT.read_text() != text:
       sys.exit(f'{OUTPUT.relative_to(ROOT)} differs from scripts/gtrade.py\'s output; run it and commit the result')

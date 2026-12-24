@@ -97,6 +97,22 @@
     "settlement": "dai",
     "delisted": true
   },
+  "arbitrum-dai:AUD/CAD": {
+    "exchange": "arbitrum-dai",
+    "base": "australian-dollar",
+    "quote": "canadian-dollar",
+    "settlement": "dai",
+    "quanto": true,
+    "delisted": true
+  },
+  "arbitrum-dai:AUD/JPY": {
+    "exchange": "arbitrum-dai",
+    "base": "australian-dollar",
+    "quote": "japanese-yen",
+    "settlement": "dai",
+    "quanto": true,
+    "delisted": true
+  },
   "arbitrum-dai:AVAX/USD": {
     "exchange": "arbitrum-dai",
     "base": "avalanche",
@@ -174,9 +190,24 @@
     "settlement": "dai",
     "delisted": true
   },
+  "arbitrum-dai:CAD/JPY": {
+    "exchange": "arbitrum-dai",
+    "base": "canadian-dollar",
+    "quote": "japanese-yen",
+    "settlement": "dai",
+    "quanto": true,
+    "delisted": true
+  },
   "arbitrum-dai:CAKE/USD": {
     "exchange": "arbitrum-dai",
     "base": "pancakeswap",
+    "quote": "usd",
+    "settlement": "dai",
+    "delisted": true
+  },
+  "arbitrum-dai:CAP/USD": {
+    "exchange": "arbitrum-dai",
+    "base": "cap",
     "quote": "usd",
     "settlement": "dai",
     "delisted": true
@@ -336,6 +367,22 @@
     "quanto": true,
     "delisted": true
   },
+  "arbitrum-dai:EUR/CAD": {
+    "exchange": "arbitrum-dai",
+    "base": "euro",
+    "quote": "canadian-dollar",
+    "settlement": "dai",
+    "quanto": true,
+    "delisted": true
+  },
+  "arbitrum-dai:EUR/JPY": {
+    "exchange": "arbitrum-dai",
+    "base": "euro",
+    "quote": "japanese-yen",
+    "settlement": "dai",
+    "quanto": true,
+    "delisted": true
+  },
   "arbitrum-dai:EUR/USD": {
     "exchange": "arbitrum-dai",
     "base": "euro",
@@ -374,6 +421,13 @@
   "arbitrum-dai:FLUID/USD": {
     "exchange": "arbitrum-dai",
     "base": "fluid",
+    "quote": "usd",
+    "settlement": "dai",
+    "delisted": true
+  },
+  "arbitrum-dai:FORM/USD": {
+    "exchange": "arbitrum-dai",
+    "base": "four",
     "quote": "usd",
     "settlement": "dai",
     "delisted": true
@@ -667,6 +721,13 @@
     "settlement": "dai",
     "delisted": true
   },
+  "arbitrum-dai:NATGAS/USD": {
+    "exchange": "arbitrum-dai",
+    "base": "natural-gas",
+    "quote": "usd",
+    "settlement": "dai",
+    "delisted": true
+  },
   "arbitrum-dai:NBIS/USD": {
     "exchange": "arbitrum-dai",
     "base": "nebius-group",
@@ -747,6 +808,13 @@
   "arbitrum-dai:POL/USD": {
     "exchange": "arbitrum-dai",
     "base": "polygon",
+    "quote": "usd",
+    "settlement": "dai",
+    "delisted": true
+  },
+  "arbitrum-dai:PONS/USD": {
+    "exchange": "arbitrum-dai",
+    "base": "pons",
     "quote": "usd",
     "settlement": "dai",
     "delisted": true
@@ -1167,7 +1235,7 @@
     "quote": "usd",
     "settlement": "gains-network",
     "quanto": true,
-    "url": "https://gains.trade/trading#1INCH-USD"
+    "delisted": true
   },
   "arbitrum-gns:AAPL/USD": {
     "exchange": "arbitrum-gns",
@@ -1199,7 +1267,7 @@
     "quote": "usd",
     "settlement": "gains-network",
     "quanto": true,
-    "url": "https://gains.trade/trading#AERO-USD"
+    "delisted": true
   },
   "arbitrum-gns:ALGO/USD": {
     "exchange": "arbitrum-gns",
@@ -1207,7 +1275,7 @@
     "quote": "usd",
     "settlement": "gains-network",
     "quanto": true,
-    "url": "https://gains.trade/trading#ALGO-USD"
+    "delisted": true
   },
   "arbitrum-gns:AMD/USD": {
     "exchange": "arbitrum-gns",
@@ -1239,7 +1307,7 @@
     "quote": "usd",
     "settlement": "gains-network",
     "quanto": true,
-    "url": "https://gains.trade/trading#APT-USD"
+    "delisted": true
   },
   "arbitrum-gns:AR/USD": {
     "exchange": "arbitrum-gns",
@@ -1247,7 +1315,7 @@
     "quote": "usd",
     "settlement": "gains-network",
     "quanto": true,
-    "url": "https://gains.trade/trading#AR-USD"
+    "delisted": true
   },
   "arbitrum-gns:ARB/USD": {
     "exchange": "arbitrum-gns",
@@ -1263,7 +1331,7 @@
     "quote": "usd",
     "settlement": "gains-network",
     "quanto": true,
-    "url": "https://gains.trade/trading#ASTER-USD"
+    "delisted": true
   },
   "arbitrum-gns:ATOM/USD": {
     "exchange": "arbitrum-gns",
@@ -1271,7 +1339,23 @@
     "quote": "usd",
     "settlement": "gains-network",
     "quanto": true,
-    "url": "https://gains.trade/trading#ATOM-USD"
+    "delisted": true
+  },
+  "arbitrum-gns:AUD/CAD": {
+    "exchange": "arbitrum-gns",
+    "base": "australian-dollar",
+    "quote": "canadian-dollar",
+    "settlement": "gains-network",
+    "quanto": true,
+    "delisted": true
+  },
+  "arbitrum-gns:AUD/JPY": {
+    "exchange": "arbitrum-gns",
+    "base": "australian-dollar",
+    "quote": "japanese-yen",
+    "settlement": "gains-network",
+    "quanto": true,
+    "delisted": true
   },
   "arbitrum-gns:AVAX/USD": {
     "exchange": "arbitrum-gns",
@@ -1343,7 +1427,7 @@
     "quote": "usd",
     "settlement": "gains-network",
     "quanto": true,
-    "url": "https://gains.trade/trading#BONK-USD"
+    "delisted": true
   },
   "arbitrum-gns:BSV/USD": {
     "exchange": "arbitrum-gns",
@@ -1361,13 +1445,29 @@
     "quanto": true,
     "url": "https://gains.trade/trading#BTC-USD"
   },
+  "arbitrum-gns:CAD/JPY": {
+    "exchange": "arbitrum-gns",
+    "base": "canadian-dollar",
+    "quote": "japanese-yen",
+    "settlement": "gains-network",
+    "quanto": true,
+    "delisted": true
+  },
   "arbitrum-gns:CAKE/USD": {
     "exchange": "arbitrum-gns",
     "base": "pancakeswap",
     "quote": "usd",
     "settlement": "gains-network",
     "quanto": true,
-    "url": "https://gains.trade/trading#CAKE-USD"
+    "delisted": true
+  },
+  "arbitrum-gns:CAP/USD": {
+    "exchange": "arbitrum-gns",
+    "base": "cap",
+    "quote": "usd",
+    "settlement": "gains-network",
+    "quanto": true,
+    "delisted": true
   },
   "arbitrum-gns:CASHCAT/USD": {
     "exchange": "arbitrum-gns",
@@ -1375,7 +1475,7 @@
     "quote": "usd",
     "settlement": "gains-network",
     "quanto": true,
-    "url": "https://gains.trade/trading#CASHCAT-USD"
+    "delisted": true
   },
   "arbitrum-gns:CFX/USD": {
     "exchange": "arbitrum-gns",
@@ -1383,7 +1483,7 @@
     "quote": "usd",
     "settlement": "gains-network",
     "quanto": true,
-    "url": "https://gains.trade/trading#CFX-USD"
+    "delisted": true
   },
   "arbitrum-gns:CHIP/USD": {
     "exchange": "arbitrum-gns",
@@ -1399,7 +1499,7 @@
     "quote": "usd",
     "settlement": "gains-network",
     "quanto": true,
-    "url": "https://gains.trade/trading#CHZ-USD"
+    "delisted": true
   },
   "arbitrum-gns:COIN/USD": {
     "exchange": "arbitrum-gns",
@@ -1431,7 +1531,7 @@
     "quote": "usd",
     "settlement": "gains-network",
     "quanto": true,
-    "url": "https://gains.trade/trading#CRO-USD"
+    "delisted": true
   },
   "arbitrum-gns:CRV/USD": {
     "exchange": "arbitrum-gns",
@@ -1439,7 +1539,7 @@
     "quote": "usd",
     "settlement": "gains-network",
     "quanto": true,
-    "url": "https://gains.trade/trading#CRV-USD"
+    "delisted": true
   },
   "arbitrum-gns:CRWV/USD": {
     "exchange": "arbitrum-gns",
@@ -1455,7 +1555,7 @@
     "quote": "usd",
     "settlement": "gains-network",
     "quanto": true,
-    "url": "https://gains.trade/trading#DASH-USD"
+    "delisted": true
   },
   "arbitrum-gns:DIA/USD": {
     "exchange": "arbitrum-gns",
@@ -1487,7 +1587,7 @@
     "quote": "usd",
     "settlement": "gains-network",
     "quanto": true,
-    "url": "https://gains.trade/trading#EGLD-USD"
+    "delisted": true
   },
   "arbitrum-gns:EIGEN/USD": {
     "exchange": "arbitrum-gns",
@@ -1511,7 +1611,7 @@
     "quote": "usd",
     "settlement": "gains-network",
     "quanto": true,
-    "url": "https://gains.trade/trading#ENS-USD"
+    "delisted": true
   },
   "arbitrum-gns:ETC/USD": {
     "exchange": "arbitrum-gns",
@@ -1519,7 +1619,7 @@
     "quote": "usd",
     "settlement": "gains-network",
     "quanto": true,
-    "url": "https://gains.trade/trading#ETC-USD"
+    "delisted": true
   },
   "arbitrum-gns:ETH/USD": {
     "exchange": "arbitrum-gns",
@@ -1545,6 +1645,22 @@
     "quanto": true,
     "url": "https://gains.trade/trading#EUR-AUD"
   },
+  "arbitrum-gns:EUR/CAD": {
+    "exchange": "arbitrum-gns",
+    "base": "euro",
+    "quote": "canadian-dollar",
+    "settlement": "gains-network",
+    "quanto": true,
+    "delisted": true
+  },
+  "arbitrum-gns:EUR/JPY": {
+    "exchange": "arbitrum-gns",
+    "base": "euro",
+    "quote": "japanese-yen",
+    "settlement": "gains-network",
+    "quanto": true,
+    "delisted": true
+  },
   "arbitrum-gns:EUR/USD": {
     "exchange": "arbitrum-gns",
     "base": "euro",
@@ -1559,7 +1675,7 @@
     "quote": "usd",
     "settlement": "gains-network",
     "quanto": true,
-    "url": "https://gains.trade/trading#FARTCOIN-USD"
+    "delisted": true
   },
   "arbitrum-gns:FET/USD": {
     "exchange": "arbitrum-gns",
@@ -1567,7 +1683,7 @@
     "quote": "usd",
     "settlement": "gains-network",
     "quanto": true,
-    "url": "https://gains.trade/trading#FET-USD"
+    "delisted": true
   },
   "arbitrum-gns:FIL/USD": {
     "exchange": "arbitrum-gns",
@@ -1575,7 +1691,7 @@
     "quote": "usd",
     "settlement": "gains-network",
     "quanto": true,
-    "url": "https://gains.trade/trading#FIL-USD"
+    "delisted": true
   },
   "arbitrum-gns:FLOKI/USD": {
     "exchange": "arbitrum-gns",
@@ -1583,7 +1699,7 @@
     "quote": "usd",
     "settlement": "gains-network",
     "quanto": true,
-    "url": "https://gains.trade/trading#FLOKI-USD"
+    "delisted": true
   },
   "arbitrum-gns:FLUID/USD": {
     "exchange": "arbitrum-gns",
@@ -1593,13 +1709,21 @@
     "quanto": true,
     "url": "https://gains.trade/trading#FLUID-USD"
   },
+  "arbitrum-gns:FORM/USD": {
+    "exchange": "arbitrum-gns",
+    "base": "four",
+    "quote": "usd",
+    "settlement": "gains-network",
+    "quanto": true,
+    "delisted": true
+  },
   "arbitrum-gns:GALA/USD": {
     "exchange": "arbitrum-gns",
     "base": "gala",
     "quote": "usd",
     "settlement": "gains-network",
     "quanto": true,
-    "url": "https://gains.trade/trading#GALA-USD"
+    "delisted": true
   },
   "arbitrum-gns:GBP/CAD": {
     "exchange": "arbitrum-gns",
@@ -1663,7 +1787,7 @@
     "quote": "usd",
     "settlement": "gains-network",
     "quanto": true,
-    "url": "https://gains.trade/trading#GRT-USD"
+    "delisted": true
   },
   "arbitrum-gns:HBAR/USD": {
     "exchange": "arbitrum-gns",
@@ -1671,7 +1795,7 @@
     "quote": "usd",
     "settlement": "gains-network",
     "quanto": true,
-    "url": "https://gains.trade/trading#HBAR-USD"
+    "delisted": true
   },
   "arbitrum-gns:HOOD/USD": {
     "exchange": "arbitrum-gns",
@@ -1743,7 +1867,7 @@
     "quote": "usd",
     "settlement": "gains-network",
     "quanto": true,
-    "url": "https://gains.trade/trading#JASMY-USD"
+    "delisted": true
   },
   "arbitrum-gns:JPM/USD": {
     "exchange": "arbitrum-gns",
@@ -1783,7 +1907,7 @@
     "quote": "usd",
     "settlement": "gains-network",
     "quanto": true,
-    "url": "https://gains.trade/trading#LDO-USD"
+    "delisted": true
   },
   "arbitrum-gns:LINK/USD": {
     "exchange": "arbitrum-gns",
@@ -1799,7 +1923,7 @@
     "quote": "usd",
     "settlement": "gains-network",
     "quanto": true,
-    "url": "https://gains.trade/trading#LIT-USD"
+    "delisted": true
   },
   "arbitrum-gns:LMT/USD": {
     "exchange": "arbitrum-gns",
@@ -1815,7 +1939,7 @@
     "quote": "usd",
     "settlement": "gains-network",
     "quanto": true,
-    "url": "https://gains.trade/trading#LPT-USD"
+    "delisted": true
   },
   "arbitrum-gns:LTC/USD": {
     "exchange": "arbitrum-gns",
@@ -1831,7 +1955,7 @@
     "quote": "usd",
     "settlement": "gains-network",
     "quanto": true,
-    "url": "https://gains.trade/trading#MANA-USD"
+    "delisted": true
   },
   "arbitrum-gns:MARA/USD": {
     "exchange": "arbitrum-gns",
@@ -1855,7 +1979,7 @@
     "quote": "usd",
     "settlement": "gains-network",
     "quanto": true,
-    "url": "https://gains.trade/trading#MEGA-USD"
+    "delisted": true
   },
   "arbitrum-gns:MELANIA/USD": {
     "exchange": "arbitrum-gns",
@@ -1879,7 +2003,7 @@
     "quote": "usd",
     "settlement": "gains-network",
     "quanto": true,
-    "url": "https://gains.trade/trading#MNT-USD"
+    "delisted": true
   },
   "arbitrum-gns:MON/USD": {
     "exchange": "arbitrum-gns",
@@ -1887,7 +2011,7 @@
     "quote": "usd",
     "settlement": "gains-network",
     "quanto": true,
-    "url": "https://gains.trade/trading#MON-USD"
+    "delisted": true
   },
   "arbitrum-gns:MRVL/USD": {
     "exchange": "arbitrum-gns",
@@ -1920,6 +2044,14 @@
     "settlement": "gains-network",
     "quanto": true,
     "url": "https://gains.trade/trading#MU-USD"
+  },
+  "arbitrum-gns:NATGAS/USD": {
+    "exchange": "arbitrum-gns",
+    "base": "natural-gas",
+    "quote": "usd",
+    "settlement": "gains-network",
+    "quanto": true,
+    "delisted": true
   },
   "arbitrum-gns:NBIS/USD": {
     "exchange": "arbitrum-gns",
@@ -1959,7 +2091,7 @@
     "quote": "usd",
     "settlement": "gains-network",
     "quanto": true,
-    "url": "https://gains.trade/trading#OKB-USD"
+    "delisted": true
   },
   "arbitrum-gns:ONDO/USD": {
     "exchange": "arbitrum-gns",
@@ -1991,7 +2123,7 @@
     "quote": "usd",
     "settlement": "gains-network",
     "quanto": true,
-    "url": "https://gains.trade/trading#PENGU-USD"
+    "delisted": true
   },
   "arbitrum-gns:PEPE/USD": {
     "exchange": "arbitrum-gns",
@@ -2015,7 +2147,15 @@
     "quote": "usd",
     "settlement": "gains-network",
     "quanto": true,
-    "url": "https://gains.trade/trading#POL-USD"
+    "delisted": true
+  },
+  "arbitrum-gns:PONS/USD": {
+    "exchange": "arbitrum-gns",
+    "base": "pons",
+    "quote": "usd",
+    "settlement": "gains-network",
+    "quanto": true,
+    "delisted": true
   },
   "arbitrum-gns:PUMP/USD": {
     "exchange": "arbitrum-gns",
@@ -2039,7 +2179,7 @@
     "quote": "usd",
     "settlement": "gains-network",
     "quanto": true,
-    "url": "https://gains.trade/trading#PYTH-USD"
+    "delisted": true
   },
   "arbitrum-gns:QNT/USD": {
     "exchange": "arbitrum-gns",
@@ -2063,7 +2203,7 @@
     "quote": "usd",
     "settlement": "gains-network",
     "quanto": true,
-    "url": "https://gains.trade/trading#RAY-USD"
+    "delisted": true
   },
   "arbitrum-gns:RE/USD": {
     "exchange": "arbitrum-gns",
@@ -2071,7 +2211,7 @@
     "quote": "usd",
     "settlement": "gains-network",
     "quanto": true,
-    "url": "https://gains.trade/trading#RE-USD"
+    "delisted": true
   },
   "arbitrum-gns:RIOT/USD": {
     "exchange": "arbitrum-gns",
@@ -2095,7 +2235,7 @@
     "quote": "usd",
     "settlement": "gains-network",
     "quanto": true,
-    "url": "https://gains.trade/trading#S-USD"
+    "delisted": true
   },
   "arbitrum-gns:SAND/USD": {
     "exchange": "arbitrum-gns",
@@ -2103,7 +2243,7 @@
     "quote": "usd",
     "settlement": "gains-network",
     "quanto": true,
-    "url": "https://gains.trade/trading#SAND-USD"
+    "delisted": true
   },
   "arbitrum-gns:SEI/USD": {
     "exchange": "arbitrum-gns",
@@ -2119,7 +2259,7 @@
     "quote": "usd",
     "settlement": "gains-network",
     "quanto": true,
-    "url": "https://gains.trade/trading#SHIB-USD"
+    "delisted": true
   },
   "arbitrum-gns:SKY/USD": {
     "exchange": "arbitrum-gns",
@@ -2175,7 +2315,7 @@
     "quote": "usd",
     "settlement": "gains-network",
     "quanto": true,
-    "url": "https://gains.trade/trading#STRK-USD"
+    "delisted": true
   },
   "arbitrum-gns:STX/USD": {
     "exchange": "arbitrum-gns",
@@ -2183,7 +2323,7 @@
     "quote": "usd",
     "settlement": "gains-network",
     "quanto": true,
-    "url": "https://gains.trade/trading#STX-USD"
+    "delisted": true
   },
   "arbitrum-gns:SUI/USD": {
     "exchange": "arbitrum-gns",
@@ -2199,7 +2339,7 @@
     "quote": "usd",
     "settlement": "gains-network",
     "quanto": true,
-    "url": "https://gains.trade/trading#SUN-USD"
+    "delisted": true
   },
   "arbitrum-gns:SYRUP/USD": {
     "exchange": "arbitrum-gns",
@@ -2223,7 +2363,7 @@
     "quote": "usd",
     "settlement": "gains-network",
     "quanto": true,
-    "url": "https://gains.trade/trading#THETA-USD"
+    "delisted": true
   },
   "arbitrum-gns:TIA/USD": {
     "exchange": "arbitrum-gns",
@@ -2231,7 +2371,7 @@
     "quote": "usd",
     "settlement": "gains-network",
     "quanto": true,
-    "url": "https://gains.trade/trading#TIA-USD"
+    "delisted": true
   },
   "arbitrum-gns:TON/USD": {
     "exchange": "arbitrum-gns",
@@ -2247,7 +2387,7 @@
     "quote": "usd",
     "settlement": "gains-network",
     "quanto": true,
-    "url": "https://gains.trade/trading#TRUMP-USD"
+    "delisted": true
   },
   "arbitrum-gns:TRX/USD": {
     "exchange": "arbitrum-gns",
@@ -2271,7 +2411,7 @@
     "quote": "usd",
     "settlement": "gains-network",
     "quanto": true,
-    "url": "https://gains.trade/trading#TWT-USD"
+    "delisted": true
   },
   "arbitrum-gns:UNI/USD": {
     "exchange": "arbitrum-gns",
@@ -2335,7 +2475,7 @@
     "quote": "usd",
     "settlement": "gains-network",
     "quanto": true,
-    "url": "https://gains.trade/trading#VET-USD"
+    "delisted": true
   },
   "arbitrum-gns:VIRTUAL/USD": {
     "exchange": "arbitrum-gns",
@@ -2375,7 +2515,7 @@
     "quote": "usd",
     "settlement": "gains-network",
     "quanto": true,
-    "url": "https://gains.trade/trading#WLFI-USD"
+    "delisted": true
   },
   "arbitrum-gns:WPM/USD": {
     "exchange": "arbitrum-gns",
@@ -2471,7 +2611,7 @@
     "quote": "usd",
     "settlement": "gains-network",
     "quanto": true,
-    "url": "https://gains.trade/trading#ZEN-USD"
+    "delisted": true
   },
   "arbitrum-gns:ZRO/USD": {
     "exchange": "arbitrum-gns",
@@ -2486,7 +2626,7 @@
     "base": "1inch",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#1INCH-USD"
+    "delisted": true
   },
   "arbitrum-usdc:AAPL/USD": {
     "exchange": "arbitrum-usdc",
@@ -2514,14 +2654,14 @@
     "base": "aerodrome",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#AERO-USD"
+    "delisted": true
   },
   "arbitrum-usdc:ALGO/USD": {
     "exchange": "arbitrum-usdc",
     "base": "algorand",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#ALGO-USD"
+    "delisted": true
   },
   "arbitrum-usdc:AMD/USD": {
     "exchange": "arbitrum-usdc",
@@ -2537,6 +2677,13 @@
     "settlement": "usd-coin",
     "url": "https://gains.trade/trading#AMZN-USD"
   },
+  "arbitrum-usdc:ANTH/USD": {
+    "exchange": "arbitrum-usdc",
+    "base": "anthropic",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://gains.trade/trading#ANTH-USD"
+  },
   "arbitrum-usdc:APE/USD": {
     "exchange": "arbitrum-usdc",
     "base": "apecoin",
@@ -2549,14 +2696,14 @@
     "base": "aptos",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#APT-USD"
+    "delisted": true
   },
   "arbitrum-usdc:AR/USD": {
     "exchange": "arbitrum-usdc",
     "base": "arweave",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#AR-USD"
+    "delisted": true
   },
   "arbitrum-usdc:ARB/USD": {
     "exchange": "arbitrum-usdc",
@@ -2570,14 +2717,30 @@
     "base": "aster",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#ASTER-USD"
+    "delisted": true
   },
   "arbitrum-usdc:ATOM/USD": {
     "exchange": "arbitrum-usdc",
     "base": "cosmos",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#ATOM-USD"
+    "delisted": true
+  },
+  "arbitrum-usdc:AUD/CAD": {
+    "exchange": "arbitrum-usdc",
+    "base": "australian-dollar",
+    "quote": "canadian-dollar",
+    "settlement": "usd-coin",
+    "quanto": true,
+    "delisted": true
+  },
+  "arbitrum-usdc:AUD/JPY": {
+    "exchange": "arbitrum-usdc",
+    "base": "australian-dollar",
+    "quote": "japanese-yen",
+    "settlement": "usd-coin",
+    "quanto": true,
+    "delisted": true
   },
   "arbitrum-usdc:AVAX/USD": {
     "exchange": "arbitrum-usdc",
@@ -2647,7 +2810,14 @@
     "base": "bonk",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#BONK-USD"
+    "delisted": true
+  },
+  "arbitrum-usdc:BRENT/USD": {
+    "exchange": "arbitrum-usdc",
+    "base": "brent",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "arbitrum-usdc:BSV/USD": {
     "exchange": "arbitrum-usdc",
@@ -2663,6 +2833,13 @@
     "settlement": "usd-coin",
     "url": "https://gains.trade/trading#BTC-USD"
   },
+  "arbitrum-usdc:BTC1000/USD": {
+    "exchange": "arbitrum-usdc",
+    "base": "bitcoin",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://gains.trade/trading#BTC1000-USD"
+  },
   "arbitrum-usdc:BTCDEGEN/USD": {
     "exchange": "arbitrum-usdc",
     "base": "bitcoin",
@@ -2670,26 +2847,41 @@
     "settlement": "usd-coin",
     "url": "https://gains.trade/trading#BTCDEGEN-USD"
   },
+  "arbitrum-usdc:CAD/JPY": {
+    "exchange": "arbitrum-usdc",
+    "base": "canadian-dollar",
+    "quote": "japanese-yen",
+    "settlement": "usd-coin",
+    "quanto": true,
+    "delisted": true
+  },
   "arbitrum-usdc:CAKE/USD": {
     "exchange": "arbitrum-usdc",
     "base": "pancakeswap",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#CAKE-USD"
+    "delisted": true
+  },
+  "arbitrum-usdc:CAP/USD": {
+    "exchange": "arbitrum-usdc",
+    "base": "cap",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "arbitrum-usdc:CASHCAT/USD": {
     "exchange": "arbitrum-usdc",
     "base": "cash-cat",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#CASHCAT-USD"
+    "delisted": true
   },
   "arbitrum-usdc:CFX/USD": {
     "exchange": "arbitrum-usdc",
     "base": "conflux",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#CFX-USD"
+    "delisted": true
   },
   "arbitrum-usdc:CHIP/USD": {
     "exchange": "arbitrum-usdc",
@@ -2703,7 +2895,7 @@
     "base": "chiliz",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#CHZ-USD"
+    "delisted": true
   },
   "arbitrum-usdc:COIN/USD": {
     "exchange": "arbitrum-usdc",
@@ -2731,14 +2923,14 @@
     "base": "cronos",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#CRO-USD"
+    "delisted": true
   },
   "arbitrum-usdc:CRV/USD": {
     "exchange": "arbitrum-usdc",
     "base": "curve-dao",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#CRV-USD"
+    "delisted": true
   },
   "arbitrum-usdc:CRWV/USD": {
     "exchange": "arbitrum-usdc",
@@ -2752,7 +2944,7 @@
     "base": "dash",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#DASH-USD"
+    "delisted": true
   },
   "arbitrum-usdc:DIA/USD": {
     "exchange": "arbitrum-usdc",
@@ -2787,7 +2979,7 @@
     "base": "multiversx",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#EGLD-USD"
+    "delisted": true
   },
   "arbitrum-usdc:EIGEN/USD": {
     "exchange": "arbitrum-usdc",
@@ -2808,14 +3000,14 @@
     "base": "ethereum-name-service",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#ENS-USD"
+    "delisted": true
   },
   "arbitrum-usdc:ETC/USD": {
     "exchange": "arbitrum-usdc",
     "base": "ethereum-classic",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#ETC-USD"
+    "delisted": true
   },
   "arbitrum-usdc:ETH/USD": {
     "exchange": "arbitrum-usdc",
@@ -2823,6 +3015,13 @@
     "quote": "usd",
     "settlement": "usd-coin",
     "url": "https://gains.trade/trading#ETH-USD"
+  },
+  "arbitrum-usdc:ETH1000/USD": {
+    "exchange": "arbitrum-usdc",
+    "base": "ethereum",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://gains.trade/trading#ETH1000-USD"
   },
   "arbitrum-usdc:ETHDEGEN/USD": {
     "exchange": "arbitrum-usdc",
@@ -2846,6 +3045,22 @@
     "quanto": true,
     "url": "https://gains.trade/trading#EUR-AUD"
   },
+  "arbitrum-usdc:EUR/CAD": {
+    "exchange": "arbitrum-usdc",
+    "base": "euro",
+    "quote": "canadian-dollar",
+    "settlement": "usd-coin",
+    "quanto": true,
+    "delisted": true
+  },
+  "arbitrum-usdc:EUR/JPY": {
+    "exchange": "arbitrum-usdc",
+    "base": "euro",
+    "quote": "japanese-yen",
+    "settlement": "usd-coin",
+    "quanto": true,
+    "delisted": true
+  },
   "arbitrum-usdc:EUR/USD": {
     "exchange": "arbitrum-usdc",
     "base": "euro",
@@ -2858,28 +3073,28 @@
     "base": "fartcoin",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#FARTCOIN-USD"
+    "delisted": true
   },
   "arbitrum-usdc:FET/USD": {
     "exchange": "arbitrum-usdc",
     "base": "fetch-ai",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#FET-USD"
+    "delisted": true
   },
   "arbitrum-usdc:FIL/USD": {
     "exchange": "arbitrum-usdc",
     "base": "filecoin",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#FIL-USD"
+    "delisted": true
   },
   "arbitrum-usdc:FLOKI/USD": {
     "exchange": "arbitrum-usdc",
     "base": "floki",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#FLOKI-USD"
+    "delisted": true
   },
   "arbitrum-usdc:FLUID/USD": {
     "exchange": "arbitrum-usdc",
@@ -2888,12 +3103,19 @@
     "settlement": "usd-coin",
     "url": "https://gains.trade/trading#FLUID-USD"
   },
+  "arbitrum-usdc:FORM/USD": {
+    "exchange": "arbitrum-usdc",
+    "base": "four",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "delisted": true
+  },
   "arbitrum-usdc:GALA/USD": {
     "exchange": "arbitrum-usdc",
     "base": "gala",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#GALA-USD"
+    "delisted": true
   },
   "arbitrum-usdc:GBP/CAD": {
     "exchange": "arbitrum-usdc",
@@ -2951,21 +3173,21 @@
     "base": "the-graph",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#GRT-USD"
+    "delisted": true
   },
   "arbitrum-usdc:HBAR/USD": {
     "exchange": "arbitrum-usdc",
     "base": "hedera",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#HBAR-USD"
+    "delisted": true
   },
   "arbitrum-usdc:HG/USD": {
     "exchange": "arbitrum-usdc",
     "base": "copper",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#HG-USD"
+    "delisted": true
   },
   "arbitrum-usdc:HOOD/USD": {
     "exchange": "arbitrum-usdc",
@@ -3035,7 +3257,7 @@
     "base": "jasmycoin",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#JASMY-USD"
+    "delisted": true
   },
   "arbitrum-usdc:JPM/USD": {
     "exchange": "arbitrum-usdc",
@@ -3070,7 +3292,7 @@
     "base": "lido-dao",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#LDO-USD"
+    "delisted": true
   },
   "arbitrum-usdc:LINK/USD": {
     "exchange": "arbitrum-usdc",
@@ -3079,12 +3301,19 @@
     "settlement": "usd-coin",
     "url": "https://gains.trade/trading#LINK-USD"
   },
+  "arbitrum-usdc:LINKDEGEN/USD": {
+    "exchange": "arbitrum-usdc",
+    "base": "chainlink",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "delisted": true
+  },
   "arbitrum-usdc:LIT/USD": {
     "exchange": "arbitrum-usdc",
     "base": "lighter",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#LIT-USD"
+    "delisted": true
   },
   "arbitrum-usdc:LMT/USD": {
     "exchange": "arbitrum-usdc",
@@ -3098,7 +3327,7 @@
     "base": "livepeer",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#LPT-USD"
+    "delisted": true
   },
   "arbitrum-usdc:LTC/USD": {
     "exchange": "arbitrum-usdc",
@@ -3112,7 +3341,7 @@
     "base": "decentraland",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#MANA-USD"
+    "delisted": true
   },
   "arbitrum-usdc:MARA/USD": {
     "exchange": "arbitrum-usdc",
@@ -3133,7 +3362,7 @@
     "base": "megaeth",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#MEGA-USD"
+    "delisted": true
   },
   "arbitrum-usdc:MELANIA/USD": {
     "exchange": "arbitrum-usdc",
@@ -3161,7 +3390,7 @@
     "base": "monad",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#MON-USD"
+    "delisted": true
   },
   "arbitrum-usdc:MRVL/USD": {
     "exchange": "arbitrum-usdc",
@@ -3196,7 +3425,7 @@
     "base": "natural-gas",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#NATGAS-USD"
+    "delisted": true
   },
   "arbitrum-usdc:NBIS/USD": {
     "exchange": "arbitrum-usdc",
@@ -3231,7 +3460,7 @@
     "base": "okb",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#OKB-USD"
+    "delisted": true
   },
   "arbitrum-usdc:ONDO/USD": {
     "exchange": "arbitrum-usdc",
@@ -3247,6 +3476,13 @@
     "settlement": "usd-coin",
     "url": "https://gains.trade/trading#OP-USD"
   },
+  "arbitrum-usdc:OPENAI/USD": {
+    "exchange": "arbitrum-usdc",
+    "base": "openai",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://gains.trade/trading#OPENAI-USD"
+  },
   "arbitrum-usdc:PENDLE/USD": {
     "exchange": "arbitrum-usdc",
     "base": "pendle",
@@ -3259,7 +3495,7 @@
     "base": "pudgy-penguins",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#PENGU-USD"
+    "delisted": true
   },
   "arbitrum-usdc:PEPE/USD": {
     "exchange": "arbitrum-usdc",
@@ -3280,7 +3516,14 @@
     "base": "polygon",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#POL-USD"
+    "delisted": true
+  },
+  "arbitrum-usdc:PONS/USD": {
+    "exchange": "arbitrum-usdc",
+    "base": "pons",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "arbitrum-usdc:PUMP/USD": {
     "exchange": "arbitrum-usdc",
@@ -3301,7 +3544,7 @@
     "base": "pyth-network",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#PYTH-USD"
+    "delisted": true
   },
   "arbitrum-usdc:QNT/USD": {
     "exchange": "arbitrum-usdc",
@@ -3322,14 +3565,14 @@
     "base": "raydium",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#RAY-USD"
+    "delisted": true
   },
   "arbitrum-usdc:RE/USD": {
     "exchange": "arbitrum-usdc",
     "base": "re",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#RE-USD"
+    "delisted": true
   },
   "arbitrum-usdc:RIOT/USD": {
     "exchange": "arbitrum-usdc",
@@ -3350,14 +3593,14 @@
     "base": "sonic",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#S-USD"
+    "delisted": true
   },
   "arbitrum-usdc:SAND/USD": {
     "exchange": "arbitrum-usdc",
     "base": "the-sandbox",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#SAND-USD"
+    "delisted": true
   },
   "arbitrum-usdc:SEI/USD": {
     "exchange": "arbitrum-usdc",
@@ -3371,7 +3614,7 @@
     "base": "shiba-inu",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#SHIB-USD"
+    "delisted": true
   },
   "arbitrum-usdc:SKY/USD": {
     "exchange": "arbitrum-usdc",
@@ -3427,14 +3670,14 @@
     "base": "starknet",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#STRK-USD"
+    "delisted": true
   },
   "arbitrum-usdc:STX/USD": {
     "exchange": "arbitrum-usdc",
     "base": "stacks",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#STX-USD"
+    "delisted": true
   },
   "arbitrum-usdc:SUI/USD": {
     "exchange": "arbitrum-usdc",
@@ -3448,7 +3691,7 @@
     "base": "sun-token",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#SUN-USD"
+    "delisted": true
   },
   "arbitrum-usdc:SYRUP/USD": {
     "exchange": "arbitrum-usdc",
@@ -3469,14 +3712,14 @@
     "base": "theta-token",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#THETA-USD"
+    "delisted": true
   },
   "arbitrum-usdc:TIA/USD": {
     "exchange": "arbitrum-usdc",
     "base": "celestia",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#TIA-USD"
+    "delisted": true
   },
   "arbitrum-usdc:TON/USD": {
     "exchange": "arbitrum-usdc",
@@ -3490,7 +3733,7 @@
     "base": "official-trump",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#TRUMP-USD"
+    "delisted": true
   },
   "arbitrum-usdc:TRX/USD": {
     "exchange": "arbitrum-usdc",
@@ -3506,12 +3749,19 @@
     "settlement": "usd-coin",
     "url": "https://gains.trade/trading#TSLA-USD"
   },
+  "arbitrum-usdc:TTWO/USD": {
+    "exchange": "arbitrum-usdc",
+    "base": "take-two-interactive",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://gains.trade/trading#TTWO-USD"
+  },
   "arbitrum-usdc:TWT/USD": {
     "exchange": "arbitrum-usdc",
     "base": "trust-wallet-token",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#TWT-USD"
+    "delisted": true
   },
   "arbitrum-usdc:UNI/USD": {
     "exchange": "arbitrum-usdc",
@@ -3578,7 +3828,7 @@
     "base": "vechain",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#VET-USD"
+    "delisted": true
   },
   "arbitrum-usdc:VIRTUAL/USD": {
     "exchange": "arbitrum-usdc",
@@ -3613,7 +3863,7 @@
     "base": "world-liberty-financial",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#WLFI-USD"
+    "delisted": true
   },
   "arbitrum-usdc:WPM/USD": {
     "exchange": "arbitrum-usdc",
@@ -3664,6 +3914,13 @@
     "settlement": "usd-coin",
     "url": "https://gains.trade/trading#XMR-USD"
   },
+  "arbitrum-usdc:XPD/USD": {
+    "exchange": "arbitrum-usdc",
+    "base": "palladium",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "delisted": true
+  },
   "arbitrum-usdc:XPL/USD": {
     "exchange": "arbitrum-usdc",
     "base": "plasma",
@@ -3706,12 +3963,19 @@
     "settlement": "usd-coin",
     "url": "https://gains.trade/trading#ZEC-USD"
   },
+  "arbitrum-usdc:ZECDEGEN/USD": {
+    "exchange": "arbitrum-usdc",
+    "base": "zcash",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "delisted": true
+  },
   "arbitrum-usdc:ZEN/USD": {
     "exchange": "arbitrum-usdc",
     "base": "horizen",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#ZEN-USD"
+    "delisted": true
   },
   "arbitrum-usdc:ZRO/USD": {
     "exchange": "arbitrum-usdc",
@@ -3726,7 +3990,7 @@
     "quote": "usd",
     "settlement": "wrapped-ether",
     "quanto": true,
-    "url": "https://gains.trade/trading#1INCH-USD"
+    "delisted": true
   },
   "arbitrum-weth:AAPL/USD": {
     "exchange": "arbitrum-weth",
@@ -3758,7 +4022,7 @@
     "quote": "usd",
     "settlement": "wrapped-ether",
     "quanto": true,
-    "url": "https://gains.trade/trading#AERO-USD"
+    "delisted": true
   },
   "arbitrum-weth:ALGO/USD": {
     "exchange": "arbitrum-weth",
@@ -3766,7 +4030,7 @@
     "quote": "usd",
     "settlement": "wrapped-ether",
     "quanto": true,
-    "url": "https://gains.trade/trading#ALGO-USD"
+    "delisted": true
   },
   "arbitrum-weth:AMD/USD": {
     "exchange": "arbitrum-weth",
@@ -3798,7 +4062,7 @@
     "quote": "usd",
     "settlement": "wrapped-ether",
     "quanto": true,
-    "url": "https://gains.trade/trading#APT-USD"
+    "delisted": true
   },
   "arbitrum-weth:AR/USD": {
     "exchange": "arbitrum-weth",
@@ -3806,7 +4070,7 @@
     "quote": "usd",
     "settlement": "wrapped-ether",
     "quanto": true,
-    "url": "https://gains.trade/trading#AR-USD"
+    "delisted": true
   },
   "arbitrum-weth:ARB/USD": {
     "exchange": "arbitrum-weth",
@@ -3822,7 +4086,7 @@
     "quote": "usd",
     "settlement": "wrapped-ether",
     "quanto": true,
-    "url": "https://gains.trade/trading#ASTER-USD"
+    "delisted": true
   },
   "arbitrum-weth:ATOM/USD": {
     "exchange": "arbitrum-weth",
@@ -3830,7 +4094,23 @@
     "quote": "usd",
     "settlement": "wrapped-ether",
     "quanto": true,
-    "url": "https://gains.trade/trading#ATOM-USD"
+    "delisted": true
+  },
+  "arbitrum-weth:AUD/CAD": {
+    "exchange": "arbitrum-weth",
+    "base": "australian-dollar",
+    "quote": "canadian-dollar",
+    "settlement": "wrapped-ether",
+    "quanto": true,
+    "delisted": true
+  },
+  "arbitrum-weth:AUD/JPY": {
+    "exchange": "arbitrum-weth",
+    "base": "australian-dollar",
+    "quote": "japanese-yen",
+    "settlement": "wrapped-ether",
+    "quanto": true,
+    "delisted": true
   },
   "arbitrum-weth:AVAX/USD": {
     "exchange": "arbitrum-weth",
@@ -3902,7 +4182,7 @@
     "quote": "usd",
     "settlement": "wrapped-ether",
     "quanto": true,
-    "url": "https://gains.trade/trading#BONK-USD"
+    "delisted": true
   },
   "arbitrum-weth:BSV/USD": {
     "exchange": "arbitrum-weth",
@@ -3920,13 +4200,29 @@
     "quanto": true,
     "url": "https://gains.trade/trading#BTC-USD"
   },
+  "arbitrum-weth:CAD/JPY": {
+    "exchange": "arbitrum-weth",
+    "base": "canadian-dollar",
+    "quote": "japanese-yen",
+    "settlement": "wrapped-ether",
+    "quanto": true,
+    "delisted": true
+  },
   "arbitrum-weth:CAKE/USD": {
     "exchange": "arbitrum-weth",
     "base": "pancakeswap",
     "quote": "usd",
     "settlement": "wrapped-ether",
     "quanto": true,
-    "url": "https://gains.trade/trading#CAKE-USD"
+    "delisted": true
+  },
+  "arbitrum-weth:CAP/USD": {
+    "exchange": "arbitrum-weth",
+    "base": "cap",
+    "quote": "usd",
+    "settlement": "wrapped-ether",
+    "quanto": true,
+    "delisted": true
   },
   "arbitrum-weth:CASHCAT/USD": {
     "exchange": "arbitrum-weth",
@@ -3934,7 +4230,7 @@
     "quote": "usd",
     "settlement": "wrapped-ether",
     "quanto": true,
-    "url": "https://gains.trade/trading#CASHCAT-USD"
+    "delisted": true
   },
   "arbitrum-weth:CFX/USD": {
     "exchange": "arbitrum-weth",
@@ -3942,7 +4238,7 @@
     "quote": "usd",
     "settlement": "wrapped-ether",
     "quanto": true,
-    "url": "https://gains.trade/trading#CFX-USD"
+    "delisted": true
   },
   "arbitrum-weth:CHIP/USD": {
     "exchange": "arbitrum-weth",
@@ -3958,7 +4254,7 @@
     "quote": "usd",
     "settlement": "wrapped-ether",
     "quanto": true,
-    "url": "https://gains.trade/trading#CHZ-USD"
+    "delisted": true
   },
   "arbitrum-weth:COIN/USD": {
     "exchange": "arbitrum-weth",
@@ -3990,7 +4286,7 @@
     "quote": "usd",
     "settlement": "wrapped-ether",
     "quanto": true,
-    "url": "https://gains.trade/trading#CRO-USD"
+    "delisted": true
   },
   "arbitrum-weth:CRV/USD": {
     "exchange": "arbitrum-weth",
@@ -3998,7 +4294,7 @@
     "quote": "usd",
     "settlement": "wrapped-ether",
     "quanto": true,
-    "url": "https://gains.trade/trading#CRV-USD"
+    "delisted": true
   },
   "arbitrum-weth:CRWV/USD": {
     "exchange": "arbitrum-weth",
@@ -4014,7 +4310,7 @@
     "quote": "usd",
     "settlement": "wrapped-ether",
     "quanto": true,
-    "url": "https://gains.trade/trading#DASH-USD"
+    "delisted": true
   },
   "arbitrum-weth:DIA/USD": {
     "exchange": "arbitrum-weth",
@@ -4046,7 +4342,7 @@
     "quote": "usd",
     "settlement": "wrapped-ether",
     "quanto": true,
-    "url": "https://gains.trade/trading#EGLD-USD"
+    "delisted": true
   },
   "arbitrum-weth:EIGEN/USD": {
     "exchange": "arbitrum-weth",
@@ -4070,7 +4366,7 @@
     "quote": "usd",
     "settlement": "wrapped-ether",
     "quanto": true,
-    "url": "https://gains.trade/trading#ENS-USD"
+    "delisted": true
   },
   "arbitrum-weth:ETC/USD": {
     "exchange": "arbitrum-weth",
@@ -4078,7 +4374,7 @@
     "quote": "usd",
     "settlement": "wrapped-ether",
     "quanto": true,
-    "url": "https://gains.trade/trading#ETC-USD"
+    "delisted": true
   },
   "arbitrum-weth:ETH/USD": {
     "exchange": "arbitrum-weth",
@@ -4104,6 +4400,22 @@
     "quanto": true,
     "url": "https://gains.trade/trading#EUR-AUD"
   },
+  "arbitrum-weth:EUR/CAD": {
+    "exchange": "arbitrum-weth",
+    "base": "euro",
+    "quote": "canadian-dollar",
+    "settlement": "wrapped-ether",
+    "quanto": true,
+    "delisted": true
+  },
+  "arbitrum-weth:EUR/JPY": {
+    "exchange": "arbitrum-weth",
+    "base": "euro",
+    "quote": "japanese-yen",
+    "settlement": "wrapped-ether",
+    "quanto": true,
+    "delisted": true
+  },
   "arbitrum-weth:EUR/USD": {
     "exchange": "arbitrum-weth",
     "base": "euro",
@@ -4118,7 +4430,7 @@
     "quote": "usd",
     "settlement": "wrapped-ether",
     "quanto": true,
-    "url": "https://gains.trade/trading#FARTCOIN-USD"
+    "delisted": true
   },
   "arbitrum-weth:FET/USD": {
     "exchange": "arbitrum-weth",
@@ -4126,7 +4438,7 @@
     "quote": "usd",
     "settlement": "wrapped-ether",
     "quanto": true,
-    "url": "https://gains.trade/trading#FET-USD"
+    "delisted": true
   },
   "arbitrum-weth:FIL/USD": {
     "exchange": "arbitrum-weth",
@@ -4134,7 +4446,7 @@
     "quote": "usd",
     "settlement": "wrapped-ether",
     "quanto": true,
-    "url": "https://gains.trade/trading#FIL-USD"
+    "delisted": true
   },
   "arbitrum-weth:FLOKI/USD": {
     "exchange": "arbitrum-weth",
@@ -4142,7 +4454,7 @@
     "quote": "usd",
     "settlement": "wrapped-ether",
     "quanto": true,
-    "url": "https://gains.trade/trading#FLOKI-USD"
+    "delisted": true
   },
   "arbitrum-weth:FLUID/USD": {
     "exchange": "arbitrum-weth",
@@ -4152,13 +4464,21 @@
     "quanto": true,
     "url": "https://gains.trade/trading#FLUID-USD"
   },
+  "arbitrum-weth:FORM/USD": {
+    "exchange": "arbitrum-weth",
+    "base": "four",
+    "quote": "usd",
+    "settlement": "wrapped-ether",
+    "quanto": true,
+    "delisted": true
+  },
   "arbitrum-weth:GALA/USD": {
     "exchange": "arbitrum-weth",
     "base": "gala",
     "quote": "usd",
     "settlement": "wrapped-ether",
     "quanto": true,
-    "url": "https://gains.trade/trading#GALA-USD"
+    "delisted": true
   },
   "arbitrum-weth:GBP/CAD": {
     "exchange": "arbitrum-weth",
@@ -4222,7 +4542,7 @@
     "quote": "usd",
     "settlement": "wrapped-ether",
     "quanto": true,
-    "url": "https://gains.trade/trading#GRT-USD"
+    "delisted": true
   },
   "arbitrum-weth:HBAR/USD": {
     "exchange": "arbitrum-weth",
@@ -4230,7 +4550,7 @@
     "quote": "usd",
     "settlement": "wrapped-ether",
     "quanto": true,
-    "url": "https://gains.trade/trading#HBAR-USD"
+    "delisted": true
   },
   "arbitrum-weth:HOOD/USD": {
     "exchange": "arbitrum-weth",
@@ -4302,7 +4622,7 @@
     "quote": "usd",
     "settlement": "wrapped-ether",
     "quanto": true,
-    "url": "https://gains.trade/trading#JASMY-USD"
+    "delisted": true
   },
   "arbitrum-weth:JPM/USD": {
     "exchange": "arbitrum-weth",
@@ -4342,7 +4662,7 @@
     "quote": "usd",
     "settlement": "wrapped-ether",
     "quanto": true,
-    "url": "https://gains.trade/trading#LDO-USD"
+    "delisted": true
   },
   "arbitrum-weth:LINK/USD": {
     "exchange": "arbitrum-weth",
@@ -4358,7 +4678,7 @@
     "quote": "usd",
     "settlement": "wrapped-ether",
     "quanto": true,
-    "url": "https://gains.trade/trading#LIT-USD"
+    "delisted": true
   },
   "arbitrum-weth:LMT/USD": {
     "exchange": "arbitrum-weth",
@@ -4374,7 +4694,7 @@
     "quote": "usd",
     "settlement": "wrapped-ether",
     "quanto": true,
-    "url": "https://gains.trade/trading#LPT-USD"
+    "delisted": true
   },
   "arbitrum-weth:LTC/USD": {
     "exchange": "arbitrum-weth",
@@ -4390,7 +4710,7 @@
     "quote": "usd",
     "settlement": "wrapped-ether",
     "quanto": true,
-    "url": "https://gains.trade/trading#MANA-USD"
+    "delisted": true
   },
   "arbitrum-weth:MARA/USD": {
     "exchange": "arbitrum-weth",
@@ -4414,7 +4734,7 @@
     "quote": "usd",
     "settlement": "wrapped-ether",
     "quanto": true,
-    "url": "https://gains.trade/trading#MEGA-USD"
+    "delisted": true
   },
   "arbitrum-weth:MELANIA/USD": {
     "exchange": "arbitrum-weth",
@@ -4438,7 +4758,7 @@
     "quote": "usd",
     "settlement": "wrapped-ether",
     "quanto": true,
-    "url": "https://gains.trade/trading#MNT-USD"
+    "delisted": true
   },
   "arbitrum-weth:MON/USD": {
     "exchange": "arbitrum-weth",
@@ -4446,7 +4766,7 @@
     "quote": "usd",
     "settlement": "wrapped-ether",
     "quanto": true,
-    "url": "https://gains.trade/trading#MON-USD"
+    "delisted": true
   },
   "arbitrum-weth:MRVL/USD": {
     "exchange": "arbitrum-weth",
@@ -4479,6 +4799,14 @@
     "settlement": "wrapped-ether",
     "quanto": true,
     "url": "https://gains.trade/trading#MU-USD"
+  },
+  "arbitrum-weth:NATGAS/USD": {
+    "exchange": "arbitrum-weth",
+    "base": "natural-gas",
+    "quote": "usd",
+    "settlement": "wrapped-ether",
+    "quanto": true,
+    "delisted": true
   },
   "arbitrum-weth:NBIS/USD": {
     "exchange": "arbitrum-weth",
@@ -4518,7 +4846,7 @@
     "quote": "usd",
     "settlement": "wrapped-ether",
     "quanto": true,
-    "url": "https://gains.trade/trading#OKB-USD"
+    "delisted": true
   },
   "arbitrum-weth:ONDO/USD": {
     "exchange": "arbitrum-weth",
@@ -4550,7 +4878,7 @@
     "quote": "usd",
     "settlement": "wrapped-ether",
     "quanto": true,
-    "url": "https://gains.trade/trading#PENGU-USD"
+    "delisted": true
   },
   "arbitrum-weth:PEPE/USD": {
     "exchange": "arbitrum-weth",
@@ -4574,7 +4902,15 @@
     "quote": "usd",
     "settlement": "wrapped-ether",
     "quanto": true,
-    "url": "https://gains.trade/trading#POL-USD"
+    "delisted": true
+  },
+  "arbitrum-weth:PONS/USD": {
+    "exchange": "arbitrum-weth",
+    "base": "pons",
+    "quote": "usd",
+    "settlement": "wrapped-ether",
+    "quanto": true,
+    "delisted": true
   },
   "arbitrum-weth:PUMP/USD": {
     "exchange": "arbitrum-weth",
@@ -4598,7 +4934,7 @@
     "quote": "usd",
     "settlement": "wrapped-ether",
     "quanto": true,
-    "url": "https://gains.trade/trading#PYTH-USD"
+    "delisted": true
   },
   "arbitrum-weth:QNT/USD": {
     "exchange": "arbitrum-weth",
@@ -4622,7 +4958,7 @@
     "quote": "usd",
     "settlement": "wrapped-ether",
     "quanto": true,
-    "url": "https://gains.trade/trading#RAY-USD"
+    "delisted": true
   },
   "arbitrum-weth:RE/USD": {
     "exchange": "arbitrum-weth",
@@ -4630,7 +4966,7 @@
     "quote": "usd",
     "settlement": "wrapped-ether",
     "quanto": true,
-    "url": "https://gains.trade/trading#RE-USD"
+    "delisted": true
   },
   "arbitrum-weth:RIOT/USD": {
     "exchange": "arbitrum-weth",
@@ -4654,7 +4990,7 @@
     "quote": "usd",
     "settlement": "wrapped-ether",
     "quanto": true,
-    "url": "https://gains.trade/trading#S-USD"
+    "delisted": true
   },
   "arbitrum-weth:SAND/USD": {
     "exchange": "arbitrum-weth",
@@ -4662,7 +4998,7 @@
     "quote": "usd",
     "settlement": "wrapped-ether",
     "quanto": true,
-    "url": "https://gains.trade/trading#SAND-USD"
+    "delisted": true
   },
   "arbitrum-weth:SEI/USD": {
     "exchange": "arbitrum-weth",
@@ -4678,7 +5014,7 @@
     "quote": "usd",
     "settlement": "wrapped-ether",
     "quanto": true,
-    "url": "https://gains.trade/trading#SHIB-USD"
+    "delisted": true
   },
   "arbitrum-weth:SKY/USD": {
     "exchange": "arbitrum-weth",
@@ -4734,7 +5070,7 @@
     "quote": "usd",
     "settlement": "wrapped-ether",
     "quanto": true,
-    "url": "https://gains.trade/trading#STRK-USD"
+    "delisted": true
   },
   "arbitrum-weth:STX/USD": {
     "exchange": "arbitrum-weth",
@@ -4742,7 +5078,7 @@
     "quote": "usd",
     "settlement": "wrapped-ether",
     "quanto": true,
-    "url": "https://gains.trade/trading#STX-USD"
+    "delisted": true
   },
   "arbitrum-weth:SUI/USD": {
     "exchange": "arbitrum-weth",
@@ -4758,7 +5094,7 @@
     "quote": "usd",
     "settlement": "wrapped-ether",
     "quanto": true,
-    "url": "https://gains.trade/trading#SUN-USD"
+    "delisted": true
   },
   "arbitrum-weth:SYRUP/USD": {
     "exchange": "arbitrum-weth",
@@ -4782,7 +5118,7 @@
     "quote": "usd",
     "settlement": "wrapped-ether",
     "quanto": true,
-    "url": "https://gains.trade/trading#THETA-USD"
+    "delisted": true
   },
   "arbitrum-weth:TIA/USD": {
     "exchange": "arbitrum-weth",
@@ -4790,7 +5126,7 @@
     "quote": "usd",
     "settlement": "wrapped-ether",
     "quanto": true,
-    "url": "https://gains.trade/trading#TIA-USD"
+    "delisted": true
   },
   "arbitrum-weth:TON/USD": {
     "exchange": "arbitrum-weth",
@@ -4806,7 +5142,7 @@
     "quote": "usd",
     "settlement": "wrapped-ether",
     "quanto": true,
-    "url": "https://gains.trade/trading#TRUMP-USD"
+    "delisted": true
   },
   "arbitrum-weth:TRX/USD": {
     "exchange": "arbitrum-weth",
@@ -4830,7 +5166,7 @@
     "quote": "usd",
     "settlement": "wrapped-ether",
     "quanto": true,
-    "url": "https://gains.trade/trading#TWT-USD"
+    "delisted": true
   },
   "arbitrum-weth:UNI/USD": {
     "exchange": "arbitrum-weth",
@@ -4894,7 +5230,7 @@
     "quote": "usd",
     "settlement": "wrapped-ether",
     "quanto": true,
-    "url": "https://gains.trade/trading#VET-USD"
+    "delisted": true
   },
   "arbitrum-weth:VIRTUAL/USD": {
     "exchange": "arbitrum-weth",
@@ -4934,7 +5270,7 @@
     "quote": "usd",
     "settlement": "wrapped-ether",
     "quanto": true,
-    "url": "https://gains.trade/trading#WLFI-USD"
+    "delisted": true
   },
   "arbitrum-weth:WPM/USD": {
     "exchange": "arbitrum-weth",
@@ -5030,7 +5366,7 @@
     "quote": "usd",
     "settlement": "wrapped-ether",
     "quanto": true,
-    "url": "https://gains.trade/trading#ZEN-USD"
+    "delisted": true
   },
   "arbitrum-weth:ZRO/USD": {
     "exchange": "arbitrum-weth",
@@ -5066,7 +5402,7 @@
     "base": "algorand",
     "quote": "usd",
     "settlement": "bitcoin-usd-btcfi",
-    "url": "https://gains.trade/trading#ALGO-USD"
+    "delisted": true
   },
   "base-btcusd:AMD/USD": {
     "exchange": "base-btcusd",
@@ -5087,7 +5423,7 @@
     "base": "aptos",
     "quote": "usd",
     "settlement": "bitcoin-usd-btcfi",
-    "url": "https://gains.trade/trading#APT-USD"
+    "delisted": true
   },
   "base-btcusd:ARB/USD": {
     "exchange": "base-btcusd",
@@ -5101,14 +5437,30 @@
     "base": "aster",
     "quote": "usd",
     "settlement": "bitcoin-usd-btcfi",
-    "url": "https://gains.trade/trading#ASTER-USD"
+    "delisted": true
   },
   "base-btcusd:ATOM/USD": {
     "exchange": "base-btcusd",
     "base": "cosmos",
     "quote": "usd",
     "settlement": "bitcoin-usd-btcfi",
-    "url": "https://gains.trade/trading#ATOM-USD"
+    "delisted": true
+  },
+  "base-btcusd:AUD/CAD": {
+    "exchange": "base-btcusd",
+    "base": "australian-dollar",
+    "quote": "canadian-dollar",
+    "settlement": "bitcoin-usd-btcfi",
+    "quanto": true,
+    "delisted": true
+  },
+  "base-btcusd:AUD/JPY": {
+    "exchange": "base-btcusd",
+    "base": "australian-dollar",
+    "quote": "japanese-yen",
+    "settlement": "bitcoin-usd-btcfi",
+    "quanto": true,
+    "delisted": true
   },
   "base-btcusd:AVAX/USD": {
     "exchange": "base-btcusd",
@@ -5157,7 +5509,14 @@
     "base": "bonk",
     "quote": "usd",
     "settlement": "bitcoin-usd-btcfi",
-    "url": "https://gains.trade/trading#BONK-USD"
+    "delisted": true
+  },
+  "base-btcusd:BRENT/USD": {
+    "exchange": "base-btcusd",
+    "base": "brent",
+    "quote": "usd",
+    "settlement": "bitcoin-usd-btcfi",
+    "delisted": true
   },
   "base-btcusd:BTC/USD": {
     "exchange": "base-btcusd",
@@ -5172,6 +5531,21 @@
     "quote": "usd",
     "settlement": "bitcoin-usd-btcfi",
     "url": "https://gains.trade/trading#BTCDEGEN-USD"
+  },
+  "base-btcusd:CAD/JPY": {
+    "exchange": "base-btcusd",
+    "base": "canadian-dollar",
+    "quote": "japanese-yen",
+    "settlement": "bitcoin-usd-btcfi",
+    "quanto": true,
+    "delisted": true
+  },
+  "base-btcusd:CAP/USD": {
+    "exchange": "base-btcusd",
+    "base": "cap",
+    "quote": "usd",
+    "settlement": "bitcoin-usd-btcfi",
+    "delisted": true
   },
   "base-btcusd:COIN/USD": {
     "exchange": "base-btcusd",
@@ -5208,6 +5582,13 @@
     "settlement": "bitcoin-usd-btcfi",
     "url": "https://gains.trade/trading#DOGE-USD"
   },
+  "base-btcusd:DOGEDEGEN/USD": {
+    "exchange": "base-btcusd",
+    "base": "dogecoin",
+    "quote": "usd",
+    "settlement": "bitcoin-usd-btcfi",
+    "delisted": true
+  },
   "base-btcusd:DOT/USD": {
     "exchange": "base-btcusd",
     "base": "polkadot",
@@ -5227,7 +5608,7 @@
     "base": "ethereum-classic",
     "quote": "usd",
     "settlement": "bitcoin-usd-btcfi",
-    "url": "https://gains.trade/trading#ETC-USD"
+    "delisted": true
   },
   "base-btcusd:ETH/USD": {
     "exchange": "base-btcusd",
@@ -5251,6 +5632,22 @@
     "quanto": true,
     "url": "https://gains.trade/trading#EUR-AUD"
   },
+  "base-btcusd:EUR/CAD": {
+    "exchange": "base-btcusd",
+    "base": "euro",
+    "quote": "canadian-dollar",
+    "settlement": "bitcoin-usd-btcfi",
+    "quanto": true,
+    "delisted": true
+  },
+  "base-btcusd:EUR/JPY": {
+    "exchange": "base-btcusd",
+    "base": "euro",
+    "quote": "japanese-yen",
+    "settlement": "bitcoin-usd-btcfi",
+    "quanto": true,
+    "delisted": true
+  },
   "base-btcusd:EUR/USD": {
     "exchange": "base-btcusd",
     "base": "euro",
@@ -5263,28 +5660,35 @@
     "base": "fartcoin",
     "quote": "usd",
     "settlement": "bitcoin-usd-btcfi",
-    "url": "https://gains.trade/trading#FARTCOIN-USD"
+    "delisted": true
   },
   "base-btcusd:FET/USD": {
     "exchange": "base-btcusd",
     "base": "fetch-ai",
     "quote": "usd",
     "settlement": "bitcoin-usd-btcfi",
-    "url": "https://gains.trade/trading#FET-USD"
+    "delisted": true
   },
   "base-btcusd:FIL/USD": {
     "exchange": "base-btcusd",
     "base": "filecoin",
     "quote": "usd",
     "settlement": "bitcoin-usd-btcfi",
-    "url": "https://gains.trade/trading#FIL-USD"
+    "delisted": true
   },
   "base-btcusd:FLOKI/USD": {
     "exchange": "base-btcusd",
     "base": "floki",
     "quote": "usd",
     "settlement": "bitcoin-usd-btcfi",
-    "url": "https://gains.trade/trading#FLOKI-USD"
+    "delisted": true
+  },
+  "base-btcusd:FORM/USD": {
+    "exchange": "base-btcusd",
+    "base": "four",
+    "quote": "usd",
+    "settlement": "bitcoin-usd-btcfi",
+    "delisted": true
   },
   "base-btcusd:GBP/CAD": {
     "exchange": "base-btcusd",
@@ -5335,21 +5739,21 @@
     "base": "the-graph",
     "quote": "usd",
     "settlement": "bitcoin-usd-btcfi",
-    "url": "https://gains.trade/trading#GRT-USD"
+    "delisted": true
   },
   "base-btcusd:HBAR/USD": {
     "exchange": "base-btcusd",
     "base": "hedera",
     "quote": "usd",
     "settlement": "bitcoin-usd-btcfi",
-    "url": "https://gains.trade/trading#HBAR-USD"
+    "delisted": true
   },
   "base-btcusd:HG/USD": {
     "exchange": "base-btcusd",
     "base": "copper",
     "quote": "usd",
     "settlement": "bitcoin-usd-btcfi",
-    "url": "https://gains.trade/trading#HG-USD"
+    "delisted": true
   },
   "base-btcusd:HOOD/USD": {
     "exchange": "base-btcusd",
@@ -5435,12 +5839,19 @@
     "settlement": "bitcoin-usd-btcfi",
     "url": "https://gains.trade/trading#LINK-USD"
   },
+  "base-btcusd:LINKDEGEN/USD": {
+    "exchange": "base-btcusd",
+    "base": "chainlink",
+    "quote": "usd",
+    "settlement": "bitcoin-usd-btcfi",
+    "delisted": true
+  },
   "base-btcusd:LIT/USD": {
     "exchange": "base-btcusd",
     "base": "lighter",
     "quote": "usd",
     "settlement": "bitcoin-usd-btcfi",
-    "url": "https://gains.trade/trading#LIT-USD"
+    "delisted": true
   },
   "base-btcusd:LMT/USD": {
     "exchange": "base-btcusd",
@@ -5475,7 +5886,7 @@
     "base": "megaeth",
     "quote": "usd",
     "settlement": "bitcoin-usd-btcfi",
-    "url": "https://gains.trade/trading#MEGA-USD"
+    "delisted": true
   },
   "base-btcusd:META/USD": {
     "exchange": "base-btcusd",
@@ -5524,7 +5935,7 @@
     "base": "natural-gas",
     "quote": "usd",
     "settlement": "bitcoin-usd-btcfi",
-    "url": "https://gains.trade/trading#NATGAS-USD"
+    "delisted": true
   },
   "base-btcusd:NBIS/USD": {
     "exchange": "base-btcusd",
@@ -5573,7 +5984,7 @@
     "base": "pudgy-penguins",
     "quote": "usd",
     "settlement": "bitcoin-usd-btcfi",
-    "url": "https://gains.trade/trading#PENGU-USD"
+    "delisted": true
   },
   "base-btcusd:PEPE/USD": {
     "exchange": "base-btcusd",
@@ -5594,7 +6005,14 @@
     "base": "polygon",
     "quote": "usd",
     "settlement": "bitcoin-usd-btcfi",
-    "url": "https://gains.trade/trading#POL-USD"
+    "delisted": true
+  },
+  "base-btcusd:PONS/USD": {
+    "exchange": "base-btcusd",
+    "base": "pons",
+    "quote": "usd",
+    "settlement": "bitcoin-usd-btcfi",
+    "delisted": true
   },
   "base-btcusd:PUMP/USD": {
     "exchange": "base-btcusd",
@@ -5629,14 +6047,14 @@
     "base": "raydium",
     "quote": "usd",
     "settlement": "bitcoin-usd-btcfi",
-    "url": "https://gains.trade/trading#RAY-USD"
+    "delisted": true
   },
   "base-btcusd:RE/USD": {
     "exchange": "base-btcusd",
     "base": "re",
     "quote": "usd",
     "settlement": "bitcoin-usd-btcfi",
-    "url": "https://gains.trade/trading#RE-USD"
+    "delisted": true
   },
   "base-btcusd:RIOT/USD": {
     "exchange": "base-btcusd",
@@ -5657,7 +6075,7 @@
     "base": "sonic",
     "quote": "usd",
     "settlement": "bitcoin-usd-btcfi",
-    "url": "https://gains.trade/trading#S-USD"
+    "delisted": true
   },
   "base-btcusd:SEI/USD": {
     "exchange": "base-btcusd",
@@ -5671,7 +6089,7 @@
     "base": "shiba-inu",
     "quote": "usd",
     "settlement": "bitcoin-usd-btcfi",
-    "url": "https://gains.trade/trading#SHIB-USD"
+    "delisted": true
   },
   "base-btcusd:SNAP/USD": {
     "exchange": "base-btcusd",
@@ -5694,6 +6112,13 @@
     "settlement": "bitcoin-usd-btcfi",
     "url": "https://gains.trade/trading#SOL-USD"
   },
+  "base-btcusd:SOLDEGEN/USD": {
+    "exchange": "base-btcusd",
+    "base": "solana",
+    "quote": "usd",
+    "settlement": "bitcoin-usd-btcfi",
+    "delisted": true
+  },
   "base-btcusd:SPCX/USD": {
     "exchange": "base-btcusd",
     "base": "spacex",
@@ -5713,7 +6138,7 @@
     "base": "stacks",
     "quote": "usd",
     "settlement": "bitcoin-usd-btcfi",
-    "url": "https://gains.trade/trading#STX-USD"
+    "delisted": true
   },
   "base-btcusd:SUI/USD": {
     "exchange": "base-btcusd",
@@ -5734,7 +6159,7 @@
     "base": "celestia",
     "quote": "usd",
     "settlement": "bitcoin-usd-btcfi",
-    "url": "https://gains.trade/trading#TIA-USD"
+    "delisted": true
   },
   "base-btcusd:TON/USD": {
     "exchange": "base-btcusd",
@@ -5748,7 +6173,7 @@
     "base": "official-trump",
     "quote": "usd",
     "settlement": "bitcoin-usd-btcfi",
-    "url": "https://gains.trade/trading#TRUMP-USD"
+    "delisted": true
   },
   "base-btcusd:TRX/USD": {
     "exchange": "base-btcusd",
@@ -5822,7 +6247,7 @@
     "base": "vechain",
     "quote": "usd",
     "settlement": "bitcoin-usd-btcfi",
-    "url": "https://gains.trade/trading#VET-USD"
+    "delisted": true
   },
   "base-btcusd:VIRTUAL/USD": {
     "exchange": "base-btcusd",
@@ -5857,7 +6282,7 @@
     "base": "world-liberty-financial",
     "quote": "usd",
     "settlement": "bitcoin-usd-btcfi",
-    "url": "https://gains.trade/trading#WLFI-USD"
+    "delisted": true
   },
   "base-btcusd:WPM/USD": {
     "exchange": "base-btcusd",
@@ -5865,6 +6290,13 @@
     "quote": "usd",
     "settlement": "bitcoin-usd-btcfi",
     "url": "https://gains.trade/trading#WPM-USD"
+  },
+  "base-btcusd:WTI/USD": {
+    "exchange": "base-btcusd",
+    "base": "west-texas-intermediate",
+    "quote": "usd",
+    "settlement": "bitcoin-usd-btcfi",
+    "delisted": true
   },
   "base-btcusd:XAG/USD": {
     "exchange": "base-btcusd",
@@ -5894,6 +6326,13 @@
     "settlement": "bitcoin-usd-btcfi",
     "url": "https://gains.trade/trading#XMR-USD"
   },
+  "base-btcusd:XPD/USD": {
+    "exchange": "base-btcusd",
+    "base": "palladium",
+    "quote": "usd",
+    "settlement": "bitcoin-usd-btcfi",
+    "delisted": true
+  },
   "base-btcusd:XPL/USD": {
     "exchange": "base-btcusd",
     "base": "plasma",
@@ -5915,6 +6354,13 @@
     "settlement": "bitcoin-usd-btcfi",
     "url": "https://gains.trade/trading#XRP-USD"
   },
+  "base-btcusd:XRPDEGEN/USD": {
+    "exchange": "base-btcusd",
+    "base": "xrp",
+    "quote": "usd",
+    "settlement": "bitcoin-usd-btcfi",
+    "delisted": true
+  },
   "base-btcusd:ZEC/USD": {
     "exchange": "base-btcusd",
     "base": "zcash",
@@ -5922,12 +6368,19 @@
     "settlement": "bitcoin-usd-btcfi",
     "url": "https://gains.trade/trading#ZEC-USD"
   },
+  "base-btcusd:ZECDEGEN/USD": {
+    "exchange": "base-btcusd",
+    "base": "zcash",
+    "quote": "usd",
+    "settlement": "bitcoin-usd-btcfi",
+    "delisted": true
+  },
   "base-usdc:1INCH/USD": {
     "exchange": "base-usdc",
     "base": "1inch",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#1INCH-USD"
+    "delisted": true
   },
   "base-usdc:AAPL/USD": {
     "exchange": "base-usdc",
@@ -5955,14 +6408,14 @@
     "base": "aerodrome",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#AERO-USD"
+    "delisted": true
   },
   "base-usdc:ALGO/USD": {
     "exchange": "base-usdc",
     "base": "algorand",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#ALGO-USD"
+    "delisted": true
   },
   "base-usdc:AMD/USD": {
     "exchange": "base-usdc",
@@ -5990,14 +6443,14 @@
     "base": "aptos",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#APT-USD"
+    "delisted": true
   },
   "base-usdc:AR/USD": {
     "exchange": "base-usdc",
     "base": "arweave",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#AR-USD"
+    "delisted": true
   },
   "base-usdc:ARB/USD": {
     "exchange": "base-usdc",
@@ -6011,14 +6464,30 @@
     "base": "aster",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#ASTER-USD"
+    "delisted": true
   },
   "base-usdc:ATOM/USD": {
     "exchange": "base-usdc",
     "base": "cosmos",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#ATOM-USD"
+    "delisted": true
+  },
+  "base-usdc:AUD/CAD": {
+    "exchange": "base-usdc",
+    "base": "australian-dollar",
+    "quote": "canadian-dollar",
+    "settlement": "usd-coin",
+    "quanto": true,
+    "delisted": true
+  },
+  "base-usdc:AUD/JPY": {
+    "exchange": "base-usdc",
+    "base": "australian-dollar",
+    "quote": "japanese-yen",
+    "settlement": "usd-coin",
+    "quanto": true,
+    "delisted": true
   },
   "base-usdc:AVAX/USD": {
     "exchange": "base-usdc",
@@ -6081,7 +6550,14 @@
     "base": "bonk",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#BONK-USD"
+    "delisted": true
+  },
+  "base-usdc:BRENT/USD": {
+    "exchange": "base-usdc",
+    "base": "brent",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "base-usdc:BSV/USD": {
     "exchange": "base-usdc",
@@ -6097,6 +6573,13 @@
     "settlement": "usd-coin",
     "url": "https://gains.trade/trading#BTC-USD"
   },
+  "base-usdc:BTC1000/USD": {
+    "exchange": "base-usdc",
+    "base": "bitcoin",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://gains.trade/trading#BTC1000-USD"
+  },
   "base-usdc:BTCDEGEN/USD": {
     "exchange": "base-usdc",
     "base": "bitcoin",
@@ -6104,26 +6587,41 @@
     "settlement": "usd-coin",
     "url": "https://gains.trade/trading#BTCDEGEN-USD"
   },
+  "base-usdc:CAD/JPY": {
+    "exchange": "base-usdc",
+    "base": "canadian-dollar",
+    "quote": "japanese-yen",
+    "settlement": "usd-coin",
+    "quanto": true,
+    "delisted": true
+  },
   "base-usdc:CAKE/USD": {
     "exchange": "base-usdc",
     "base": "pancakeswap",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#CAKE-USD"
+    "delisted": true
+  },
+  "base-usdc:CAP/USD": {
+    "exchange": "base-usdc",
+    "base": "cap",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "base-usdc:CASHCAT/USD": {
     "exchange": "base-usdc",
     "base": "cash-cat",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#CASHCAT-USD"
+    "delisted": true
   },
   "base-usdc:CFX/USD": {
     "exchange": "base-usdc",
     "base": "conflux",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#CFX-USD"
+    "delisted": true
   },
   "base-usdc:CHIP/USD": {
     "exchange": "base-usdc",
@@ -6137,7 +6635,7 @@
     "base": "chiliz",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#CHZ-USD"
+    "delisted": true
   },
   "base-usdc:COIN/USD": {
     "exchange": "base-usdc",
@@ -6165,14 +6663,14 @@
     "base": "cronos",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#CRO-USD"
+    "delisted": true
   },
   "base-usdc:CRV/USD": {
     "exchange": "base-usdc",
     "base": "curve-dao",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#CRV-USD"
+    "delisted": true
   },
   "base-usdc:CRWV/USD": {
     "exchange": "base-usdc",
@@ -6186,7 +6684,7 @@
     "base": "dash",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#DASH-USD"
+    "delisted": true
   },
   "base-usdc:DIA/USD": {
     "exchange": "base-usdc",
@@ -6202,6 +6700,13 @@
     "settlement": "usd-coin",
     "url": "https://gains.trade/trading#DOGE-USD"
   },
+  "base-usdc:DOGEDEGEN/USD": {
+    "exchange": "base-usdc",
+    "base": "dogecoin",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "delisted": true
+  },
   "base-usdc:DOT/USD": {
     "exchange": "base-usdc",
     "base": "polkadot",
@@ -6214,7 +6719,7 @@
     "base": "multiversx",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#EGLD-USD"
+    "delisted": true
   },
   "base-usdc:EIGEN/USD": {
     "exchange": "base-usdc",
@@ -6235,14 +6740,14 @@
     "base": "ethereum-name-service",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#ENS-USD"
+    "delisted": true
   },
   "base-usdc:ETC/USD": {
     "exchange": "base-usdc",
     "base": "ethereum-classic",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#ETC-USD"
+    "delisted": true
   },
   "base-usdc:ETH/USD": {
     "exchange": "base-usdc",
@@ -6250,6 +6755,13 @@
     "quote": "usd",
     "settlement": "usd-coin",
     "url": "https://gains.trade/trading#ETH-USD"
+  },
+  "base-usdc:ETH1000/USD": {
+    "exchange": "base-usdc",
+    "base": "ethereum",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://gains.trade/trading#ETH1000-USD"
   },
   "base-usdc:ETHDEGEN/USD": {
     "exchange": "base-usdc",
@@ -6273,6 +6785,22 @@
     "quanto": true,
     "url": "https://gains.trade/trading#EUR-AUD"
   },
+  "base-usdc:EUR/CAD": {
+    "exchange": "base-usdc",
+    "base": "euro",
+    "quote": "canadian-dollar",
+    "settlement": "usd-coin",
+    "quanto": true,
+    "delisted": true
+  },
+  "base-usdc:EUR/JPY": {
+    "exchange": "base-usdc",
+    "base": "euro",
+    "quote": "japanese-yen",
+    "settlement": "usd-coin",
+    "quanto": true,
+    "delisted": true
+  },
   "base-usdc:EUR/USD": {
     "exchange": "base-usdc",
     "base": "euro",
@@ -6285,28 +6813,28 @@
     "base": "fartcoin",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#FARTCOIN-USD"
+    "delisted": true
   },
   "base-usdc:FET/USD": {
     "exchange": "base-usdc",
     "base": "fetch-ai",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#FET-USD"
+    "delisted": true
   },
   "base-usdc:FIL/USD": {
     "exchange": "base-usdc",
     "base": "filecoin",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#FIL-USD"
+    "delisted": true
   },
   "base-usdc:FLOKI/USD": {
     "exchange": "base-usdc",
     "base": "floki",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#FLOKI-USD"
+    "delisted": true
   },
   "base-usdc:FLUID/USD": {
     "exchange": "base-usdc",
@@ -6315,12 +6843,19 @@
     "settlement": "usd-coin",
     "url": "https://gains.trade/trading#FLUID-USD"
   },
+  "base-usdc:FORM/USD": {
+    "exchange": "base-usdc",
+    "base": "four",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "delisted": true
+  },
   "base-usdc:GALA/USD": {
     "exchange": "base-usdc",
     "base": "gala",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#GALA-USD"
+    "delisted": true
   },
   "base-usdc:GBP/CAD": {
     "exchange": "base-usdc",
@@ -6378,21 +6913,21 @@
     "base": "the-graph",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#GRT-USD"
+    "delisted": true
   },
   "base-usdc:HBAR/USD": {
     "exchange": "base-usdc",
     "base": "hedera",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#HBAR-USD"
+    "delisted": true
   },
   "base-usdc:HG/USD": {
     "exchange": "base-usdc",
     "base": "copper",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#HG-USD"
+    "delisted": true
   },
   "base-usdc:HOOD/USD": {
     "exchange": "base-usdc",
@@ -6407,6 +6942,13 @@
     "quote": "usd",
     "settlement": "usd-coin",
     "url": "https://gains.trade/trading#HYPE-USD"
+  },
+  "base-usdc:HYPEDEGEN/USD": {
+    "exchange": "base-usdc",
+    "base": "hyperliquid",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "base-usdc:ICP/USD": {
     "exchange": "base-usdc",
@@ -6455,7 +6997,7 @@
     "base": "jasmycoin",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#JASMY-USD"
+    "delisted": true
   },
   "base-usdc:JPM/USD": {
     "exchange": "base-usdc",
@@ -6490,7 +7032,7 @@
     "base": "lido-dao",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#LDO-USD"
+    "delisted": true
   },
   "base-usdc:LINK/USD": {
     "exchange": "base-usdc",
@@ -6499,12 +7041,19 @@
     "settlement": "usd-coin",
     "url": "https://gains.trade/trading#LINK-USD"
   },
+  "base-usdc:LINKDEGEN/USD": {
+    "exchange": "base-usdc",
+    "base": "chainlink",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "delisted": true
+  },
   "base-usdc:LIT/USD": {
     "exchange": "base-usdc",
     "base": "lighter",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#LIT-USD"
+    "delisted": true
   },
   "base-usdc:LMT/USD": {
     "exchange": "base-usdc",
@@ -6518,7 +7067,7 @@
     "base": "livepeer",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#LPT-USD"
+    "delisted": true
   },
   "base-usdc:LTC/USD": {
     "exchange": "base-usdc",
@@ -6532,7 +7081,7 @@
     "base": "decentraland",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#MANA-USD"
+    "delisted": true
   },
   "base-usdc:MARA/USD": {
     "exchange": "base-usdc",
@@ -6553,7 +7102,7 @@
     "base": "megaeth",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#MEGA-USD"
+    "delisted": true
   },
   "base-usdc:MELANIA/USD": {
     "exchange": "base-usdc",
@@ -6581,7 +7130,7 @@
     "base": "monad",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#MON-USD"
+    "delisted": true
   },
   "base-usdc:MRVL/USD": {
     "exchange": "base-usdc",
@@ -6616,7 +7165,7 @@
     "base": "natural-gas",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#NATGAS-USD"
+    "delisted": true
   },
   "base-usdc:NBIS/USD": {
     "exchange": "base-usdc",
@@ -6651,7 +7200,7 @@
     "base": "okb",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#OKB-USD"
+    "delisted": true
   },
   "base-usdc:ONDO/USD": {
     "exchange": "base-usdc",
@@ -6679,7 +7228,7 @@
     "base": "pudgy-penguins",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#PENGU-USD"
+    "delisted": true
   },
   "base-usdc:PEPE/USD": {
     "exchange": "base-usdc",
@@ -6700,7 +7249,14 @@
     "base": "polygon",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#POL-USD"
+    "delisted": true
+  },
+  "base-usdc:PONS/USD": {
+    "exchange": "base-usdc",
+    "base": "pons",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "base-usdc:PUMP/USD": {
     "exchange": "base-usdc",
@@ -6721,7 +7277,7 @@
     "base": "pyth-network",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#PYTH-USD"
+    "delisted": true
   },
   "base-usdc:QNT/USD": {
     "exchange": "base-usdc",
@@ -6742,14 +7298,14 @@
     "base": "raydium",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#RAY-USD"
+    "delisted": true
   },
   "base-usdc:RE/USD": {
     "exchange": "base-usdc",
     "base": "re",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#RE-USD"
+    "delisted": true
   },
   "base-usdc:RIOT/USD": {
     "exchange": "base-usdc",
@@ -6770,14 +7326,14 @@
     "base": "sonic",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#S-USD"
+    "delisted": true
   },
   "base-usdc:SAND/USD": {
     "exchange": "base-usdc",
     "base": "the-sandbox",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#SAND-USD"
+    "delisted": true
   },
   "base-usdc:SEI/USD": {
     "exchange": "base-usdc",
@@ -6791,7 +7347,7 @@
     "base": "shiba-inu",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#SHIB-USD"
+    "delisted": true
   },
   "base-usdc:SKY/USD": {
     "exchange": "base-usdc",
@@ -6821,6 +7377,13 @@
     "settlement": "usd-coin",
     "url": "https://gains.trade/trading#SOL-USD"
   },
+  "base-usdc:SOLDEGEN/USD": {
+    "exchange": "base-usdc",
+    "base": "solana",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "delisted": true
+  },
   "base-usdc:SPCX/USD": {
     "exchange": "base-usdc",
     "base": "spacex",
@@ -6840,14 +7403,14 @@
     "base": "starknet",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#STRK-USD"
+    "delisted": true
   },
   "base-usdc:STX/USD": {
     "exchange": "base-usdc",
     "base": "stacks",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#STX-USD"
+    "delisted": true
   },
   "base-usdc:SUI/USD": {
     "exchange": "base-usdc",
@@ -6861,7 +7424,7 @@
     "base": "sun-token",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#SUN-USD"
+    "delisted": true
   },
   "base-usdc:SYRUP/USD": {
     "exchange": "base-usdc",
@@ -6882,14 +7445,14 @@
     "base": "theta-token",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#THETA-USD"
+    "delisted": true
   },
   "base-usdc:TIA/USD": {
     "exchange": "base-usdc",
     "base": "celestia",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#TIA-USD"
+    "delisted": true
   },
   "base-usdc:TON/USD": {
     "exchange": "base-usdc",
@@ -6903,7 +7466,7 @@
     "base": "official-trump",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#TRUMP-USD"
+    "delisted": true
   },
   "base-usdc:TRX/USD": {
     "exchange": "base-usdc",
@@ -6924,7 +7487,7 @@
     "base": "trust-wallet-token",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#TWT-USD"
+    "delisted": true
   },
   "base-usdc:UNI/USD": {
     "exchange": "base-usdc",
@@ -6991,7 +7554,7 @@
     "base": "vechain",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#VET-USD"
+    "delisted": true
   },
   "base-usdc:VIRTUAL/USD": {
     "exchange": "base-usdc",
@@ -7026,7 +7589,7 @@
     "base": "world-liberty-financial",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#WLFI-USD"
+    "delisted": true
   },
   "base-usdc:WPM/USD": {
     "exchange": "base-usdc",
@@ -7034,6 +7597,13 @@
     "quote": "usd",
     "settlement": "usd-coin",
     "url": "https://gains.trade/trading#WPM-USD"
+  },
+  "base-usdc:WTI/USD": {
+    "exchange": "base-usdc",
+    "base": "west-texas-intermediate",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "base-usdc:XAG/USD": {
     "exchange": "base-usdc",
@@ -7070,6 +7640,13 @@
     "settlement": "usd-coin",
     "url": "https://gains.trade/trading#XMR-USD"
   },
+  "base-usdc:XPD/USD": {
+    "exchange": "base-usdc",
+    "base": "palladium",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "delisted": true
+  },
   "base-usdc:XPL/USD": {
     "exchange": "base-usdc",
     "base": "plasma",
@@ -7105,12 +7682,19 @@
     "settlement": "usd-coin",
     "url": "https://gains.trade/trading#ZEC-USD"
   },
+  "base-usdc:ZECDEGEN/USD": {
+    "exchange": "base-usdc",
+    "base": "zcash",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "delisted": true
+  },
   "base-usdc:ZEN/USD": {
     "exchange": "base-usdc",
     "base": "horizen",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#ZEN-USD"
+    "delisted": true
   },
   "base-usdc:ZRO/USD": {
     "exchange": "base-usdc",
@@ -7119,569 +7703,1344 @@
     "settlement": "usd-coin",
     "url": "https://gains.trade/trading#ZRO-USD"
   },
+  "megaeth-usdm:1INCH/USD": {
+    "exchange": "megaeth-usdm",
+    "base": "1inch",
+    "quote": "usd",
+    "settlement": "megausd",
+    "delisted": true
+  },
+  "megaeth-usdm:AAPL/USD": {
+    "exchange": "megaeth-usdm",
+    "base": "apple",
+    "quote": "usd",
+    "settlement": "megausd",
+    "delisted": true
+  },
   "megaeth-usdm:AAVE/USD": {
     "exchange": "megaeth-usdm",
     "base": "aave",
     "quote": "usd",
     "settlement": "megausd",
-    "url": "https://gains.trade/trading#AAVE-USD"
+    "delisted": true
   },
   "megaeth-usdm:ADA/USD": {
     "exchange": "megaeth-usdm",
     "base": "cardano",
     "quote": "usd",
     "settlement": "megausd",
-    "url": "https://gains.trade/trading#ADA-USD"
+    "delisted": true
+  },
+  "megaeth-usdm:AERO/USD": {
+    "exchange": "megaeth-usdm",
+    "base": "aerodrome",
+    "quote": "usd",
+    "settlement": "megausd",
+    "delisted": true
   },
   "megaeth-usdm:ALGO/USD": {
     "exchange": "megaeth-usdm",
     "base": "algorand",
     "quote": "usd",
     "settlement": "megausd",
-    "url": "https://gains.trade/trading#ALGO-USD"
+    "delisted": true
+  },
+  "megaeth-usdm:AMD/USD": {
+    "exchange": "megaeth-usdm",
+    "base": "advanced-micro-devices",
+    "quote": "usd",
+    "settlement": "megausd",
+    "delisted": true
+  },
+  "megaeth-usdm:AMZN_1/USD": {
+    "exchange": "megaeth-usdm",
+    "base": "amazon",
+    "quote": "usd",
+    "settlement": "megausd",
+    "delisted": true
+  },
+  "megaeth-usdm:APE/USD": {
+    "exchange": "megaeth-usdm",
+    "base": "apecoin",
+    "quote": "usd",
+    "settlement": "megausd",
+    "delisted": true
   },
   "megaeth-usdm:APT/USD": {
     "exchange": "megaeth-usdm",
     "base": "aptos",
     "quote": "usd",
     "settlement": "megausd",
-    "url": "https://gains.trade/trading#APT-USD"
+    "delisted": true
+  },
+  "megaeth-usdm:AR/USD": {
+    "exchange": "megaeth-usdm",
+    "base": "arweave",
+    "quote": "usd",
+    "settlement": "megausd",
+    "delisted": true
   },
   "megaeth-usdm:ARB/USD": {
     "exchange": "megaeth-usdm",
     "base": "arbitrum",
     "quote": "usd",
     "settlement": "megausd",
-    "url": "https://gains.trade/trading#ARB-USD"
+    "delisted": true
   },
   "megaeth-usdm:ASTER/USD": {
     "exchange": "megaeth-usdm",
     "base": "aster",
     "quote": "usd",
     "settlement": "megausd",
-    "url": "https://gains.trade/trading#ASTER-USD"
+    "delisted": true
   },
   "megaeth-usdm:ATOM/USD": {
     "exchange": "megaeth-usdm",
     "base": "cosmos",
     "quote": "usd",
     "settlement": "megausd",
-    "url": "https://gains.trade/trading#ATOM-USD"
+    "delisted": true
+  },
+  "megaeth-usdm:AUD/CAD": {
+    "exchange": "megaeth-usdm",
+    "base": "australian-dollar",
+    "quote": "canadian-dollar",
+    "settlement": "megausd",
+    "quanto": true,
+    "delisted": true
+  },
+  "megaeth-usdm:AUD/JPY": {
+    "exchange": "megaeth-usdm",
+    "base": "australian-dollar",
+    "quote": "japanese-yen",
+    "settlement": "megausd",
+    "quanto": true,
+    "delisted": true
   },
   "megaeth-usdm:AVAX/USD": {
     "exchange": "megaeth-usdm",
     "base": "avalanche",
     "quote": "usd",
     "settlement": "megausd",
-    "url": "https://gains.trade/trading#AVAX-USD"
+    "delisted": true
+  },
+  "megaeth-usdm:AVGO/USD": {
+    "exchange": "megaeth-usdm",
+    "base": "broadcom",
+    "quote": "usd",
+    "settlement": "megausd",
+    "delisted": true
+  },
+  "megaeth-usdm:B/USD": {
+    "exchange": "megaeth-usdm",
+    "base": "build-on",
+    "quote": "usd",
+    "settlement": "megausd",
+    "delisted": true
+  },
+  "megaeth-usdm:BANANAS31/USD": {
+    "exchange": "megaeth-usdm",
+    "base": "banana-for-scale",
+    "quote": "usd",
+    "settlement": "megausd",
+    "delisted": true
+  },
+  "megaeth-usdm:BAT/USD": {
+    "exchange": "megaeth-usdm",
+    "base": "basic-attention-token",
+    "quote": "usd",
+    "settlement": "megausd",
+    "delisted": true
   },
   "megaeth-usdm:BCH/USD": {
     "exchange": "megaeth-usdm",
     "base": "bitcoin-cash",
     "quote": "usd",
     "settlement": "megausd",
-    "url": "https://gains.trade/trading#BCH-USD"
+    "delisted": true
+  },
+  "megaeth-usdm:BE/USD": {
+    "exchange": "megaeth-usdm",
+    "base": "bloom-energy",
+    "quote": "usd",
+    "settlement": "megausd",
+    "delisted": true
   },
   "megaeth-usdm:BNB/USD": {
     "exchange": "megaeth-usdm",
     "base": "bnb",
     "quote": "usd",
     "settlement": "megausd",
-    "url": "https://gains.trade/trading#BNB-USD"
+    "delisted": true
+  },
+  "megaeth-usdm:BNBDEGEN/USD": {
+    "exchange": "megaeth-usdm",
+    "base": "bnb",
+    "quote": "usd",
+    "settlement": "megausd",
+    "delisted": true
   },
   "megaeth-usdm:BONK/USD": {
     "exchange": "megaeth-usdm",
     "base": "bonk",
     "quote": "usd",
     "settlement": "megausd",
-    "url": "https://gains.trade/trading#BONK-USD"
+    "delisted": true
   },
   "megaeth-usdm:BRENT/USD": {
     "exchange": "megaeth-usdm",
     "base": "brent",
     "quote": "usd",
     "settlement": "megausd",
-    "url": "https://gains.trade/trading#BRENT-USD"
+    "delisted": true
+  },
+  "megaeth-usdm:BSV/USD": {
+    "exchange": "megaeth-usdm",
+    "base": "bitcoin-cash-sv",
+    "quote": "usd",
+    "settlement": "megausd",
+    "delisted": true
   },
   "megaeth-usdm:BTC/USD": {
     "exchange": "megaeth-usdm",
     "base": "bitcoin",
     "quote": "usd",
     "settlement": "megausd",
-    "url": "https://gains.trade/trading#BTC-USD"
+    "delisted": true
+  },
+  "megaeth-usdm:BTCDEGEN/USD": {
+    "exchange": "megaeth-usdm",
+    "base": "bitcoin",
+    "quote": "usd",
+    "settlement": "megausd",
+    "delisted": true
+  },
+  "megaeth-usdm:CAD/JPY": {
+    "exchange": "megaeth-usdm",
+    "base": "canadian-dollar",
+    "quote": "japanese-yen",
+    "settlement": "megausd",
+    "quanto": true,
+    "delisted": true
+  },
+  "megaeth-usdm:CAKE/USD": {
+    "exchange": "megaeth-usdm",
+    "base": "pancakeswap",
+    "quote": "usd",
+    "settlement": "megausd",
+    "delisted": true
   },
   "megaeth-usdm:CAP/USD": {
     "exchange": "megaeth-usdm",
     "base": "cap",
     "quote": "usd",
     "settlement": "megausd",
-    "url": "https://gains.trade/trading#CAP-USD"
+    "delisted": true
+  },
+  "megaeth-usdm:CASHCAT/USD": {
+    "exchange": "megaeth-usdm",
+    "base": "cash-cat",
+    "quote": "usd",
+    "settlement": "megausd",
+    "delisted": true
+  },
+  "megaeth-usdm:CFX/USD": {
+    "exchange": "megaeth-usdm",
+    "base": "conflux",
+    "quote": "usd",
+    "settlement": "megausd",
+    "delisted": true
+  },
+  "megaeth-usdm:CHIP/USD": {
+    "exchange": "megaeth-usdm",
+    "base": "usd-ai",
+    "quote": "usd",
+    "settlement": "megausd",
+    "delisted": true
+  },
+  "megaeth-usdm:CHZ/USD": {
+    "exchange": "megaeth-usdm",
+    "base": "chiliz",
+    "quote": "usd",
+    "settlement": "megausd",
+    "delisted": true
+  },
+  "megaeth-usdm:COIN/USD": {
+    "exchange": "megaeth-usdm",
+    "base": "coinbase",
+    "quote": "usd",
+    "settlement": "megausd",
+    "delisted": true
+  },
+  "megaeth-usdm:COMP/USD": {
+    "exchange": "megaeth-usdm",
+    "base": "compound",
+    "quote": "usd",
+    "settlement": "megausd",
+    "delisted": true
+  },
+  "megaeth-usdm:CRCL/USD": {
+    "exchange": "megaeth-usdm",
+    "base": "circle-internet-group",
+    "quote": "usd",
+    "settlement": "megausd",
+    "delisted": true
+  },
+  "megaeth-usdm:CRO/USD": {
+    "exchange": "megaeth-usdm",
+    "base": "cronos",
+    "quote": "usd",
+    "settlement": "megausd",
+    "delisted": true
+  },
+  "megaeth-usdm:CRV/USD": {
+    "exchange": "megaeth-usdm",
+    "base": "curve-dao",
+    "quote": "usd",
+    "settlement": "megausd",
+    "delisted": true
+  },
+  "megaeth-usdm:CRWV/USD": {
+    "exchange": "megaeth-usdm",
+    "base": "coreweave",
+    "quote": "usd",
+    "settlement": "megausd",
+    "delisted": true
+  },
+  "megaeth-usdm:DASH/USD": {
+    "exchange": "megaeth-usdm",
+    "base": "dash",
+    "quote": "usd",
+    "settlement": "megausd",
+    "delisted": true
+  },
+  "megaeth-usdm:DIA/USD": {
+    "exchange": "megaeth-usdm",
+    "base": "spdr-dow-jones-industrial-average-etf",
+    "quote": "usd",
+    "settlement": "megausd",
+    "delisted": true
   },
   "megaeth-usdm:DOGE/USD": {
     "exchange": "megaeth-usdm",
     "base": "dogecoin",
     "quote": "usd",
     "settlement": "megausd",
-    "url": "https://gains.trade/trading#DOGE-USD"
+    "delisted": true
+  },
+  "megaeth-usdm:DOGEDEGEN/USD": {
+    "exchange": "megaeth-usdm",
+    "base": "dogecoin",
+    "quote": "usd",
+    "settlement": "megausd",
+    "delisted": true
   },
   "megaeth-usdm:DOT/USD": {
     "exchange": "megaeth-usdm",
     "base": "polkadot",
     "quote": "usd",
     "settlement": "megausd",
-    "url": "https://gains.trade/trading#DOT-USD"
+    "delisted": true
+  },
+  "megaeth-usdm:EGLD/USD": {
+    "exchange": "megaeth-usdm",
+    "base": "multiversx",
+    "quote": "usd",
+    "settlement": "megausd",
+    "delisted": true
+  },
+  "megaeth-usdm:EIGEN/USD": {
+    "exchange": "megaeth-usdm",
+    "base": "eigen-layer",
+    "quote": "usd",
+    "settlement": "megausd",
+    "delisted": true
   },
   "megaeth-usdm:ENA/USD": {
     "exchange": "megaeth-usdm",
     "base": "ethena",
     "quote": "usd",
     "settlement": "megausd",
-    "url": "https://gains.trade/trading#ENA-USD"
+    "delisted": true
+  },
+  "megaeth-usdm:ENS/USD": {
+    "exchange": "megaeth-usdm",
+    "base": "ethereum-name-service",
+    "quote": "usd",
+    "settlement": "megausd",
+    "delisted": true
   },
   "megaeth-usdm:ETC/USD": {
     "exchange": "megaeth-usdm",
     "base": "ethereum-classic",
     "quote": "usd",
     "settlement": "megausd",
-    "url": "https://gains.trade/trading#ETC-USD"
+    "delisted": true
   },
   "megaeth-usdm:ETH/USD": {
     "exchange": "megaeth-usdm",
     "base": "ethereum",
     "quote": "usd",
     "settlement": "megausd",
-    "url": "https://gains.trade/trading#ETH-USD"
+    "delisted": true
+  },
+  "megaeth-usdm:ETHDEGEN/USD": {
+    "exchange": "megaeth-usdm",
+    "base": "ethereum",
+    "quote": "usd",
+    "settlement": "megausd",
+    "delisted": true
+  },
+  "megaeth-usdm:ETHFI/USD": {
+    "exchange": "megaeth-usdm",
+    "base": "ether-fi",
+    "quote": "usd",
+    "settlement": "megausd",
+    "delisted": true
+  },
+  "megaeth-usdm:EUR/AUD": {
+    "exchange": "megaeth-usdm",
+    "base": "euro",
+    "quote": "australian-dollar",
+    "settlement": "megausd",
+    "quanto": true,
+    "delisted": true
+  },
+  "megaeth-usdm:EUR/CAD": {
+    "exchange": "megaeth-usdm",
+    "base": "euro",
+    "quote": "canadian-dollar",
+    "settlement": "megausd",
+    "quanto": true,
+    "delisted": true
+  },
+  "megaeth-usdm:EUR/JPY": {
+    "exchange": "megaeth-usdm",
+    "base": "euro",
+    "quote": "japanese-yen",
+    "settlement": "megausd",
+    "quanto": true,
+    "delisted": true
+  },
+  "megaeth-usdm:EUR/USD": {
+    "exchange": "megaeth-usdm",
+    "base": "euro",
+    "quote": "usd",
+    "settlement": "megausd",
+    "delisted": true
   },
   "megaeth-usdm:FARTCOIN/USD": {
     "exchange": "megaeth-usdm",
     "base": "fartcoin",
     "quote": "usd",
     "settlement": "megausd",
-    "url": "https://gains.trade/trading#FARTCOIN-USD"
+    "delisted": true
   },
   "megaeth-usdm:FET/USD": {
     "exchange": "megaeth-usdm",
     "base": "fetch-ai",
     "quote": "usd",
     "settlement": "megausd",
-    "url": "https://gains.trade/trading#FET-USD"
+    "delisted": true
   },
   "megaeth-usdm:FIL/USD": {
     "exchange": "megaeth-usdm",
     "base": "filecoin",
     "quote": "usd",
     "settlement": "megausd",
-    "url": "https://gains.trade/trading#FIL-USD"
+    "delisted": true
   },
   "megaeth-usdm:FLOKI/USD": {
     "exchange": "megaeth-usdm",
     "base": "floki",
     "quote": "usd",
     "settlement": "megausd",
-    "url": "https://gains.trade/trading#FLOKI-USD"
+    "delisted": true
   },
   "megaeth-usdm:FLUID/USD": {
     "exchange": "megaeth-usdm",
     "base": "fluid",
     "quote": "usd",
     "settlement": "megausd",
-    "url": "https://gains.trade/trading#FLUID-USD"
+    "delisted": true
   },
   "megaeth-usdm:FORM/USD": {
     "exchange": "megaeth-usdm",
     "base": "four",
     "quote": "usd",
     "settlement": "megausd",
-    "url": "https://gains.trade/trading#FORM-USD"
+    "delisted": true
+  },
+  "megaeth-usdm:GALA/USD": {
+    "exchange": "megaeth-usdm",
+    "base": "gala",
+    "quote": "usd",
+    "settlement": "megausd",
+    "delisted": true
+  },
+  "megaeth-usdm:GBP/CAD": {
+    "exchange": "megaeth-usdm",
+    "base": "british-pound",
+    "quote": "canadian-dollar",
+    "settlement": "megausd",
+    "quanto": true,
+    "delisted": true
+  },
+  "megaeth-usdm:GBP/JPY": {
+    "exchange": "megaeth-usdm",
+    "base": "british-pound",
+    "quote": "japanese-yen",
+    "settlement": "megausd",
+    "quanto": true,
+    "delisted": true
+  },
+  "megaeth-usdm:GBP/USD": {
+    "exchange": "megaeth-usdm",
+    "base": "british-pound",
+    "quote": "usd",
+    "settlement": "megausd",
+    "delisted": true
+  },
+  "megaeth-usdm:GDX/USD": {
+    "exchange": "megaeth-usdm",
+    "base": "vaneck-gold-miners-etf",
+    "quote": "usd",
+    "settlement": "megausd",
+    "delisted": true
+  },
+  "megaeth-usdm:GME_1/USD": {
+    "exchange": "megaeth-usdm",
+    "base": "gamestop",
+    "quote": "usd",
+    "settlement": "megausd",
+    "delisted": true
+  },
+  "megaeth-usdm:GOOGL_1/USD": {
+    "exchange": "megaeth-usdm",
+    "base": "alphabet",
+    "quote": "usd",
+    "settlement": "megausd",
+    "delisted": true
+  },
+  "megaeth-usdm:GRASS/USD": {
+    "exchange": "megaeth-usdm",
+    "base": "grass",
+    "quote": "usd",
+    "settlement": "megausd",
+    "delisted": true
   },
   "megaeth-usdm:GRT/USD": {
     "exchange": "megaeth-usdm",
     "base": "the-graph",
     "quote": "usd",
     "settlement": "megausd",
-    "url": "https://gains.trade/trading#GRT-USD"
+    "delisted": true
   },
   "megaeth-usdm:HBAR/USD": {
     "exchange": "megaeth-usdm",
     "base": "hedera",
     "quote": "usd",
     "settlement": "megausd",
-    "url": "https://gains.trade/trading#HBAR-USD"
+    "delisted": true
   },
   "megaeth-usdm:HG/USD": {
     "exchange": "megaeth-usdm",
     "base": "copper",
     "quote": "usd",
     "settlement": "megausd",
-    "url": "https://gains.trade/trading#HG-USD"
+    "delisted": true
+  },
+  "megaeth-usdm:HOOD/USD": {
+    "exchange": "megaeth-usdm",
+    "base": "robinhood-markets",
+    "quote": "usd",
+    "settlement": "megausd",
+    "delisted": true
   },
   "megaeth-usdm:HYPE/USD": {
     "exchange": "megaeth-usdm",
     "base": "hyperliquid",
     "quote": "usd",
     "settlement": "megausd",
-    "url": "https://gains.trade/trading#HYPE-USD"
+    "delisted": true
+  },
+  "megaeth-usdm:HYPEDEGEN/USD": {
+    "exchange": "megaeth-usdm",
+    "base": "hyperliquid",
+    "quote": "usd",
+    "settlement": "megausd",
+    "delisted": true
   },
   "megaeth-usdm:ICP/USD": {
     "exchange": "megaeth-usdm",
     "base": "internet-computer",
     "quote": "usd",
     "settlement": "megausd",
-    "url": "https://gains.trade/trading#ICP-USD"
+    "delisted": true
   },
   "megaeth-usdm:IMX/USD": {
     "exchange": "megaeth-usdm",
     "base": "immutable-x",
     "quote": "usd",
     "settlement": "megausd",
-    "url": "https://gains.trade/trading#IMX-USD"
+    "delisted": true
   },
   "megaeth-usdm:INJ/USD": {
     "exchange": "megaeth-usdm",
     "base": "injective",
     "quote": "usd",
     "settlement": "megausd",
-    "url": "https://gains.trade/trading#INJ-USD"
+    "delisted": true
+  },
+  "megaeth-usdm:INTC/USD": {
+    "exchange": "megaeth-usdm",
+    "base": "intel",
+    "quote": "usd",
+    "settlement": "megausd",
+    "delisted": true
+  },
+  "megaeth-usdm:IREN/USD": {
+    "exchange": "megaeth-usdm",
+    "base": "iren",
+    "quote": "usd",
+    "settlement": "megausd",
+    "delisted": true
+  },
+  "megaeth-usdm:IWM/USD": {
+    "exchange": "megaeth-usdm",
+    "base": "ishares-russell-2000-etf",
+    "quote": "usd",
+    "settlement": "megausd",
+    "delisted": true
+  },
+  "megaeth-usdm:JASMY/USD": {
+    "exchange": "megaeth-usdm",
+    "base": "jasmycoin",
+    "quote": "usd",
+    "settlement": "megausd",
+    "delisted": true
+  },
+  "megaeth-usdm:JPM/USD": {
+    "exchange": "megaeth-usdm",
+    "base": "jpmorgan-chase",
+    "quote": "usd",
+    "settlement": "megausd",
+    "delisted": true
+  },
+  "megaeth-usdm:JTO/USD": {
+    "exchange": "megaeth-usdm",
+    "base": "jito",
+    "quote": "usd",
+    "settlement": "megausd",
+    "delisted": true
   },
   "megaeth-usdm:JUP/USD": {
     "exchange": "megaeth-usdm",
     "base": "jupiter",
     "quote": "usd",
     "settlement": "megausd",
-    "url": "https://gains.trade/trading#JUP-USD"
+    "delisted": true
   },
   "megaeth-usdm:KAS/USD": {
     "exchange": "megaeth-usdm",
     "base": "kaspa",
     "quote": "usd",
     "settlement": "megausd",
-    "url": "https://gains.trade/trading#KAS-USD"
+    "delisted": true
+  },
+  "megaeth-usdm:LDO/USD": {
+    "exchange": "megaeth-usdm",
+    "base": "lido-dao",
+    "quote": "usd",
+    "settlement": "megausd",
+    "delisted": true
   },
   "megaeth-usdm:LINK/USD": {
     "exchange": "megaeth-usdm",
     "base": "chainlink",
     "quote": "usd",
     "settlement": "megausd",
-    "url": "https://gains.trade/trading#LINK-USD"
+    "delisted": true
+  },
+  "megaeth-usdm:LINKDEGEN/USD": {
+    "exchange": "megaeth-usdm",
+    "base": "chainlink",
+    "quote": "usd",
+    "settlement": "megausd",
+    "delisted": true
   },
   "megaeth-usdm:LIT/USD": {
     "exchange": "megaeth-usdm",
     "base": "lighter",
     "quote": "usd",
     "settlement": "megausd",
-    "url": "https://gains.trade/trading#LIT-USD"
+    "delisted": true
+  },
+  "megaeth-usdm:LMT/USD": {
+    "exchange": "megaeth-usdm",
+    "base": "lockheed-martin",
+    "quote": "usd",
+    "settlement": "megausd",
+    "delisted": true
+  },
+  "megaeth-usdm:LPT/USD": {
+    "exchange": "megaeth-usdm",
+    "base": "livepeer",
+    "quote": "usd",
+    "settlement": "megausd",
+    "delisted": true
   },
   "megaeth-usdm:LTC/USD": {
     "exchange": "megaeth-usdm",
     "base": "litecoin",
     "quote": "usd",
     "settlement": "megausd",
-    "url": "https://gains.trade/trading#LTC-USD"
+    "delisted": true
+  },
+  "megaeth-usdm:MANA/USD": {
+    "exchange": "megaeth-usdm",
+    "base": "decentraland",
+    "quote": "usd",
+    "settlement": "megausd",
+    "delisted": true
+  },
+  "megaeth-usdm:MARA/USD": {
+    "exchange": "megaeth-usdm",
+    "base": "mara-holdings",
+    "quote": "usd",
+    "settlement": "megausd",
+    "delisted": true
+  },
+  "megaeth-usdm:MCD/USD": {
+    "exchange": "megaeth-usdm",
+    "base": "mcdonalds",
+    "quote": "usd",
+    "settlement": "megausd",
+    "delisted": true
   },
   "megaeth-usdm:MEGA/USD": {
     "exchange": "megaeth-usdm",
     "base": "megaeth",
     "quote": "usd",
     "settlement": "megausd",
-    "url": "https://gains.trade/trading#MEGA-USD"
+    "delisted": true
+  },
+  "megaeth-usdm:MELANIA/USD": {
+    "exchange": "megaeth-usdm",
+    "base": "melania-meme",
+    "quote": "usd",
+    "settlement": "megausd",
+    "delisted": true
+  },
+  "megaeth-usdm:META/USD": {
+    "exchange": "megaeth-usdm",
+    "base": "meta-platforms",
+    "quote": "usd",
+    "settlement": "megausd",
+    "delisted": true
   },
   "megaeth-usdm:MNT/USD": {
     "exchange": "megaeth-usdm",
     "base": "mantle",
     "quote": "usd",
     "settlement": "megausd",
-    "url": "https://gains.trade/trading#MNT-USD"
+    "delisted": true
+  },
+  "megaeth-usdm:MON/USD": {
+    "exchange": "megaeth-usdm",
+    "base": "monad",
+    "quote": "usd",
+    "settlement": "megausd",
+    "delisted": true
+  },
+  "megaeth-usdm:MRVL/USD": {
+    "exchange": "megaeth-usdm",
+    "base": "marvell-technology",
+    "quote": "usd",
+    "settlement": "megausd",
+    "delisted": true
+  },
+  "megaeth-usdm:MSFT/USD": {
+    "exchange": "megaeth-usdm",
+    "base": "microsoft",
+    "quote": "usd",
+    "settlement": "megausd",
+    "delisted": true
+  },
+  "megaeth-usdm:MSTR/USD": {
+    "exchange": "megaeth-usdm",
+    "base": "microstrategy",
+    "quote": "usd",
+    "settlement": "megausd",
+    "delisted": true
+  },
+  "megaeth-usdm:MU/USD": {
+    "exchange": "megaeth-usdm",
+    "base": "micron-technology",
+    "quote": "usd",
+    "settlement": "megausd",
+    "delisted": true
   },
   "megaeth-usdm:NATGAS/USD": {
     "exchange": "megaeth-usdm",
     "base": "natural-gas",
     "quote": "usd",
     "settlement": "megausd",
-    "url": "https://gains.trade/trading#NATGAS-USD"
+    "delisted": true
+  },
+  "megaeth-usdm:NBIS/USD": {
+    "exchange": "megaeth-usdm",
+    "base": "nebius-group",
+    "quote": "usd",
+    "settlement": "megausd",
+    "delisted": true
   },
   "megaeth-usdm:NEAR/USD": {
     "exchange": "megaeth-usdm",
     "base": "near",
     "quote": "usd",
     "settlement": "megausd",
-    "url": "https://gains.trade/trading#NEAR-USD"
+    "delisted": true
+  },
+  "megaeth-usdm:NFLX_1/USD": {
+    "exchange": "megaeth-usdm",
+    "base": "netflix",
+    "quote": "usd",
+    "settlement": "megausd",
+    "delisted": true
+  },
+  "megaeth-usdm:NVDA/USD": {
+    "exchange": "megaeth-usdm",
+    "base": "nvidia",
+    "quote": "usd",
+    "settlement": "megausd",
+    "delisted": true
+  },
+  "megaeth-usdm:OKB/USD": {
+    "exchange": "megaeth-usdm",
+    "base": "okb",
+    "quote": "usd",
+    "settlement": "megausd",
+    "delisted": true
   },
   "megaeth-usdm:ONDO/USD": {
     "exchange": "megaeth-usdm",
     "base": "ondo",
     "quote": "usd",
     "settlement": "megausd",
-    "url": "https://gains.trade/trading#ONDO-USD"
+    "delisted": true
   },
   "megaeth-usdm:OP/USD": {
     "exchange": "megaeth-usdm",
     "base": "optimism",
     "quote": "usd",
     "settlement": "megausd",
-    "url": "https://gains.trade/trading#OP-USD"
+    "delisted": true
+  },
+  "megaeth-usdm:PENDLE/USD": {
+    "exchange": "megaeth-usdm",
+    "base": "pendle",
+    "quote": "usd",
+    "settlement": "megausd",
+    "delisted": true
   },
   "megaeth-usdm:PENGU/USD": {
     "exchange": "megaeth-usdm",
     "base": "pudgy-penguins",
     "quote": "usd",
     "settlement": "megausd",
-    "url": "https://gains.trade/trading#PENGU-USD"
+    "delisted": true
   },
   "megaeth-usdm:PEPE/USD": {
     "exchange": "megaeth-usdm",
     "base": "pepe",
     "quote": "usd",
     "settlement": "megausd",
-    "url": "https://gains.trade/trading#PEPE-USD"
+    "delisted": true
+  },
+  "megaeth-usdm:PLTR/USD": {
+    "exchange": "megaeth-usdm",
+    "base": "palantir-technologies",
+    "quote": "usd",
+    "settlement": "megausd",
+    "delisted": true
   },
   "megaeth-usdm:POL/USD": {
     "exchange": "megaeth-usdm",
     "base": "polygon",
     "quote": "usd",
     "settlement": "megausd",
-    "url": "https://gains.trade/trading#POL-USD"
+    "delisted": true
   },
   "megaeth-usdm:PONS/USD": {
     "exchange": "megaeth-usdm",
     "base": "pons",
     "quote": "usd",
     "settlement": "megausd",
-    "url": "https://gains.trade/trading#PONS-USD"
+    "delisted": true
   },
   "megaeth-usdm:PUMP/USD": {
     "exchange": "megaeth-usdm",
     "base": "pump",
     "quote": "usd",
     "settlement": "megausd",
-    "url": "https://gains.trade/trading#PUMP-USD"
+    "delisted": true
+  },
+  "megaeth-usdm:PYPL/USD": {
+    "exchange": "megaeth-usdm",
+    "base": "paypal",
+    "quote": "usd",
+    "settlement": "megausd",
+    "delisted": true
+  },
+  "megaeth-usdm:PYTH/USD": {
+    "exchange": "megaeth-usdm",
+    "base": "pyth-network",
+    "quote": "usd",
+    "settlement": "megausd",
+    "delisted": true
   },
   "megaeth-usdm:QNT/USD": {
     "exchange": "megaeth-usdm",
     "base": "quant",
     "quote": "usd",
     "settlement": "megausd",
-    "url": "https://gains.trade/trading#QNT-USD"
+    "delisted": true
+  },
+  "megaeth-usdm:QQQ/USD": {
+    "exchange": "megaeth-usdm",
+    "base": "invesco-qqq",
+    "quote": "usd",
+    "settlement": "megausd",
+    "delisted": true
   },
   "megaeth-usdm:RAY/USD": {
     "exchange": "megaeth-usdm",
     "base": "raydium",
     "quote": "usd",
     "settlement": "megausd",
-    "url": "https://gains.trade/trading#RAY-USD"
+    "delisted": true
   },
   "megaeth-usdm:RE/USD": {
     "exchange": "megaeth-usdm",
     "base": "re",
     "quote": "usd",
     "settlement": "megausd",
-    "url": "https://gains.trade/trading#RE-USD"
+    "delisted": true
+  },
+  "megaeth-usdm:RIOT/USD": {
+    "exchange": "megaeth-usdm",
+    "base": "riot-platforms",
+    "quote": "usd",
+    "settlement": "megausd",
+    "delisted": true
   },
   "megaeth-usdm:RNDR/USD": {
     "exchange": "megaeth-usdm",
     "base": "render",
     "quote": "usd",
     "settlement": "megausd",
-    "url": "https://gains.trade/trading#RNDR-USD"
+    "delisted": true
   },
   "megaeth-usdm:S/USD": {
     "exchange": "megaeth-usdm",
     "base": "sonic",
     "quote": "usd",
     "settlement": "megausd",
-    "url": "https://gains.trade/trading#S-USD"
+    "delisted": true
+  },
+  "megaeth-usdm:SAND/USD": {
+    "exchange": "megaeth-usdm",
+    "base": "the-sandbox",
+    "quote": "usd",
+    "settlement": "megausd",
+    "delisted": true
   },
   "megaeth-usdm:SEI/USD": {
     "exchange": "megaeth-usdm",
     "base": "sei",
     "quote": "usd",
     "settlement": "megausd",
-    "url": "https://gains.trade/trading#SEI-USD"
+    "delisted": true
   },
   "megaeth-usdm:SHIB/USD": {
     "exchange": "megaeth-usdm",
     "base": "shiba-inu",
     "quote": "usd",
     "settlement": "megausd",
-    "url": "https://gains.trade/trading#SHIB-USD"
+    "delisted": true
+  },
+  "megaeth-usdm:SKY/USD": {
+    "exchange": "megaeth-usdm",
+    "base": "sky",
+    "quote": "usd",
+    "settlement": "megausd",
+    "delisted": true
+  },
+  "megaeth-usdm:SNAP/USD": {
+    "exchange": "megaeth-usdm",
+    "base": "snap-inc",
+    "quote": "usd",
+    "settlement": "megausd",
+    "delisted": true
+  },
+  "megaeth-usdm:SNDK/USD": {
+    "exchange": "megaeth-usdm",
+    "base": "sandisk",
+    "quote": "usd",
+    "settlement": "megausd",
+    "delisted": true
   },
   "megaeth-usdm:SOL/USD": {
     "exchange": "megaeth-usdm",
     "base": "solana",
     "quote": "usd",
     "settlement": "megausd",
-    "url": "https://gains.trade/trading#SOL-USD"
+    "delisted": true
+  },
+  "megaeth-usdm:SOLDEGEN/USD": {
+    "exchange": "megaeth-usdm",
+    "base": "solana",
+    "quote": "usd",
+    "settlement": "megausd",
+    "delisted": true
+  },
+  "megaeth-usdm:SPCX/USD": {
+    "exchange": "megaeth-usdm",
+    "base": "spacex",
+    "quote": "usd",
+    "settlement": "megausd",
+    "delisted": true
+  },
+  "megaeth-usdm:SPY/USD": {
+    "exchange": "megaeth-usdm",
+    "base": "spdr-sp500-etf-trust",
+    "quote": "usd",
+    "settlement": "megausd",
+    "delisted": true
+  },
+  "megaeth-usdm:STRK/USD": {
+    "exchange": "megaeth-usdm",
+    "base": "starknet",
+    "quote": "usd",
+    "settlement": "megausd",
+    "delisted": true
   },
   "megaeth-usdm:STX/USD": {
     "exchange": "megaeth-usdm",
     "base": "stacks",
     "quote": "usd",
     "settlement": "megausd",
-    "url": "https://gains.trade/trading#STX-USD"
+    "delisted": true
   },
   "megaeth-usdm:SUI/USD": {
     "exchange": "megaeth-usdm",
     "base": "sui",
     "quote": "usd",
     "settlement": "megausd",
-    "url": "https://gains.trade/trading#SUI-USD"
+    "delisted": true
+  },
+  "megaeth-usdm:SUN/USD": {
+    "exchange": "megaeth-usdm",
+    "base": "sun-token",
+    "quote": "usd",
+    "settlement": "megausd",
+    "delisted": true
+  },
+  "megaeth-usdm:SYRUP/USD": {
+    "exchange": "megaeth-usdm",
+    "base": "syrup",
+    "quote": "usd",
+    "settlement": "megausd",
+    "delisted": true
   },
   "megaeth-usdm:TAO/USD": {
     "exchange": "megaeth-usdm",
     "base": "bittensor",
     "quote": "usd",
     "settlement": "megausd",
-    "url": "https://gains.trade/trading#TAO-USD"
+    "delisted": true
+  },
+  "megaeth-usdm:THETA/USD": {
+    "exchange": "megaeth-usdm",
+    "base": "theta-token",
+    "quote": "usd",
+    "settlement": "megausd",
+    "delisted": true
   },
   "megaeth-usdm:TIA/USD": {
     "exchange": "megaeth-usdm",
     "base": "celestia",
     "quote": "usd",
     "settlement": "megausd",
-    "url": "https://gains.trade/trading#TIA-USD"
+    "delisted": true
   },
   "megaeth-usdm:TON/USD": {
     "exchange": "megaeth-usdm",
     "base": "toncoin",
     "quote": "usd",
     "settlement": "megausd",
-    "url": "https://gains.trade/trading#TON-USD"
+    "delisted": true
   },
   "megaeth-usdm:TRUMP/USD": {
     "exchange": "megaeth-usdm",
     "base": "official-trump",
     "quote": "usd",
     "settlement": "megausd",
-    "url": "https://gains.trade/trading#TRUMP-USD"
+    "delisted": true
   },
   "megaeth-usdm:TRX/USD": {
     "exchange": "megaeth-usdm",
     "base": "tron",
     "quote": "usd",
     "settlement": "megausd",
-    "url": "https://gains.trade/trading#TRX-USD"
+    "delisted": true
+  },
+  "megaeth-usdm:TSLA_1/USD": {
+    "exchange": "megaeth-usdm",
+    "base": "tesla",
+    "quote": "usd",
+    "settlement": "megausd",
+    "delisted": true
+  },
+  "megaeth-usdm:TWT/USD": {
+    "exchange": "megaeth-usdm",
+    "base": "trust-wallet-token",
+    "quote": "usd",
+    "settlement": "megausd",
+    "delisted": true
   },
   "megaeth-usdm:UNI/USD": {
     "exchange": "megaeth-usdm",
     "base": "uniswap",
     "quote": "usd",
     "settlement": "megausd",
-    "url": "https://gains.trade/trading#UNI-USD"
+    "delisted": true
+  },
+  "megaeth-usdm:URA/USD": {
+    "exchange": "megaeth-usdm",
+    "base": "global-x-uranium-etf",
+    "quote": "usd",
+    "settlement": "megausd",
+    "delisted": true
   },
   "megaeth-usdm:URNM/USD": {
     "exchange": "megaeth-usdm",
     "base": "sprott-uranium-miners-etf",
     "quote": "usd",
     "settlement": "megausd",
-    "url": "https://gains.trade/trading#URNM-USD"
+    "delisted": true
+  },
+  "megaeth-usdm:USD/CAD": {
+    "exchange": "megaeth-usdm",
+    "base": "usd",
+    "quote": "canadian-dollar",
+    "settlement": "megausd",
+    "quanto": true,
+    "delisted": true
+  },
+  "megaeth-usdm:USD/CNH": {
+    "exchange": "megaeth-usdm",
+    "base": "usd",
+    "quote": "chinese-yuan",
+    "settlement": "megausd",
+    "quanto": true,
+    "delisted": true
+  },
+  "megaeth-usdm:USD/JPY": {
+    "exchange": "megaeth-usdm",
+    "base": "usd",
+    "quote": "japanese-yen",
+    "settlement": "megausd",
+    "quanto": true,
+    "delisted": true
+  },
+  "megaeth-usdm:USD/SGD": {
+    "exchange": "megaeth-usdm",
+    "base": "usd",
+    "quote": "singapore-dollar",
+    "settlement": "megausd",
+    "quanto": true,
+    "delisted": true
+  },
+  "megaeth-usdm:USELESS/USD": {
+    "exchange": "megaeth-usdm",
+    "base": "useless-coin",
+    "quote": "usd",
+    "settlement": "megausd",
+    "delisted": true
   },
   "megaeth-usdm:VET/USD": {
     "exchange": "megaeth-usdm",
     "base": "vechain",
     "quote": "usd",
     "settlement": "megausd",
-    "url": "https://gains.trade/trading#VET-USD"
+    "delisted": true
   },
   "megaeth-usdm:VIRTUAL/USD": {
     "exchange": "megaeth-usdm",
     "base": "virtuals-protocol",
     "quote": "usd",
     "settlement": "megausd",
-    "url": "https://gains.trade/trading#VIRTUAL-USD"
+    "delisted": true
   },
   "megaeth-usdm:VVV/USD": {
     "exchange": "megaeth-usdm",
     "base": "venice-token",
     "quote": "usd",
     "settlement": "megausd",
-    "url": "https://gains.trade/trading#VVV-USD"
+    "delisted": true
   },
   "megaeth-usdm:WIF/USD": {
     "exchange": "megaeth-usdm",
     "base": "dogwifcoin",
     "quote": "usd",
     "settlement": "megausd",
-    "url": "https://gains.trade/trading#WIF-USD"
+    "delisted": true
   },
   "megaeth-usdm:WLD/USD": {
     "exchange": "megaeth-usdm",
     "base": "worldcoin",
     "quote": "usd",
     "settlement": "megausd",
-    "url": "https://gains.trade/trading#WLD-USD"
+    "delisted": true
   },
   "megaeth-usdm:WLFI/USD": {
     "exchange": "megaeth-usdm",
     "base": "world-liberty-financial",
     "quote": "usd",
     "settlement": "megausd",
-    "url": "https://gains.trade/trading#WLFI-USD"
+    "delisted": true
+  },
+  "megaeth-usdm:WPM/USD": {
+    "exchange": "megaeth-usdm",
+    "base": "wheaton-precious-metals",
+    "quote": "usd",
+    "settlement": "megausd",
+    "delisted": true
+  },
+  "megaeth-usdm:WTI/USD": {
+    "exchange": "megaeth-usdm",
+    "base": "west-texas-intermediate",
+    "quote": "usd",
+    "settlement": "megausd",
+    "delisted": true
   },
   "megaeth-usdm:XAG/USD": {
     "exchange": "megaeth-usdm",
     "base": "silver",
     "quote": "usd",
     "settlement": "megausd",
-    "url": "https://gains.trade/trading#XAG-USD"
+    "delisted": true
   },
   "megaeth-usdm:XAU/USD": {
     "exchange": "megaeth-usdm",
     "base": "gold",
     "quote": "usd",
     "settlement": "megausd",
-    "url": "https://gains.trade/trading#XAU-USD"
+    "delisted": true
+  },
+  "megaeth-usdm:XDC/USD": {
+    "exchange": "megaeth-usdm",
+    "base": "xdc-network",
+    "quote": "usd",
+    "settlement": "megausd",
+    "delisted": true
   },
   "megaeth-usdm:XLM/USD": {
     "exchange": "megaeth-usdm",
     "base": "stellar",
     "quote": "usd",
     "settlement": "megausd",
-    "url": "https://gains.trade/trading#XLM-USD"
+    "delisted": true
   },
   "megaeth-usdm:XMR/USD": {
     "exchange": "megaeth-usdm",
     "base": "monero",
     "quote": "usd",
     "settlement": "megausd",
-    "url": "https://gains.trade/trading#XMR-USD"
+    "delisted": true
   },
   "megaeth-usdm:XPD/USD": {
     "exchange": "megaeth-usdm",
     "base": "palladium",
     "quote": "usd",
     "settlement": "megausd",
-    "url": "https://gains.trade/trading#XPD-USD"
+    "delisted": true
   },
   "megaeth-usdm:XPL/USD": {
     "exchange": "megaeth-usdm",
     "base": "plasma",
     "quote": "usd",
     "settlement": "megausd",
-    "url": "https://gains.trade/trading#XPL-USD"
+    "delisted": true
   },
   "megaeth-usdm:XPT/USD": {
     "exchange": "megaeth-usdm",
     "base": "platinum",
     "quote": "usd",
     "settlement": "megausd",
-    "url": "https://gains.trade/trading#XPT-USD"
+    "delisted": true
   },
   "megaeth-usdm:XRP/USD": {
     "exchange": "megaeth-usdm",
     "base": "xrp",
     "quote": "usd",
     "settlement": "megausd",
-    "url": "https://gains.trade/trading#XRP-USD"
+    "delisted": true
+  },
+  "megaeth-usdm:XRPDEGEN/USD": {
+    "exchange": "megaeth-usdm",
+    "base": "xrp",
+    "quote": "usd",
+    "settlement": "megausd",
+    "delisted": true
+  },
+  "megaeth-usdm:XTZ/USD": {
+    "exchange": "megaeth-usdm",
+    "base": "tezos",
+    "quote": "usd",
+    "settlement": "megausd",
+    "delisted": true
   },
   "megaeth-usdm:ZEC/USD": {
     "exchange": "megaeth-usdm",
     "base": "zcash",
     "quote": "usd",
     "settlement": "megausd",
-    "url": "https://gains.trade/trading#ZEC-USD"
+    "delisted": true
+  },
+  "megaeth-usdm:ZECDEGEN/USD": {
+    "exchange": "megaeth-usdm",
+    "base": "zcash",
+    "quote": "usd",
+    "settlement": "megausd",
+    "delisted": true
+  },
+  "megaeth-usdm:ZEN/USD": {
+    "exchange": "megaeth-usdm",
+    "base": "horizen",
+    "quote": "usd",
+    "settlement": "megausd",
+    "delisted": true
+  },
+  "megaeth-usdm:ZRO/USD": {
+    "exchange": "megaeth-usdm",
+    "base": "layer-zero",
+    "quote": "usd",
+    "settlement": "megausd",
+    "delisted": true
   },
   "polygon-dai:1INCH/USD": {
     "exchange": "polygon-dai",
     "base": "1inch",
+    "quote": "usd",
+    "settlement": "dai",
+    "delisted": true
+  },
+  "polygon-dai:AAPL/USD": {
+    "exchange": "polygon-dai",
+    "base": "apple",
     "quote": "usd",
     "settlement": "dai",
     "delisted": true
@@ -7710,6 +9069,13 @@
   "polygon-dai:ALGO/USD": {
     "exchange": "polygon-dai",
     "base": "algorand",
+    "quote": "usd",
+    "settlement": "dai",
+    "delisted": true
+  },
+  "polygon-dai:AMZN_1/USD": {
+    "exchange": "polygon-dai",
+    "base": "amazon",
     "quote": "usd",
     "settlement": "dai",
     "delisted": true
@@ -7754,6 +9120,22 @@
     "base": "cosmos",
     "quote": "usd",
     "settlement": "dai",
+    "delisted": true
+  },
+  "polygon-dai:AUD/CAD": {
+    "exchange": "polygon-dai",
+    "base": "australian-dollar",
+    "quote": "canadian-dollar",
+    "settlement": "dai",
+    "quanto": true,
+    "delisted": true
+  },
+  "polygon-dai:AUD/JPY": {
+    "exchange": "polygon-dai",
+    "base": "australian-dollar",
+    "quote": "japanese-yen",
+    "settlement": "dai",
+    "quanto": true,
     "delisted": true
   },
   "polygon-dai:AVAX/USD": {
@@ -7819,9 +9201,24 @@
     "settlement": "dai",
     "delisted": true
   },
+  "polygon-dai:CAD/JPY": {
+    "exchange": "polygon-dai",
+    "base": "canadian-dollar",
+    "quote": "japanese-yen",
+    "settlement": "dai",
+    "quanto": true,
+    "delisted": true
+  },
   "polygon-dai:CAKE/USD": {
     "exchange": "polygon-dai",
     "base": "pancakeswap",
+    "quote": "usd",
+    "settlement": "dai",
+    "delisted": true
+  },
+  "polygon-dai:CAP/USD": {
+    "exchange": "polygon-dai",
+    "base": "cap",
     "quote": "usd",
     "settlement": "dai",
     "delisted": true
@@ -7892,6 +9289,13 @@
   "polygon-dai:DASH/USD": {
     "exchange": "polygon-dai",
     "base": "dash",
+    "quote": "usd",
+    "settlement": "dai",
+    "delisted": true
+  },
+  "polygon-dai:DIA/USD": {
+    "exchange": "polygon-dai",
+    "base": "spdr-dow-jones-industrial-average-etf",
     "quote": "usd",
     "settlement": "dai",
     "delisted": true
@@ -7967,6 +9371,22 @@
     "quanto": true,
     "delisted": true
   },
+  "polygon-dai:EUR/CAD": {
+    "exchange": "polygon-dai",
+    "base": "euro",
+    "quote": "canadian-dollar",
+    "settlement": "dai",
+    "quanto": true,
+    "delisted": true
+  },
+  "polygon-dai:EUR/JPY": {
+    "exchange": "polygon-dai",
+    "base": "euro",
+    "quote": "japanese-yen",
+    "settlement": "dai",
+    "quanto": true,
+    "delisted": true
+  },
   "polygon-dai:EUR/USD": {
     "exchange": "polygon-dai",
     "base": "euro",
@@ -8009,6 +9429,13 @@
     "settlement": "dai",
     "delisted": true
   },
+  "polygon-dai:FORM/USD": {
+    "exchange": "polygon-dai",
+    "base": "four",
+    "quote": "usd",
+    "settlement": "dai",
+    "delisted": true
+  },
   "polygon-dai:GALA/USD": {
     "exchange": "polygon-dai",
     "base": "gala",
@@ -8042,6 +9469,20 @@
   "polygon-dai:GDX/USD": {
     "exchange": "polygon-dai",
     "base": "vaneck-gold-miners-etf",
+    "quote": "usd",
+    "settlement": "dai",
+    "delisted": true
+  },
+  "polygon-dai:GME_1/USD": {
+    "exchange": "polygon-dai",
+    "base": "gamestop",
+    "quote": "usd",
+    "settlement": "dai",
+    "delisted": true
+  },
+  "polygon-dai:GOOGL_1/USD": {
+    "exchange": "polygon-dai",
+    "base": "alphabet",
     "quote": "usd",
     "settlement": "dai",
     "delisted": true
@@ -8102,6 +9543,13 @@
     "settlement": "dai",
     "delisted": true
   },
+  "polygon-dai:IWM/USD": {
+    "exchange": "polygon-dai",
+    "base": "ishares-russell-2000-etf",
+    "quote": "usd",
+    "settlement": "dai",
+    "delisted": true
+  },
   "polygon-dai:JASMY/USD": {
     "exchange": "polygon-dai",
     "base": "jasmycoin",
@@ -8151,6 +9599,13 @@
     "settlement": "dai",
     "delisted": true
   },
+  "polygon-dai:LMT/USD": {
+    "exchange": "polygon-dai",
+    "base": "lockheed-martin",
+    "quote": "usd",
+    "settlement": "dai",
+    "delisted": true
+  },
   "polygon-dai:LPT/USD": {
     "exchange": "polygon-dai",
     "base": "livepeer",
@@ -8179,9 +9634,30 @@
     "settlement": "dai",
     "delisted": true
   },
+  "polygon-dai:MCD/USD": {
+    "exchange": "polygon-dai",
+    "base": "mcdonalds",
+    "quote": "usd",
+    "settlement": "dai",
+    "delisted": true
+  },
+  "polygon-dai:MEGA/USD": {
+    "exchange": "polygon-dai",
+    "base": "megaeth",
+    "quote": "usd",
+    "settlement": "dai",
+    "delisted": true
+  },
   "polygon-dai:MELANIA/USD": {
     "exchange": "polygon-dai",
     "base": "melania-meme",
+    "quote": "usd",
+    "settlement": "dai",
+    "delisted": true
+  },
+  "polygon-dai:META/USD": {
+    "exchange": "polygon-dai",
+    "base": "meta-platforms",
     "quote": "usd",
     "settlement": "dai",
     "delisted": true
@@ -8200,6 +9676,20 @@
     "settlement": "dai",
     "delisted": true
   },
+  "polygon-dai:MSFT/USD": {
+    "exchange": "polygon-dai",
+    "base": "microsoft",
+    "quote": "usd",
+    "settlement": "dai",
+    "delisted": true
+  },
+  "polygon-dai:MSTR/USD": {
+    "exchange": "polygon-dai",
+    "base": "microstrategy",
+    "quote": "usd",
+    "settlement": "dai",
+    "delisted": true
+  },
   "polygon-dai:NEAR/USD": {
     "exchange": "polygon-dai",
     "base": "near",
@@ -8210,6 +9700,13 @@
   "polygon-dai:NFLX_1/USD": {
     "exchange": "polygon-dai",
     "base": "netflix",
+    "quote": "usd",
+    "settlement": "dai",
+    "delisted": true
+  },
+  "polygon-dai:NVDA/USD": {
+    "exchange": "polygon-dai",
+    "base": "nvidia",
     "quote": "usd",
     "settlement": "dai",
     "delisted": true
@@ -8270,9 +9767,23 @@
     "settlement": "dai",
     "delisted": true
   },
+  "polygon-dai:PONS/USD": {
+    "exchange": "polygon-dai",
+    "base": "pons",
+    "quote": "usd",
+    "settlement": "dai",
+    "delisted": true
+  },
   "polygon-dai:PUMP/USD": {
     "exchange": "polygon-dai",
     "base": "pump",
+    "quote": "usd",
+    "settlement": "dai",
+    "delisted": true
+  },
+  "polygon-dai:PYPL/USD": {
+    "exchange": "polygon-dai",
+    "base": "paypal",
     "quote": "usd",
     "settlement": "dai",
     "delisted": true
@@ -8291,6 +9802,13 @@
     "settlement": "dai",
     "delisted": true
   },
+  "polygon-dai:QQQ/USD": {
+    "exchange": "polygon-dai",
+    "base": "invesco-qqq",
+    "quote": "usd",
+    "settlement": "dai",
+    "delisted": true
+  },
   "polygon-dai:RAY/USD": {
     "exchange": "polygon-dai",
     "base": "raydium",
@@ -8301,6 +9819,13 @@
   "polygon-dai:RE/USD": {
     "exchange": "polygon-dai",
     "base": "re",
+    "quote": "usd",
+    "settlement": "dai",
+    "delisted": true
+  },
+  "polygon-dai:RIOT/USD": {
+    "exchange": "polygon-dai",
+    "base": "riot-platforms",
     "quote": "usd",
     "settlement": "dai",
     "delisted": true
@@ -8347,9 +9872,23 @@
     "settlement": "dai",
     "delisted": true
   },
+  "polygon-dai:SNAP/USD": {
+    "exchange": "polygon-dai",
+    "base": "snap-inc",
+    "quote": "usd",
+    "settlement": "dai",
+    "delisted": true
+  },
   "polygon-dai:SOL/USD": {
     "exchange": "polygon-dai",
     "base": "solana",
+    "quote": "usd",
+    "settlement": "dai",
+    "delisted": true
+  },
+  "polygon-dai:SPY/USD": {
+    "exchange": "polygon-dai",
+    "base": "spdr-sp500-etf-trust",
     "quote": "usd",
     "settlement": "dai",
     "delisted": true
@@ -8427,6 +9966,13 @@
   "polygon-dai:TRX/USD": {
     "exchange": "polygon-dai",
     "base": "tron",
+    "quote": "usd",
+    "settlement": "dai",
+    "delisted": true
+  },
+  "polygon-dai:TSLA_1/USD": {
+    "exchange": "polygon-dai",
+    "base": "tesla",
     "quote": "usd",
     "settlement": "dai",
     "delisted": true
@@ -8540,6 +10086,13 @@
     "settlement": "dai",
     "delisted": true
   },
+  "polygon-dai:WTI/USD": {
+    "exchange": "polygon-dai",
+    "base": "west-texas-intermediate",
+    "quote": "usd",
+    "settlement": "dai",
+    "delisted": true
+  },
   "polygon-dai:XAG/USD": {
     "exchange": "polygon-dai",
     "base": "silver",
@@ -8622,7 +10175,14 @@
     "base": "1inch",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#1INCH-USD"
+    "delisted": true
+  },
+  "polygon-usdc:AAPL/USD": {
+    "exchange": "polygon-usdc",
+    "base": "apple",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "polygon-usdc:AAVE/USD": {
     "exchange": "polygon-usdc",
@@ -8643,14 +10203,21 @@
     "base": "aerodrome",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#AERO-USD"
+    "delisted": true
   },
   "polygon-usdc:ALGO/USD": {
     "exchange": "polygon-usdc",
     "base": "algorand",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#ALGO-USD"
+    "delisted": true
+  },
+  "polygon-usdc:AMZN_1/USD": {
+    "exchange": "polygon-usdc",
+    "base": "amazon",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "polygon-usdc:APE/USD": {
     "exchange": "polygon-usdc",
@@ -8664,14 +10231,14 @@
     "base": "aptos",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#APT-USD"
+    "delisted": true
   },
   "polygon-usdc:AR/USD": {
     "exchange": "polygon-usdc",
     "base": "arweave",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#AR-USD"
+    "delisted": true
   },
   "polygon-usdc:ARB/USD": {
     "exchange": "polygon-usdc",
@@ -8685,14 +10252,30 @@
     "base": "aster",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#ASTER-USD"
+    "delisted": true
   },
   "polygon-usdc:ATOM/USD": {
     "exchange": "polygon-usdc",
     "base": "cosmos",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#ATOM-USD"
+    "delisted": true
+  },
+  "polygon-usdc:AUD/CAD": {
+    "exchange": "polygon-usdc",
+    "base": "australian-dollar",
+    "quote": "canadian-dollar",
+    "settlement": "usd-coin",
+    "quanto": true,
+    "delisted": true
+  },
+  "polygon-usdc:AUD/JPY": {
+    "exchange": "polygon-usdc",
+    "base": "australian-dollar",
+    "quote": "japanese-yen",
+    "settlement": "usd-coin",
+    "quanto": true,
+    "delisted": true
   },
   "polygon-usdc:AVAX/USD": {
     "exchange": "polygon-usdc",
@@ -8741,7 +10324,14 @@
     "base": "bonk",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#BONK-USD"
+    "delisted": true
+  },
+  "polygon-usdc:BRENT/USD": {
+    "exchange": "polygon-usdc",
+    "base": "brent",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "polygon-usdc:BSV/USD": {
     "exchange": "polygon-usdc",
@@ -8757,6 +10347,13 @@
     "settlement": "usd-coin",
     "url": "https://gains.trade/trading#BTC-USD"
   },
+  "polygon-usdc:BTC1000/USD": {
+    "exchange": "polygon-usdc",
+    "base": "bitcoin",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://gains.trade/trading#BTC1000-USD"
+  },
   "polygon-usdc:BTCDEGEN/USD": {
     "exchange": "polygon-usdc",
     "base": "bitcoin",
@@ -8764,26 +10361,41 @@
     "settlement": "usd-coin",
     "url": "https://gains.trade/trading#BTCDEGEN-USD"
   },
+  "polygon-usdc:CAD/JPY": {
+    "exchange": "polygon-usdc",
+    "base": "canadian-dollar",
+    "quote": "japanese-yen",
+    "settlement": "usd-coin",
+    "quanto": true,
+    "delisted": true
+  },
   "polygon-usdc:CAKE/USD": {
     "exchange": "polygon-usdc",
     "base": "pancakeswap",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#CAKE-USD"
+    "delisted": true
+  },
+  "polygon-usdc:CAP/USD": {
+    "exchange": "polygon-usdc",
+    "base": "cap",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "polygon-usdc:CASHCAT/USD": {
     "exchange": "polygon-usdc",
     "base": "cash-cat",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#CASHCAT-USD"
+    "delisted": true
   },
   "polygon-usdc:CFX/USD": {
     "exchange": "polygon-usdc",
     "base": "conflux",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#CFX-USD"
+    "delisted": true
   },
   "polygon-usdc:CHIP/USD": {
     "exchange": "polygon-usdc",
@@ -8797,7 +10409,7 @@
     "base": "chiliz",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#CHZ-USD"
+    "delisted": true
   },
   "polygon-usdc:COIN/USD": {
     "exchange": "polygon-usdc",
@@ -8825,21 +10437,28 @@
     "base": "cronos",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#CRO-USD"
+    "delisted": true
   },
   "polygon-usdc:CRV/USD": {
     "exchange": "polygon-usdc",
     "base": "curve-dao",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#CRV-USD"
+    "delisted": true
   },
   "polygon-usdc:DASH/USD": {
     "exchange": "polygon-usdc",
     "base": "dash",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#DASH-USD"
+    "delisted": true
+  },
+  "polygon-usdc:DIA/USD": {
+    "exchange": "polygon-usdc",
+    "base": "spdr-dow-jones-industrial-average-etf",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "polygon-usdc:DOGE/USD": {
     "exchange": "polygon-usdc",
@@ -8867,7 +10486,7 @@
     "base": "multiversx",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#EGLD-USD"
+    "delisted": true
   },
   "polygon-usdc:EIGEN/USD": {
     "exchange": "polygon-usdc",
@@ -8888,14 +10507,14 @@
     "base": "ethereum-name-service",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#ENS-USD"
+    "delisted": true
   },
   "polygon-usdc:ETC/USD": {
     "exchange": "polygon-usdc",
     "base": "ethereum-classic",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#ETC-USD"
+    "delisted": true
   },
   "polygon-usdc:ETH/USD": {
     "exchange": "polygon-usdc",
@@ -8903,6 +10522,13 @@
     "quote": "usd",
     "settlement": "usd-coin",
     "url": "https://gains.trade/trading#ETH-USD"
+  },
+  "polygon-usdc:ETH1000/USD": {
+    "exchange": "polygon-usdc",
+    "base": "ethereum",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://gains.trade/trading#ETH1000-USD"
   },
   "polygon-usdc:ETHDEGEN/USD": {
     "exchange": "polygon-usdc",
@@ -8926,6 +10552,22 @@
     "quanto": true,
     "url": "https://gains.trade/trading#EUR-AUD"
   },
+  "polygon-usdc:EUR/CAD": {
+    "exchange": "polygon-usdc",
+    "base": "euro",
+    "quote": "canadian-dollar",
+    "settlement": "usd-coin",
+    "quanto": true,
+    "delisted": true
+  },
+  "polygon-usdc:EUR/JPY": {
+    "exchange": "polygon-usdc",
+    "base": "euro",
+    "quote": "japanese-yen",
+    "settlement": "usd-coin",
+    "quanto": true,
+    "delisted": true
+  },
   "polygon-usdc:EUR/USD": {
     "exchange": "polygon-usdc",
     "base": "euro",
@@ -8938,28 +10580,28 @@
     "base": "fartcoin",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#FARTCOIN-USD"
+    "delisted": true
   },
   "polygon-usdc:FET/USD": {
     "exchange": "polygon-usdc",
     "base": "fetch-ai",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#FET-USD"
+    "delisted": true
   },
   "polygon-usdc:FIL/USD": {
     "exchange": "polygon-usdc",
     "base": "filecoin",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#FIL-USD"
+    "delisted": true
   },
   "polygon-usdc:FLOKI/USD": {
     "exchange": "polygon-usdc",
     "base": "floki",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#FLOKI-USD"
+    "delisted": true
   },
   "polygon-usdc:FLUID/USD": {
     "exchange": "polygon-usdc",
@@ -8968,12 +10610,19 @@
     "settlement": "usd-coin",
     "url": "https://gains.trade/trading#FLUID-USD"
   },
+  "polygon-usdc:FORM/USD": {
+    "exchange": "polygon-usdc",
+    "base": "four",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "delisted": true
+  },
   "polygon-usdc:GALA/USD": {
     "exchange": "polygon-usdc",
     "base": "gala",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#GALA-USD"
+    "delisted": true
   },
   "polygon-usdc:GBP/CAD": {
     "exchange": "polygon-usdc",
@@ -9005,6 +10654,20 @@
     "settlement": "usd-coin",
     "url": "https://gains.trade/trading#GDX-USD"
   },
+  "polygon-usdc:GME_1/USD": {
+    "exchange": "polygon-usdc",
+    "base": "gamestop",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "delisted": true
+  },
+  "polygon-usdc:GOOGL_1/USD": {
+    "exchange": "polygon-usdc",
+    "base": "alphabet",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "delisted": true
+  },
   "polygon-usdc:GRASS/USD": {
     "exchange": "polygon-usdc",
     "base": "grass",
@@ -9017,21 +10680,21 @@
     "base": "the-graph",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#GRT-USD"
+    "delisted": true
   },
   "polygon-usdc:HBAR/USD": {
     "exchange": "polygon-usdc",
     "base": "hedera",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#HBAR-USD"
+    "delisted": true
   },
   "polygon-usdc:HG/USD": {
     "exchange": "polygon-usdc",
     "base": "copper",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#HG-USD"
+    "delisted": true
   },
   "polygon-usdc:HOOD/USD": {
     "exchange": "polygon-usdc",
@@ -9068,12 +10731,19 @@
     "settlement": "usd-coin",
     "url": "https://gains.trade/trading#INJ-USD"
   },
+  "polygon-usdc:IWM/USD": {
+    "exchange": "polygon-usdc",
+    "base": "ishares-russell-2000-etf",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "delisted": true
+  },
   "polygon-usdc:JASMY/USD": {
     "exchange": "polygon-usdc",
     "base": "jasmycoin",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#JASMY-USD"
+    "delisted": true
   },
   "polygon-usdc:JTO/USD": {
     "exchange": "polygon-usdc",
@@ -9101,7 +10771,7 @@
     "base": "lido-dao",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#LDO-USD"
+    "delisted": true
   },
   "polygon-usdc:LINK/USD": {
     "exchange": "polygon-usdc",
@@ -9122,14 +10792,21 @@
     "base": "lighter",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#LIT-USD"
+    "delisted": true
+  },
+  "polygon-usdc:LMT/USD": {
+    "exchange": "polygon-usdc",
+    "base": "lockheed-martin",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "polygon-usdc:LPT/USD": {
     "exchange": "polygon-usdc",
     "base": "livepeer",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#LPT-USD"
+    "delisted": true
   },
   "polygon-usdc:LTC/USD": {
     "exchange": "polygon-usdc",
@@ -9143,7 +10820,7 @@
     "base": "decentraland",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#MANA-USD"
+    "delisted": true
   },
   "polygon-usdc:MARA/USD": {
     "exchange": "polygon-usdc",
@@ -9152,12 +10829,33 @@
     "settlement": "usd-coin",
     "url": "https://gains.trade/trading#MARA-USD"
   },
+  "polygon-usdc:MCD/USD": {
+    "exchange": "polygon-usdc",
+    "base": "mcdonalds",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "delisted": true
+  },
+  "polygon-usdc:MEGA/USD": {
+    "exchange": "polygon-usdc",
+    "base": "megaeth",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "delisted": true
+  },
   "polygon-usdc:MELANIA/USD": {
     "exchange": "polygon-usdc",
     "base": "melania-meme",
     "quote": "usd",
     "settlement": "usd-coin",
     "url": "https://gains.trade/trading#MELANIA-USD"
+  },
+  "polygon-usdc:META/USD": {
+    "exchange": "polygon-usdc",
+    "base": "meta-platforms",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "polygon-usdc:MNT/USD": {
     "exchange": "polygon-usdc",
@@ -9171,14 +10869,28 @@
     "base": "monad",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#MON-USD"
+    "delisted": true
+  },
+  "polygon-usdc:MSFT/USD": {
+    "exchange": "polygon-usdc",
+    "base": "microsoft",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "delisted": true
+  },
+  "polygon-usdc:MSTR/USD": {
+    "exchange": "polygon-usdc",
+    "base": "microstrategy",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "polygon-usdc:NATGAS/USD": {
     "exchange": "polygon-usdc",
     "base": "natural-gas",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#NATGAS-USD"
+    "delisted": true
   },
   "polygon-usdc:NEAR/USD": {
     "exchange": "polygon-usdc",
@@ -9194,12 +10906,19 @@
     "settlement": "usd-coin",
     "url": "https://gains.trade/trading#NFLX-USD"
   },
+  "polygon-usdc:NVDA/USD": {
+    "exchange": "polygon-usdc",
+    "base": "nvidia",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "delisted": true
+  },
   "polygon-usdc:OKB/USD": {
     "exchange": "polygon-usdc",
     "base": "okb",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#OKB-USD"
+    "delisted": true
   },
   "polygon-usdc:ONDO/USD": {
     "exchange": "polygon-usdc",
@@ -9227,7 +10946,7 @@
     "base": "pudgy-penguins",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#PENGU-USD"
+    "delisted": true
   },
   "polygon-usdc:PEPE/USD": {
     "exchange": "polygon-usdc",
@@ -9248,7 +10967,14 @@
     "base": "polygon",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#POL-USD"
+    "delisted": true
+  },
+  "polygon-usdc:PONS/USD": {
+    "exchange": "polygon-usdc",
+    "base": "pons",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "polygon-usdc:PUMP/USD": {
     "exchange": "polygon-usdc",
@@ -9257,12 +10983,19 @@
     "settlement": "usd-coin",
     "url": "https://gains.trade/trading#PUMP-USD"
   },
+  "polygon-usdc:PYPL/USD": {
+    "exchange": "polygon-usdc",
+    "base": "paypal",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "delisted": true
+  },
   "polygon-usdc:PYTH/USD": {
     "exchange": "polygon-usdc",
     "base": "pyth-network",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#PYTH-USD"
+    "delisted": true
   },
   "polygon-usdc:QNT/USD": {
     "exchange": "polygon-usdc",
@@ -9271,19 +11004,33 @@
     "settlement": "usd-coin",
     "url": "https://gains.trade/trading#QNT-USD"
   },
+  "polygon-usdc:QQQ/USD": {
+    "exchange": "polygon-usdc",
+    "base": "invesco-qqq",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "delisted": true
+  },
   "polygon-usdc:RAY/USD": {
     "exchange": "polygon-usdc",
     "base": "raydium",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#RAY-USD"
+    "delisted": true
   },
   "polygon-usdc:RE/USD": {
     "exchange": "polygon-usdc",
     "base": "re",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#RE-USD"
+    "delisted": true
+  },
+  "polygon-usdc:RIOT/USD": {
+    "exchange": "polygon-usdc",
+    "base": "riot-platforms",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "polygon-usdc:RNDR/USD": {
     "exchange": "polygon-usdc",
@@ -9297,14 +11044,14 @@
     "base": "sonic",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#S-USD"
+    "delisted": true
   },
   "polygon-usdc:SAND/USD": {
     "exchange": "polygon-usdc",
     "base": "the-sandbox",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#SAND-USD"
+    "delisted": true
   },
   "polygon-usdc:SEI/USD": {
     "exchange": "polygon-usdc",
@@ -9318,7 +11065,7 @@
     "base": "shiba-inu",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#SHIB-USD"
+    "delisted": true
   },
   "polygon-usdc:SKY/USD": {
     "exchange": "polygon-usdc",
@@ -9326,6 +11073,13 @@
     "quote": "usd",
     "settlement": "usd-coin",
     "url": "https://gains.trade/trading#SKY-USD"
+  },
+  "polygon-usdc:SNAP/USD": {
+    "exchange": "polygon-usdc",
+    "base": "snap-inc",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "polygon-usdc:SOL/USD": {
     "exchange": "polygon-usdc",
@@ -9341,19 +11095,26 @@
     "settlement": "usd-coin",
     "url": "https://gains.trade/trading#SOLDEGEN-USD"
   },
+  "polygon-usdc:SPY/USD": {
+    "exchange": "polygon-usdc",
+    "base": "spdr-sp500-etf-trust",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "delisted": true
+  },
   "polygon-usdc:STRK/USD": {
     "exchange": "polygon-usdc",
     "base": "starknet",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#STRK-USD"
+    "delisted": true
   },
   "polygon-usdc:STX/USD": {
     "exchange": "polygon-usdc",
     "base": "stacks",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#STX-USD"
+    "delisted": true
   },
   "polygon-usdc:SUI/USD": {
     "exchange": "polygon-usdc",
@@ -9367,7 +11128,7 @@
     "base": "sun-token",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#SUN-USD"
+    "delisted": true
   },
   "polygon-usdc:SYRUP/USD": {
     "exchange": "polygon-usdc",
@@ -9388,14 +11149,14 @@
     "base": "theta-token",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#THETA-USD"
+    "delisted": true
   },
   "polygon-usdc:TIA/USD": {
     "exchange": "polygon-usdc",
     "base": "celestia",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#TIA-USD"
+    "delisted": true
   },
   "polygon-usdc:TON/USD": {
     "exchange": "polygon-usdc",
@@ -9409,7 +11170,7 @@
     "base": "official-trump",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#TRUMP-USD"
+    "delisted": true
   },
   "polygon-usdc:TRX/USD": {
     "exchange": "polygon-usdc",
@@ -9418,12 +11179,19 @@
     "settlement": "usd-coin",
     "url": "https://gains.trade/trading#TRX-USD"
   },
+  "polygon-usdc:TSLA_1/USD": {
+    "exchange": "polygon-usdc",
+    "base": "tesla",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "delisted": true
+  },
   "polygon-usdc:TWT/USD": {
     "exchange": "polygon-usdc",
     "base": "trust-wallet-token",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#TWT-USD"
+    "delisted": true
   },
   "polygon-usdc:UNI/USD": {
     "exchange": "polygon-usdc",
@@ -9490,7 +11258,7 @@
     "base": "vechain",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#VET-USD"
+    "delisted": true
   },
   "polygon-usdc:VIRTUAL/USD": {
     "exchange": "polygon-usdc",
@@ -9525,7 +11293,7 @@
     "base": "world-liberty-financial",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#WLFI-USD"
+    "delisted": true
   },
   "polygon-usdc:WPM/USD": {
     "exchange": "polygon-usdc",
@@ -9533,6 +11301,13 @@
     "quote": "usd",
     "settlement": "usd-coin",
     "url": "https://gains.trade/trading#WPM-USD"
+  },
+  "polygon-usdc:WTI/USD": {
+    "exchange": "polygon-usdc",
+    "base": "west-texas-intermediate",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "polygon-usdc:XAG/USD": {
     "exchange": "polygon-usdc",
@@ -9568,6 +11343,13 @@
     "quote": "usd",
     "settlement": "usd-coin",
     "url": "https://gains.trade/trading#XMR-USD"
+  },
+  "polygon-usdc:XPD/USD": {
+    "exchange": "polygon-usdc",
+    "base": "palladium",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "polygon-usdc:XPL/USD": {
     "exchange": "polygon-usdc",
@@ -9616,7 +11398,7 @@
     "base": "horizen",
     "quote": "usd",
     "settlement": "usd-coin",
-    "url": "https://gains.trade/trading#ZEN-USD"
+    "delisted": true
   },
   "polygon-usdc:ZRO/USD": {
     "exchange": "polygon-usdc",
@@ -9631,7 +11413,15 @@
     "quote": "usd",
     "settlement": "wrapped-ether",
     "quanto": true,
-    "url": "https://gains.trade/trading#1INCH-USD"
+    "delisted": true
+  },
+  "polygon-weth:AAPL/USD": {
+    "exchange": "polygon-weth",
+    "base": "apple",
+    "quote": "usd",
+    "settlement": "wrapped-ether",
+    "quanto": true,
+    "delisted": true
   },
   "polygon-weth:AAVE/USD": {
     "exchange": "polygon-weth",
@@ -9655,7 +11445,7 @@
     "quote": "usd",
     "settlement": "wrapped-ether",
     "quanto": true,
-    "url": "https://gains.trade/trading#AERO-USD"
+    "delisted": true
   },
   "polygon-weth:ALGO/USD": {
     "exchange": "polygon-weth",
@@ -9663,7 +11453,15 @@
     "quote": "usd",
     "settlement": "wrapped-ether",
     "quanto": true,
-    "url": "https://gains.trade/trading#ALGO-USD"
+    "delisted": true
+  },
+  "polygon-weth:AMZN_1/USD": {
+    "exchange": "polygon-weth",
+    "base": "amazon",
+    "quote": "usd",
+    "settlement": "wrapped-ether",
+    "quanto": true,
+    "delisted": true
   },
   "polygon-weth:APE/USD": {
     "exchange": "polygon-weth",
@@ -9679,7 +11477,7 @@
     "quote": "usd",
     "settlement": "wrapped-ether",
     "quanto": true,
-    "url": "https://gains.trade/trading#APT-USD"
+    "delisted": true
   },
   "polygon-weth:AR/USD": {
     "exchange": "polygon-weth",
@@ -9687,7 +11485,7 @@
     "quote": "usd",
     "settlement": "wrapped-ether",
     "quanto": true,
-    "url": "https://gains.trade/trading#AR-USD"
+    "delisted": true
   },
   "polygon-weth:ARB/USD": {
     "exchange": "polygon-weth",
@@ -9703,7 +11501,7 @@
     "quote": "usd",
     "settlement": "wrapped-ether",
     "quanto": true,
-    "url": "https://gains.trade/trading#ASTER-USD"
+    "delisted": true
   },
   "polygon-weth:ATOM/USD": {
     "exchange": "polygon-weth",
@@ -9711,7 +11509,23 @@
     "quote": "usd",
     "settlement": "wrapped-ether",
     "quanto": true,
-    "url": "https://gains.trade/trading#ATOM-USD"
+    "delisted": true
+  },
+  "polygon-weth:AUD/CAD": {
+    "exchange": "polygon-weth",
+    "base": "australian-dollar",
+    "quote": "canadian-dollar",
+    "settlement": "wrapped-ether",
+    "quanto": true,
+    "delisted": true
+  },
+  "polygon-weth:AUD/JPY": {
+    "exchange": "polygon-weth",
+    "base": "australian-dollar",
+    "quote": "japanese-yen",
+    "settlement": "wrapped-ether",
+    "quanto": true,
+    "delisted": true
   },
   "polygon-weth:AVAX/USD": {
     "exchange": "polygon-weth",
@@ -9767,7 +11581,7 @@
     "quote": "usd",
     "settlement": "wrapped-ether",
     "quanto": true,
-    "url": "https://gains.trade/trading#BONK-USD"
+    "delisted": true
   },
   "polygon-weth:BSV/USD": {
     "exchange": "polygon-weth",
@@ -9785,13 +11599,29 @@
     "quanto": true,
     "url": "https://gains.trade/trading#BTC-USD"
   },
+  "polygon-weth:CAD/JPY": {
+    "exchange": "polygon-weth",
+    "base": "canadian-dollar",
+    "quote": "japanese-yen",
+    "settlement": "wrapped-ether",
+    "quanto": true,
+    "delisted": true
+  },
   "polygon-weth:CAKE/USD": {
     "exchange": "polygon-weth",
     "base": "pancakeswap",
     "quote": "usd",
     "settlement": "wrapped-ether",
     "quanto": true,
-    "url": "https://gains.trade/trading#CAKE-USD"
+    "delisted": true
+  },
+  "polygon-weth:CAP/USD": {
+    "exchange": "polygon-weth",
+    "base": "cap",
+    "quote": "usd",
+    "settlement": "wrapped-ether",
+    "quanto": true,
+    "delisted": true
   },
   "polygon-weth:CASHCAT/USD": {
     "exchange": "polygon-weth",
@@ -9799,7 +11629,7 @@
     "quote": "usd",
     "settlement": "wrapped-ether",
     "quanto": true,
-    "url": "https://gains.trade/trading#CASHCAT-USD"
+    "delisted": true
   },
   "polygon-weth:CFX/USD": {
     "exchange": "polygon-weth",
@@ -9807,7 +11637,7 @@
     "quote": "usd",
     "settlement": "wrapped-ether",
     "quanto": true,
-    "url": "https://gains.trade/trading#CFX-USD"
+    "delisted": true
   },
   "polygon-weth:CHIP/USD": {
     "exchange": "polygon-weth",
@@ -9823,7 +11653,7 @@
     "quote": "usd",
     "settlement": "wrapped-ether",
     "quanto": true,
-    "url": "https://gains.trade/trading#CHZ-USD"
+    "delisted": true
   },
   "polygon-weth:COIN/USD": {
     "exchange": "polygon-weth",
@@ -9855,7 +11685,7 @@
     "quote": "usd",
     "settlement": "wrapped-ether",
     "quanto": true,
-    "url": "https://gains.trade/trading#CRO-USD"
+    "delisted": true
   },
   "polygon-weth:CRV/USD": {
     "exchange": "polygon-weth",
@@ -9863,7 +11693,7 @@
     "quote": "usd",
     "settlement": "wrapped-ether",
     "quanto": true,
-    "url": "https://gains.trade/trading#CRV-USD"
+    "delisted": true
   },
   "polygon-weth:DASH/USD": {
     "exchange": "polygon-weth",
@@ -9871,7 +11701,15 @@
     "quote": "usd",
     "settlement": "wrapped-ether",
     "quanto": true,
-    "url": "https://gains.trade/trading#DASH-USD"
+    "delisted": true
+  },
+  "polygon-weth:DIA/USD": {
+    "exchange": "polygon-weth",
+    "base": "spdr-dow-jones-industrial-average-etf",
+    "quote": "usd",
+    "settlement": "wrapped-ether",
+    "quanto": true,
+    "delisted": true
   },
   "polygon-weth:DOGE/USD": {
     "exchange": "polygon-weth",
@@ -9895,7 +11733,7 @@
     "quote": "usd",
     "settlement": "wrapped-ether",
     "quanto": true,
-    "url": "https://gains.trade/trading#EGLD-USD"
+    "delisted": true
   },
   "polygon-weth:EIGEN/USD": {
     "exchange": "polygon-weth",
@@ -9919,7 +11757,7 @@
     "quote": "usd",
     "settlement": "wrapped-ether",
     "quanto": true,
-    "url": "https://gains.trade/trading#ENS-USD"
+    "delisted": true
   },
   "polygon-weth:ETC/USD": {
     "exchange": "polygon-weth",
@@ -9927,7 +11765,7 @@
     "quote": "usd",
     "settlement": "wrapped-ether",
     "quanto": true,
-    "url": "https://gains.trade/trading#ETC-USD"
+    "delisted": true
   },
   "polygon-weth:ETH/USD": {
     "exchange": "polygon-weth",
@@ -9953,6 +11791,22 @@
     "quanto": true,
     "url": "https://gains.trade/trading#EUR-AUD"
   },
+  "polygon-weth:EUR/CAD": {
+    "exchange": "polygon-weth",
+    "base": "euro",
+    "quote": "canadian-dollar",
+    "settlement": "wrapped-ether",
+    "quanto": true,
+    "delisted": true
+  },
+  "polygon-weth:EUR/JPY": {
+    "exchange": "polygon-weth",
+    "base": "euro",
+    "quote": "japanese-yen",
+    "settlement": "wrapped-ether",
+    "quanto": true,
+    "delisted": true
+  },
   "polygon-weth:EUR/USD": {
     "exchange": "polygon-weth",
     "base": "euro",
@@ -9967,7 +11821,7 @@
     "quote": "usd",
     "settlement": "wrapped-ether",
     "quanto": true,
-    "url": "https://gains.trade/trading#FARTCOIN-USD"
+    "delisted": true
   },
   "polygon-weth:FET/USD": {
     "exchange": "polygon-weth",
@@ -9975,7 +11829,7 @@
     "quote": "usd",
     "settlement": "wrapped-ether",
     "quanto": true,
-    "url": "https://gains.trade/trading#FET-USD"
+    "delisted": true
   },
   "polygon-weth:FIL/USD": {
     "exchange": "polygon-weth",
@@ -9983,7 +11837,7 @@
     "quote": "usd",
     "settlement": "wrapped-ether",
     "quanto": true,
-    "url": "https://gains.trade/trading#FIL-USD"
+    "delisted": true
   },
   "polygon-weth:FLOKI/USD": {
     "exchange": "polygon-weth",
@@ -9991,7 +11845,7 @@
     "quote": "usd",
     "settlement": "wrapped-ether",
     "quanto": true,
-    "url": "https://gains.trade/trading#FLOKI-USD"
+    "delisted": true
   },
   "polygon-weth:FLUID/USD": {
     "exchange": "polygon-weth",
@@ -10001,13 +11855,21 @@
     "quanto": true,
     "url": "https://gains.trade/trading#FLUID-USD"
   },
+  "polygon-weth:FORM/USD": {
+    "exchange": "polygon-weth",
+    "base": "four",
+    "quote": "usd",
+    "settlement": "wrapped-ether",
+    "quanto": true,
+    "delisted": true
+  },
   "polygon-weth:GALA/USD": {
     "exchange": "polygon-weth",
     "base": "gala",
     "quote": "usd",
     "settlement": "wrapped-ether",
     "quanto": true,
-    "url": "https://gains.trade/trading#GALA-USD"
+    "delisted": true
   },
   "polygon-weth:GBP/CAD": {
     "exchange": "polygon-weth",
@@ -10041,6 +11903,22 @@
     "quanto": true,
     "url": "https://gains.trade/trading#GDX-USD"
   },
+  "polygon-weth:GME_1/USD": {
+    "exchange": "polygon-weth",
+    "base": "gamestop",
+    "quote": "usd",
+    "settlement": "wrapped-ether",
+    "quanto": true,
+    "delisted": true
+  },
+  "polygon-weth:GOOGL_1/USD": {
+    "exchange": "polygon-weth",
+    "base": "alphabet",
+    "quote": "usd",
+    "settlement": "wrapped-ether",
+    "quanto": true,
+    "delisted": true
+  },
   "polygon-weth:GRASS/USD": {
     "exchange": "polygon-weth",
     "base": "grass",
@@ -10055,7 +11933,7 @@
     "quote": "usd",
     "settlement": "wrapped-ether",
     "quanto": true,
-    "url": "https://gains.trade/trading#GRT-USD"
+    "delisted": true
   },
   "polygon-weth:HBAR/USD": {
     "exchange": "polygon-weth",
@@ -10063,7 +11941,7 @@
     "quote": "usd",
     "settlement": "wrapped-ether",
     "quanto": true,
-    "url": "https://gains.trade/trading#HBAR-USD"
+    "delisted": true
   },
   "polygon-weth:HOOD/USD": {
     "exchange": "polygon-weth",
@@ -10105,13 +11983,21 @@
     "quanto": true,
     "url": "https://gains.trade/trading#INJ-USD"
   },
+  "polygon-weth:IWM/USD": {
+    "exchange": "polygon-weth",
+    "base": "ishares-russell-2000-etf",
+    "quote": "usd",
+    "settlement": "wrapped-ether",
+    "quanto": true,
+    "delisted": true
+  },
   "polygon-weth:JASMY/USD": {
     "exchange": "polygon-weth",
     "base": "jasmycoin",
     "quote": "usd",
     "settlement": "wrapped-ether",
     "quanto": true,
-    "url": "https://gains.trade/trading#JASMY-USD"
+    "delisted": true
   },
   "polygon-weth:JTO/USD": {
     "exchange": "polygon-weth",
@@ -10143,7 +12029,7 @@
     "quote": "usd",
     "settlement": "wrapped-ether",
     "quanto": true,
-    "url": "https://gains.trade/trading#LDO-USD"
+    "delisted": true
   },
   "polygon-weth:LINK/USD": {
     "exchange": "polygon-weth",
@@ -10159,7 +12045,15 @@
     "quote": "usd",
     "settlement": "wrapped-ether",
     "quanto": true,
-    "url": "https://gains.trade/trading#LIT-USD"
+    "delisted": true
+  },
+  "polygon-weth:LMT/USD": {
+    "exchange": "polygon-weth",
+    "base": "lockheed-martin",
+    "quote": "usd",
+    "settlement": "wrapped-ether",
+    "quanto": true,
+    "delisted": true
   },
   "polygon-weth:LPT/USD": {
     "exchange": "polygon-weth",
@@ -10167,7 +12061,7 @@
     "quote": "usd",
     "settlement": "wrapped-ether",
     "quanto": true,
-    "url": "https://gains.trade/trading#LPT-USD"
+    "delisted": true
   },
   "polygon-weth:LTC/USD": {
     "exchange": "polygon-weth",
@@ -10183,7 +12077,7 @@
     "quote": "usd",
     "settlement": "wrapped-ether",
     "quanto": true,
-    "url": "https://gains.trade/trading#MANA-USD"
+    "delisted": true
   },
   "polygon-weth:MARA/USD": {
     "exchange": "polygon-weth",
@@ -10193,6 +12087,22 @@
     "quanto": true,
     "url": "https://gains.trade/trading#MARA-USD"
   },
+  "polygon-weth:MCD/USD": {
+    "exchange": "polygon-weth",
+    "base": "mcdonalds",
+    "quote": "usd",
+    "settlement": "wrapped-ether",
+    "quanto": true,
+    "delisted": true
+  },
+  "polygon-weth:MEGA/USD": {
+    "exchange": "polygon-weth",
+    "base": "megaeth",
+    "quote": "usd",
+    "settlement": "wrapped-ether",
+    "quanto": true,
+    "delisted": true
+  },
   "polygon-weth:MELANIA/USD": {
     "exchange": "polygon-weth",
     "base": "melania-meme",
@@ -10201,13 +12111,21 @@
     "quanto": true,
     "url": "https://gains.trade/trading#MELANIA-USD"
   },
+  "polygon-weth:META/USD": {
+    "exchange": "polygon-weth",
+    "base": "meta-platforms",
+    "quote": "usd",
+    "settlement": "wrapped-ether",
+    "quanto": true,
+    "delisted": true
+  },
   "polygon-weth:MNT/USD": {
     "exchange": "polygon-weth",
     "base": "mantle",
     "quote": "usd",
     "settlement": "wrapped-ether",
     "quanto": true,
-    "url": "https://gains.trade/trading#MNT-USD"
+    "delisted": true
   },
   "polygon-weth:MON/USD": {
     "exchange": "polygon-weth",
@@ -10215,7 +12133,23 @@
     "quote": "usd",
     "settlement": "wrapped-ether",
     "quanto": true,
-    "url": "https://gains.trade/trading#MON-USD"
+    "delisted": true
+  },
+  "polygon-weth:MSFT/USD": {
+    "exchange": "polygon-weth",
+    "base": "microsoft",
+    "quote": "usd",
+    "settlement": "wrapped-ether",
+    "quanto": true,
+    "delisted": true
+  },
+  "polygon-weth:MSTR/USD": {
+    "exchange": "polygon-weth",
+    "base": "microstrategy",
+    "quote": "usd",
+    "settlement": "wrapped-ether",
+    "quanto": true,
+    "delisted": true
   },
   "polygon-weth:NEAR/USD": {
     "exchange": "polygon-weth",
@@ -10233,13 +12167,21 @@
     "quanto": true,
     "url": "https://gains.trade/trading#NFLX-USD"
   },
+  "polygon-weth:NVDA/USD": {
+    "exchange": "polygon-weth",
+    "base": "nvidia",
+    "quote": "usd",
+    "settlement": "wrapped-ether",
+    "quanto": true,
+    "delisted": true
+  },
   "polygon-weth:OKB/USD": {
     "exchange": "polygon-weth",
     "base": "okb",
     "quote": "usd",
     "settlement": "wrapped-ether",
     "quanto": true,
-    "url": "https://gains.trade/trading#OKB-USD"
+    "delisted": true
   },
   "polygon-weth:ONDO/USD": {
     "exchange": "polygon-weth",
@@ -10271,7 +12213,7 @@
     "quote": "usd",
     "settlement": "wrapped-ether",
     "quanto": true,
-    "url": "https://gains.trade/trading#PENGU-USD"
+    "delisted": true
   },
   "polygon-weth:PEPE/USD": {
     "exchange": "polygon-weth",
@@ -10295,7 +12237,15 @@
     "quote": "usd",
     "settlement": "wrapped-ether",
     "quanto": true,
-    "url": "https://gains.trade/trading#POL-USD"
+    "delisted": true
+  },
+  "polygon-weth:PONS/USD": {
+    "exchange": "polygon-weth",
+    "base": "pons",
+    "quote": "usd",
+    "settlement": "wrapped-ether",
+    "quanto": true,
+    "delisted": true
   },
   "polygon-weth:PUMP/USD": {
     "exchange": "polygon-weth",
@@ -10305,13 +12255,21 @@
     "quanto": true,
     "url": "https://gains.trade/trading#PUMP-USD"
   },
+  "polygon-weth:PYPL/USD": {
+    "exchange": "polygon-weth",
+    "base": "paypal",
+    "quote": "usd",
+    "settlement": "wrapped-ether",
+    "quanto": true,
+    "delisted": true
+  },
   "polygon-weth:PYTH/USD": {
     "exchange": "polygon-weth",
     "base": "pyth-network",
     "quote": "usd",
     "settlement": "wrapped-ether",
     "quanto": true,
-    "url": "https://gains.trade/trading#PYTH-USD"
+    "delisted": true
   },
   "polygon-weth:QNT/USD": {
     "exchange": "polygon-weth",
@@ -10321,13 +12279,21 @@
     "quanto": true,
     "url": "https://gains.trade/trading#QNT-USD"
   },
+  "polygon-weth:QQQ/USD": {
+    "exchange": "polygon-weth",
+    "base": "invesco-qqq",
+    "quote": "usd",
+    "settlement": "wrapped-ether",
+    "quanto": true,
+    "delisted": true
+  },
   "polygon-weth:RAY/USD": {
     "exchange": "polygon-weth",
     "base": "raydium",
     "quote": "usd",
     "settlement": "wrapped-ether",
     "quanto": true,
-    "url": "https://gains.trade/trading#RAY-USD"
+    "delisted": true
   },
   "polygon-weth:RE/USD": {
     "exchange": "polygon-weth",
@@ -10335,7 +12301,15 @@
     "quote": "usd",
     "settlement": "wrapped-ether",
     "quanto": true,
-    "url": "https://gains.trade/trading#RE-USD"
+    "delisted": true
+  },
+  "polygon-weth:RIOT/USD": {
+    "exchange": "polygon-weth",
+    "base": "riot-platforms",
+    "quote": "usd",
+    "settlement": "wrapped-ether",
+    "quanto": true,
+    "delisted": true
   },
   "polygon-weth:RNDR/USD": {
     "exchange": "polygon-weth",
@@ -10351,7 +12325,7 @@
     "quote": "usd",
     "settlement": "wrapped-ether",
     "quanto": true,
-    "url": "https://gains.trade/trading#S-USD"
+    "delisted": true
   },
   "polygon-weth:SAND/USD": {
     "exchange": "polygon-weth",
@@ -10359,7 +12333,7 @@
     "quote": "usd",
     "settlement": "wrapped-ether",
     "quanto": true,
-    "url": "https://gains.trade/trading#SAND-USD"
+    "delisted": true
   },
   "polygon-weth:SEI/USD": {
     "exchange": "polygon-weth",
@@ -10375,7 +12349,7 @@
     "quote": "usd",
     "settlement": "wrapped-ether",
     "quanto": true,
-    "url": "https://gains.trade/trading#SHIB-USD"
+    "delisted": true
   },
   "polygon-weth:SKY/USD": {
     "exchange": "polygon-weth",
@@ -10385,6 +12359,14 @@
     "quanto": true,
     "url": "https://gains.trade/trading#SKY-USD"
   },
+  "polygon-weth:SNAP/USD": {
+    "exchange": "polygon-weth",
+    "base": "snap-inc",
+    "quote": "usd",
+    "settlement": "wrapped-ether",
+    "quanto": true,
+    "delisted": true
+  },
   "polygon-weth:SOL/USD": {
     "exchange": "polygon-weth",
     "base": "solana",
@@ -10393,13 +12375,21 @@
     "quanto": true,
     "url": "https://gains.trade/trading#SOL-USD"
   },
+  "polygon-weth:SPY/USD": {
+    "exchange": "polygon-weth",
+    "base": "spdr-sp500-etf-trust",
+    "quote": "usd",
+    "settlement": "wrapped-ether",
+    "quanto": true,
+    "delisted": true
+  },
   "polygon-weth:STRK/USD": {
     "exchange": "polygon-weth",
     "base": "starknet",
     "quote": "usd",
     "settlement": "wrapped-ether",
     "quanto": true,
-    "url": "https://gains.trade/trading#STRK-USD"
+    "delisted": true
   },
   "polygon-weth:STX/USD": {
     "exchange": "polygon-weth",
@@ -10407,7 +12397,7 @@
     "quote": "usd",
     "settlement": "wrapped-ether",
     "quanto": true,
-    "url": "https://gains.trade/trading#STX-USD"
+    "delisted": true
   },
   "polygon-weth:SUI/USD": {
     "exchange": "polygon-weth",
@@ -10423,7 +12413,7 @@
     "quote": "usd",
     "settlement": "wrapped-ether",
     "quanto": true,
-    "url": "https://gains.trade/trading#SUN-USD"
+    "delisted": true
   },
   "polygon-weth:SYRUP/USD": {
     "exchange": "polygon-weth",
@@ -10447,7 +12437,7 @@
     "quote": "usd",
     "settlement": "wrapped-ether",
     "quanto": true,
-    "url": "https://gains.trade/trading#THETA-USD"
+    "delisted": true
   },
   "polygon-weth:TIA/USD": {
     "exchange": "polygon-weth",
@@ -10455,7 +12445,7 @@
     "quote": "usd",
     "settlement": "wrapped-ether",
     "quanto": true,
-    "url": "https://gains.trade/trading#TIA-USD"
+    "delisted": true
   },
   "polygon-weth:TON/USD": {
     "exchange": "polygon-weth",
@@ -10471,7 +12461,7 @@
     "quote": "usd",
     "settlement": "wrapped-ether",
     "quanto": true,
-    "url": "https://gains.trade/trading#TRUMP-USD"
+    "delisted": true
   },
   "polygon-weth:TRX/USD": {
     "exchange": "polygon-weth",
@@ -10481,13 +12471,21 @@
     "quanto": true,
     "url": "https://gains.trade/trading#TRX-USD"
   },
+  "polygon-weth:TSLA_1/USD": {
+    "exchange": "polygon-weth",
+    "base": "tesla",
+    "quote": "usd",
+    "settlement": "wrapped-ether",
+    "quanto": true,
+    "delisted": true
+  },
   "polygon-weth:TWT/USD": {
     "exchange": "polygon-weth",
     "base": "trust-wallet-token",
     "quote": "usd",
     "settlement": "wrapped-ether",
     "quanto": true,
-    "url": "https://gains.trade/trading#TWT-USD"
+    "delisted": true
   },
   "polygon-weth:UNI/USD": {
     "exchange": "polygon-weth",
@@ -10551,7 +12549,7 @@
     "quote": "usd",
     "settlement": "wrapped-ether",
     "quanto": true,
-    "url": "https://gains.trade/trading#VET-USD"
+    "delisted": true
   },
   "polygon-weth:VIRTUAL/USD": {
     "exchange": "polygon-weth",
@@ -10591,7 +12589,7 @@
     "quote": "usd",
     "settlement": "wrapped-ether",
     "quanto": true,
-    "url": "https://gains.trade/trading#WLFI-USD"
+    "delisted": true
   },
   "polygon-weth:WPM/USD": {
     "exchange": "polygon-weth",
@@ -10600,6 +12598,14 @@
     "settlement": "wrapped-ether",
     "quanto": true,
     "url": "https://gains.trade/trading#WPM-USD"
+  },
+  "polygon-weth:WTI/USD": {
+    "exchange": "polygon-weth",
+    "base": "west-texas-intermediate",
+    "quote": "usd",
+    "settlement": "wrapped-ether",
+    "quanto": true,
+    "delisted": true
   },
   "polygon-weth:XAG/USD": {
     "exchange": "polygon-weth",
@@ -10679,7 +12685,7 @@
     "quote": "usd",
     "settlement": "wrapped-ether",
     "quanto": true,
-    "url": "https://gains.trade/trading#ZEN-USD"
+    "delisted": true
   },
   "polygon-weth:ZRO/USD": {
     "exchange": "polygon-weth",

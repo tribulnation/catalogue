@@ -273,11 +273,13 @@ fails CI when the committed file differs from what the fixture gives.
 collateral's peg (WETH and GNS vaults, and FX pairs on any vault), and absent
 otherwise; see "Quanto perpetuals" above.
 
-A vault that takes no new trades keeps its instruments marked `delisted` (no `url`),
-so open positions on it still map: a collateral the backend reports inactive, or one
-in `CLOSE_ONLY` in the script, with its source. DAI (Arbitrum, Polygon) is there:
-close-only since 2025-11-12 while the backend and contracts still call it active.
-Remove an entry only when gTrade's docs or app show the collateral open again.
+An instrument is never removed: a pair gTrade delists, or whose open-interest cap drops
+to 0, stays marked `delisted` (no `url`), since trades opened before can still be open.
+So does a vault that takes no new trades: any on a chain whose `tradingState` is not 0
+(MegaETH), a collateral the backend reports inactive, or one in `CLOSE_ONLY` in the
+script, with its source. DAI (Arbitrum, Polygon) is there: close-only since 2025-11-12
+while the backend and contracts still call it active.
+Remove a `CLOSE_ONLY` entry only when gTrade's docs or app show the collateral open again.
 `scripts/check_gtrade_close_only.py` compares `CLOSE_ONLY` with the docs'
 collateral table, the app's `<x>TradingDisabled` messages and the vault's open
 trades; a new entry also needs its close-only block per chain in that script's
