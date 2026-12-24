@@ -761,7 +761,7 @@
     "base": "peanut-the-squirrel",
     "quote": "tether",
     "settlement": "usd-coin",
-    "url": "https://app.hyperliquid.xyz/trade/PNUT"
+    "delisted": true
   },
   "SAND": {
     "exchange": "",
@@ -1388,7 +1388,7 @@
     "base": "apex-token",
     "quote": "tether",
     "settlement": "usd-coin",
-    "url": "https://app.hyperliquid.xyz/trade/APEX"
+    "delisted": true
   },
   "AZTEC": {
     "exchange": "",
@@ -3247,7 +3247,7 @@
     "base": "nu-holdings",
     "quote": "tether",
     "settlement": "usd-coin",
-    "delisted": true
+    "url": "https://app.hyperliquid.xyz/trade/xyz:NU"
   },
   "io:AAPL": {
     "exchange": "io",
@@ -3268,7 +3268,7 @@
     "base": "mercadolibre",
     "quote": "tether",
     "settlement": "usd-coin",
-    "delisted": true
+    "url": "https://app.hyperliquid.xyz/trade/xyz:MELI"
   },
   "para:HYPE2": {
     "exchange": "para",
@@ -3402,5 +3402,33 @@
     "quote": "tether",
     "settlement": "usd-coin",
     "url": "https://app.hyperliquid.xyz/trade/io:AMD"
+  },
+  "io:MSFT": {
+    "base": "microsoft",
+    "exchange": "io",
+    "quote": "tether",
+    "settlement": "usd-coin",
+    "url": "https://app.hyperliquid.xyz/trade/io:MSFT"
+  },
+  "io:TSLA": {
+    "base": "tesla",
+    "exchange": "io",
+    "quote": "tether",
+    "settlement": "usd-coin",
+    "url": "https://app.hyperliquid.xyz/trade/io:TSLA"
+  },
+  "io:BA": {
+    "base": "boeing",
+    "exchange": "io",
+    "quote": "tether",
+    "settlement": "usd-coin",
+    "url": "https://app.hyperliquid.xyz/trade/io:BA"
+  },
+  "io:LMT": {
+    "base": "lockheed-martin",
+    "exchange": "io",
+    "quote": "tether",
+    "settlement": "usd-coin",
+    "url": "https://app.hyperliquid.xyz/trade/io:LMT"
   }
 }
