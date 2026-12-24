@@ -2428,6 +2428,13 @@
     "multiplier": 10000,
     "url": "https://bingx.com/en/perpetual/NCCOHEATINGOIL2USD-USDT/"
   },
+  "NCCONICKEL2USD-USDT": {
+    "exchange": "perp",
+    "base": "nickel",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://bingx.com/en/perpetual/NCCONICKEL2USD-USDT/"
+  },
   "NCCOPALLADIUM2USD-USDT": {
     "exchange": "perp",
     "base": "palladium",
@@ -2497,6 +2504,14 @@
     "settlement": "tether",
     "quanto": false,
     "url": "https://bingx.com/en/perpetual/NCCOXAUGBP2USD-USDT/"
+  },
+  "NCCOXAUINR2USD-USDT": {
+    "exchange": "perp",
+    "base": "gold",
+    "quote": "indian-rupee",
+    "settlement": "tether",
+    "quanto": false,
+    "url": "https://bingx.com/en/perpetual/NCCOXAUINR2USD-USDT/"
   },
   "NCCOXAUJPY2USD-USDT": {
     "exchange": "perp",
@@ -2725,6 +2740,14 @@
     "settlement": "tether",
     "url": "https://bingx.com/en/perpetual/NCFXNZD2USD-USDT/"
   },
+  "NCFXUSD2ARS-USDT": {
+    "exchange": "perp",
+    "base": "usd",
+    "quote": "argentine-peso",
+    "settlement": "tether",
+    "quanto": true,
+    "url": "https://bingx.com/en/perpetual/NCFXUSD2ARS-USDT/"
+  },
   "NCFXUSD2CAD-USDT": {
     "exchange": "perp",
     "base": "usd",
@@ -2749,6 +2772,14 @@
     "quanto": false,
     "url": "https://bingx.com/en/perpetual/NCFXUSD2DKK-USDT/"
   },
+  "NCFXUSD2IDR-USDT": {
+    "exchange": "perp",
+    "base": "usd",
+    "quote": "indonesian-rupiah",
+    "settlement": "tether",
+    "quanto": false,
+    "url": "https://bingx.com/en/perpetual/NCFXUSD2IDR-USDT/"
+  },
   "NCFXUSD2ILS-USDT": {
     "exchange": "perp",
     "base": "usd",
@@ -2756,6 +2787,14 @@
     "settlement": "tether",
     "quanto": false,
     "url": "https://bingx.com/en/perpetual/NCFXUSD2ILS-USDT/"
+  },
+  "NCFXUSD2INR-USDT": {
+    "exchange": "perp",
+    "base": "usd",
+    "quote": "indian-rupee",
+    "settlement": "tether",
+    "quanto": false,
+    "url": "https://bingx.com/en/perpetual/NCFXUSD2INR-USDT/"
   },
   "NCFXUSD2JPY-USDT": {
     "exchange": "perp",
