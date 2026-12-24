@@ -15,12 +15,11 @@ sys.path.insert(0, str(ROOT / 'scripts'))
 import gtrade  # noqa: E402  # pyright: ignore[reportMissingImports]
 
 
-def chain(pairs: list[list], vaults: dict[str, list[list]], inactive: tuple[str, ...] = (),
+def chain(pairs: list[list], vaults: dict[str, list[str]], inactive: tuple[str, ...] = (),
           trading_state: int = 0) -> dict:
   """A minimal recorded chain: `pairs` as `[from, to, group, maxLeverage]`, each vault's
-  open-interest caps; `inactive` names the
-  collateral symbols the backend reports `isActive` false; `trading_state` 1 is a
-  close-only chain."""
+  open-interest caps; `inactive` names the collateral symbols the backend reports
+  `isActive` false; `trading_state` 1 is a close-only chain."""
   return {
     'refreshed': None, 'trading_state': trading_state, 'groups': ['crypto'], 'pairs': pairs,
     'collaterals': [{'symbol': s, 'address': a, 'active': s not in inactive, 'pairs': rows} for (s, a), rows in

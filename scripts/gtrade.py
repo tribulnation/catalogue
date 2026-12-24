@@ -42,7 +42,8 @@ A pair is listed in a vault when:
 A delisted pair keeps its instruments too, marked `delisted` (and without a `url`), because
 trades opened before can still be open. One whose ticker is not mapped is skipped. For the
 same reason, an instrument in the committed file is never removed: one that no longer meets
-the two conditions, such as a pair whose cap drops to 0, is marked `delisted`.
+the two conditions, such as a pair whose cap drops to 0, is marked `delisted`. Those are
+carried over from the committed file, so `--check` does not cover them.
 
 A vault that takes no new trades keeps its instruments the same way: every vault of a chain
 whose `tradingState` is not 0 (MegaETH is close-only, 1, since 2026-09-28), one whose
@@ -301,8 +302,9 @@ def findings(old: Mapping[str, Any], new: Mapping[str, Any]) -> list[dict]:
   """How the regenerated file differs from the committed one, as maintenance findings
   (`--report-json`), each with the draft that regenerating would apply.
 
-  An added id is `untranslated-market`, a flipped `delisted` flag `stale-listing` or `delisted-live`, and any other changed field
-  (base, quote, settlement, quanto) `base-quote`.
+  An added id is `untranslated-market`, a flipped `delisted` flag `stale-listing` or
+  `delisted-live`, and any other changed field (base, quote, settlement, quanto)
+  `base-quote`.
   """
   file = 'data/instruments/perpetual/gtrade.json'
   out = []
