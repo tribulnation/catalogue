@@ -1,0 +1,19 @@
+{
+  "id": "audm",
+  "display_name": "AUDM",
+  "symbol": "AUDM",
+  "category": "stablecoin",
+  "about": {
+    "en": "AUDM is an Australian dollar stablecoin issued by Macropod under an Australian Financial Services Licence (AFSL 566313). Each token is backed by Australian dollars held in trust and is redeemable 1:1 through the Macropod platform. It is an ERC-20 token on Ethereum at 0x081599E4936D12c46Bd48913B2329115Cd26cbdd, and is also deployed on Base and Solana."
+  },
+  "pegged_to": {
+    "asset": "australian-dollar"
+  },
+  "urls": {
+    "Website": "https://www.macropod.com/"
+  },
+  "external": {
+    "coingecko": "macropod",
+    "coinmarketcap": "38981"
+  }
+}

@@ -6,6 +6,13 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/0g-usdt-swap"
   },
+  "0G-USD_UM_XPERP-310905": {
+    "exchange": "perp",
+    "base": "zero-gravity",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/0g-usd_um_xperp-5yearly"
+  },
   "1INCH-USDT-SWAP": {
     "exchange": "perp",
     "base": "1inch",
@@ -34,6 +41,13 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/aaoi-usdt-swap"
   },
+  "AAOI-USD_UM_XPERP-310711": {
+    "exchange": "perp",
+    "base": "applied-optoelectronics",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/aaoi-usd_um_xperp-5yearly"
+  },
   "AAPL-USDT-SWAP": {
     "exchange": "perp",
     "base": "apple",
@@ -41,12 +55,26 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/aapl-usdt-swap"
   },
+  "AAPL-USD_UM_XPERP-310613": {
+    "exchange": "perp",
+    "base": "apple",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/aapl-usd_um_xperp-5yearly"
+  },
   "AAVE-USDT-SWAP": {
     "exchange": "perp",
     "base": "aave",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/aave-usdt-swap"
+  },
+  "AAVE-USD_UM_XPERP-310704": {
+    "exchange": "perp",
+    "base": "aave",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/aave-usd_um_xperp-5yearly"
   },
   "ABBV-USDT-SWAP": {
     "exchange": "perp",
@@ -76,12 +104,26 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/act-usdt-swap"
   },
+  "ACT-USD_UM_XPERP-310704": {
+    "exchange": "perp",
+    "base": "act-i-the-ai-prophecy",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/act-usd_um_xperp-5yearly"
+  },
   "ACU-USDT-SWAP": {
     "exchange": "perp",
     "base": "acurast",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/acu-usdt-swap"
+  },
+  "ACU-USD_UM_XPERP-310822": {
+    "exchange": "perp",
+    "base": "acurast",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/acu-usd_um_xperp-5yearly"
   },
   "ADA-USD-SWAP": {
     "exchange": "perp",
@@ -97,12 +139,33 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/ada-usdt-swap"
   },
+  "ADA-USD_UM_XPERP-310404": {
+    "exchange": "perp",
+    "base": "cardano",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/ada-usd_um_xperp-5yearly"
+  },
   "ADBE-USDT-SWAP": {
     "exchange": "perp",
     "base": "adobe",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/adbe-usdt-swap"
+  },
+  "ADBE-USD_UM_XPERP-311003": {
+    "exchange": "perp",
+    "base": "adobe",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/adbe-usd_um_xperp-5yearly"
+  },
+  "ADI-USDT-SWAP": {
+    "exchange": "perp",
+    "base": "analog-devices",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.okx.com/trade-swap/adi-usdt-swap"
   },
   "AEHR-USDT-SWAP": {
     "exchange": "perp",
@@ -118,12 +181,26 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/aeon-usdt-swap"
   },
+  "AEON-USD_UM_XPERP-310801": {
+    "exchange": "perp",
+    "base": "aeon-xyz",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/aeon-usd_um_xperp-5yearly"
+  },
   "AERO-USDT-SWAP": {
     "exchange": "perp",
     "base": "aerodrome",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/aero-usdt-swap"
+  },
+  "AERO-USD_UM_XPERP-310912": {
+    "exchange": "perp",
+    "base": "aerodrome",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/aero-usd_um_xperp-5yearly"
   },
   "AEVO-USDT-SWAP": {
     "exchange": "perp",
@@ -139,12 +216,33 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/agld-usdt-swap"
   },
+  "AGLD-USD_UM_XPERP-310926": {
+    "exchange": "perp",
+    "base": "adventure-gold",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/agld-usd_um_xperp-5yearly"
+  },
+  "AGPU-USDT-SWAP": {
+    "exchange": "perp",
+    "base": "axe-compute",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.okx.com/trade-swap/agpu-usdt-swap"
+  },
   "AI-USDT-SWAP": {
     "exchange": "perp",
     "base": "gensyn",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/ai-usdt-swap"
+  },
+  "AI-USD_UM_XPERP-310704": {
+    "exchange": "perp",
+    "base": "gensyn",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/ai-usd_um_xperp-5yearly"
   },
   "AIXBT-USDT-SWAP": {
     "exchange": "perp",
@@ -167,12 +265,26 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/alab-usdt-swap"
   },
+  "ALAB-USD_UM_XPERP-311031": {
+    "exchange": "perp",
+    "base": "astera-labs",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/alab-usd_um_xperp-5yearly"
+  },
   "ALGO-USDT-SWAP": {
     "exchange": "perp",
     "base": "algorand",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/algo-usdt-swap"
+  },
+  "ALGO-USD_UM_XPERP-310711": {
+    "exchange": "perp",
+    "base": "algorand",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/algo-usd_um_xperp-5yearly"
   },
   "ALLO-USDT-SWAP": {
     "exchange": "perp",
@@ -181,12 +293,26 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/allo-usdt-swap"
   },
+  "ALLO-USD_UM_XPERP-310718": {
+    "exchange": "perp",
+    "base": "allora",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/allo-usd_um_xperp-5yearly"
+  },
   "AMAT-USDT-SWAP": {
     "exchange": "perp",
     "base": "applied-materials",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/amat-usdt-swap"
+  },
+  "AMAT-USD_UM_XPERP-310926": {
+    "exchange": "perp",
+    "base": "applied-materials",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/amat-usd_um_xperp-5yearly"
   },
   "AMC-USDT-SWAP": {
     "exchange": "perp",
@@ -202,6 +328,20 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/amd-usdt-swap"
   },
+  "AMD-USD_UM_XPERP-310711": {
+    "exchange": "perp",
+    "base": "advanced-micro-devices",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/amd-usd_um_xperp-5yearly"
+  },
+  "AMDL-USDT-SWAP": {
+    "exchange": "perp",
+    "base": "graniteshares-2x-long-amd-daily-etf",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.okx.com/trade-swap/amdl-usdt-swap"
+  },
   "AMGN-USDT-SWAP": {
     "exchange": "perp",
     "base": "amgen",
@@ -216,6 +356,20 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/amzn-usdt-swap"
   },
+  "AMZN-USD_UM_XPERP-310613": {
+    "exchange": "perp",
+    "base": "amazon",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/amzn-usd_um_xperp-5yearly"
+  },
+  "ANDD-USDT-SWAP": {
+    "exchange": "perp",
+    "base": "leverage-shares-2x-short-anthropic-daily-etf",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.okx.com/trade-swap/andd-usdt-swap"
+  },
   "ANIME-USDT-SWAP": {
     "exchange": "perp",
     "base": "animecoin",
@@ -223,12 +377,40 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/anime-usdt-swap"
   },
+  "ANTHROPIC-USDT-SWAP": {
+    "exchange": "perp",
+    "base": "anthropic",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.okx.com/trade-swap/anthropic-usdt-swap"
+  },
+  "ANTHROPIC-USD_UM_XPERP-310912": {
+    "exchange": "perp",
+    "base": "anthropic",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/anthropic-usd_um_xperp-5yearly"
+  },
+  "ANUU-USDT-SWAP": {
+    "exchange": "perp",
+    "base": "leverage-shares-2x-long-anthropic-daily-etf",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.okx.com/trade-swap/anuu-usdt-swap"
+  },
   "APE-USDT-SWAP": {
     "exchange": "perp",
     "base": "apecoin",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/ape-usdt-swap"
+  },
+  "APE-USD_UM_XPERP-311003": {
+    "exchange": "perp",
+    "base": "apecoin",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/ape-usd_um_xperp-5yearly"
   },
   "API3-USDT-SWAP": {
     "exchange": "perp",
@@ -251,12 +433,26 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/app-usdt-swap"
   },
+  "APP-USD_UM_XPERP-311003": {
+    "exchange": "perp",
+    "base": "applovin",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/app-usd_um_xperp-5yearly"
+  },
   "APR-USDT-SWAP": {
     "exchange": "perp",
     "base": "apriori",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/apr-usdt-swap"
+  },
+  "APR-USD_UM_XPERP-310815": {
+    "exchange": "perp",
+    "base": "apriori",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/apr-usd_um_xperp-5yearly"
   },
   "APT-USDT-SWAP": {
     "exchange": "perp",
@@ -265,6 +461,13 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/apt-usdt-swap"
   },
+  "APT-USD_UM_XPERP-310815": {
+    "exchange": "perp",
+    "base": "aptos",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/apt-usd_um_xperp-5yearly"
+  },
   "AR-USDT-SWAP": {
     "exchange": "perp",
     "base": "arweave",
@@ -272,12 +475,26 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/ar-usdt-swap"
   },
+  "AR-USD_UM_XPERP-310926": {
+    "exchange": "perp",
+    "base": "arweave",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/ar-usd_um_xperp-5yearly"
+  },
   "ARB-USDT-SWAP": {
     "exchange": "perp",
     "base": "arbitrum",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/arb-usdt-swap"
+  },
+  "ARB-USD_UM_XPERP-310815": {
+    "exchange": "perp",
+    "base": "arbitrum",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/arb-usd_um_xperp-5yearly"
   },
   "ARKM-USDT-SWAP": {
     "exchange": "perp",
@@ -293,12 +510,26 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/arm-usdt-swap"
   },
+  "ARM-USD_UM_XPERP-310822": {
+    "exchange": "perp",
+    "base": "arm-holdings-adr",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/arm-usd_um_xperp-5yearly"
+  },
   "ARX-USDT-SWAP": {
     "exchange": "perp",
     "base": "arcium",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/arx-usdt-swap"
+  },
+  "ARX-USD_UM_XPERP-310627": {
+    "exchange": "perp",
+    "base": "arcium",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/arx-usd_um_xperp-5yearly"
   },
   "ASML-USDT-SWAP": {
     "exchange": "perp",
@@ -307,6 +538,13 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/asml-usdt-swap"
   },
+  "ASML-USD_UM_XPERP-311031": {
+    "exchange": "perp",
+    "base": "asml-holding",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/asml-usd_um_xperp-5yearly"
+  },
   "ASTER-USDT-SWAP": {
     "exchange": "perp",
     "base": "aster",
@@ -314,12 +552,26 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/aster-usdt-swap"
   },
+  "ASTER-USD_UM_XPERP-310829": {
+    "exchange": "perp",
+    "base": "aster",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/aster-usd_um_xperp-5yearly"
+  },
   "ASTS-USDT-SWAP": {
     "exchange": "perp",
     "base": "ast-spacemobile",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/asts-usdt-swap"
+  },
+  "ASTS-USD_UM_XPERP-310926": {
+    "exchange": "perp",
+    "base": "ast-spacemobile",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/asts-usd_um_xperp-5yearly"
   },
   "AT-USDT-SWAP": {
     "exchange": "perp",
@@ -342,6 +594,13 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/atom-usdt-swap"
   },
+  "ATOM-USD_UM_XPERP-310912": {
+    "exchange": "perp",
+    "base": "cosmos",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/atom-usd_um_xperp-5yearly"
+  },
   "AUCTION-USDT-SWAP": {
     "exchange": "perp",
     "base": "auction",
@@ -356,12 +615,26 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/avax-usdt-swap"
   },
+  "AVAX-USD_UM_XPERP-310530": {
+    "exchange": "perp",
+    "base": "avalanche",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/avax-usd_um_xperp-5yearly"
+  },
   "AVGO-USDT-SWAP": {
     "exchange": "perp",
     "base": "broadcom",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/avgo-usdt-swap"
+  },
+  "AVGO-USD_UM_XPERP-310829": {
+    "exchange": "perp",
+    "base": "broadcom",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/avgo-usd_um_xperp-5yearly"
   },
   "AVNT-USDT-SWAP": {
     "exchange": "perp",
@@ -370,12 +643,26 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/avnt-usdt-swap"
   },
+  "AVNT-USD_UM_XPERP-310815": {
+    "exchange": "perp",
+    "base": "avantis",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/avnt-usd_um_xperp-5yearly"
+  },
   "AXIS-USDT-SWAP": {
     "exchange": "perp",
     "base": "axis-robotics",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/axis-usdt-swap"
+  },
+  "AXIS-USD_UM_XPERP-311024": {
+    "exchange": "perp",
+    "base": "axis-robotics",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/axis-usd_um_xperp-5yearly"
   },
   "AXS-USDT-SWAP": {
     "exchange": "perp",
@@ -384,12 +671,26 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/axs-usdt-swap"
   },
+  "AXS-USD_UM_XPERP-311010": {
+    "exchange": "perp",
+    "base": "axie-infinity",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/axs-usd_um_xperp-5yearly"
+  },
   "AXTI-USDT-SWAP": {
     "exchange": "perp",
     "base": "axt",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/axti-usdt-swap"
+  },
+  "AXTI-USD_UM_XPERP-310822": {
+    "exchange": "perp",
+    "base": "axt",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/axti-usd_um_xperp-5yearly"
   },
   "AZTEC-USDT-SWAP": {
     "exchange": "perp",
@@ -433,12 +734,26 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/based-usdt-swap"
   },
+  "BASED-USD_UM_XPERP-310704": {
+    "exchange": "perp",
+    "base": "based",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/based-usd_um_xperp-5yearly"
+  },
   "BAT-USDT-SWAP": {
     "exchange": "perp",
     "base": "basic-attention-token",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/bat-usdt-swap"
+  },
+  "BAT-USD_UM_XPERP-311024": {
+    "exchange": "perp",
+    "base": "basic-attention-token",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/bat-usd_um_xperp-5yearly"
   },
   "BB-USDT-SWAP": {
     "exchange": "perp",
@@ -461,6 +776,13 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/bch-usdt-swap"
   },
+  "BCH-USD_UM_XPERP-310530": {
+    "exchange": "perp",
+    "base": "bitcoin-cash",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/bch-usd_um_xperp-5yearly"
+  },
   "BE-USDT-SWAP": {
     "exchange": "perp",
     "base": "bloom-energy",
@@ -468,12 +790,26 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/be-usdt-swap"
   },
+  "BE-USD_UM_XPERP-310829": {
+    "exchange": "perp",
+    "base": "bloom-energy",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/be-usd_um_xperp-5yearly"
+  },
   "BEAT-USDT-SWAP": {
     "exchange": "perp",
     "base": "audiera",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/beat-usdt-swap"
+  },
+  "BEAT-USD_UM_XPERP-310620": {
+    "exchange": "perp",
+    "base": "audiera",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/beat-usd_um_xperp-5yearly"
   },
   "BERA-USDT-SWAP": {
     "exchange": "perp",
@@ -489,12 +825,33 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/bico-usdt-swap"
   },
+  "BICO-USD_UM_XPERP-310704": {
+    "exchange": "perp",
+    "base": "biconomy",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/bico-usd_um_xperp-5yearly"
+  },
+  "BIDU-USDT-SWAP": {
+    "exchange": "perp",
+    "base": "baidu-adr",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.okx.com/trade-swap/bidu-usdt-swap"
+  },
   "BIGTIME-USDT-SWAP": {
     "exchange": "perp",
     "base": "big-time",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/bigtime-usdt-swap"
+  },
+  "BILI-USDT-SWAP": {
+    "exchange": "perp",
+    "base": "bilibili-adr",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.okx.com/trade-swap/bili-usdt-swap"
   },
   "BILL-USDT-SWAP": {
     "exchange": "perp",
@@ -503,12 +860,33 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/bill-usdt-swap"
   },
+  "BILL-USD_UM_XPERP-310718": {
+    "exchange": "perp",
+    "base": "billions-network",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/bill-usd_um_xperp-5yearly"
+  },
   "BIO-USDT-SWAP": {
     "exchange": "perp",
     "base": "bio-protocol",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/bio-usdt-swap"
+  },
+  "BIO-USD_UM_XPERP-310808": {
+    "exchange": "perp",
+    "base": "bio-protocol",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/bio-usd_um_xperp-5yearly"
+  },
+  "BITO-USDT-SWAP": {
+    "exchange": "perp",
+    "base": "proshares-bitcoin-etf",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.okx.com/trade-swap/bito-usdt-swap"
   },
   "BLEND-USDT-SWAP": {
     "exchange": "perp",
@@ -524,6 +902,13 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/blur-usdt-swap"
   },
+  "BLUR-USD_UM_XPERP-311017": {
+    "exchange": "perp",
+    "base": "blur",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/blur-usd_um_xperp-5yearly"
+  },
   "BMNR-USDT-SWAP": {
     "exchange": "perp",
     "base": "bitmine-immersion-technologies",
@@ -531,12 +916,26 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/bmnr-usdt-swap"
   },
+  "BMNR-USD_UM_XPERP-310822": {
+    "exchange": "perp",
+    "base": "bitmine-immersion-technologies",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/bmnr-usd_um_xperp-5yearly"
+  },
   "BNB-USDT-SWAP": {
     "exchange": "perp",
     "base": "bnb",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/bnb-usdt-swap"
+  },
+  "BNB-USD_UM_XPERP-310523": {
+    "exchange": "perp",
+    "base": "bnb",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/bnb-usd_um_xperp-5yearly"
   },
   "BOME-USDT-SWAP": {
     "exchange": "perp",
@@ -551,6 +950,13 @@
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/bonk-usdt-swap"
+  },
+  "BONK-USD_UM_XPERP-310725": {
+    "exchange": "perp",
+    "base": "bonk",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/bonk-usd_um_xperp-5yearly"
   },
   "BOT-USDT-SWAP": {
     "exchange": "perp",
@@ -573,6 +979,20 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/brev-usdt-swap"
   },
+  "BRKB-USDT-SWAP": {
+    "exchange": "perp",
+    "base": "berkshire-hathaway-class-b",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.okx.com/trade-swap/brkb-usdt-swap"
+  },
+  "BRKB-USD_UM_XPERP-311205": {
+    "exchange": "perp",
+    "base": "berkshire-hathaway-class-b",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/brkb-usd_um_xperp-5yearly"
+  },
   "BSB-USDT-SWAP": {
     "exchange": "perp",
     "base": "block-street",
@@ -580,12 +1000,26 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/bsb-usdt-swap"
   },
+  "BSB-USD_UM_XPERP-310718": {
+    "exchange": "perp",
+    "base": "block-street",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/bsb-usd_um_xperp-5yearly"
+  },
   "BSP-USDT-SWAP": {
     "exchange": "perp",
     "base": "bending-spoons",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/bsp-usdt-swap"
+  },
+  "BSP-USD_UM_XPERP-311017": {
+    "exchange": "perp",
+    "base": "bending-spoons",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/bsp-usd_um_xperp-5yearly"
   },
   "BTC-USD-SWAP": {
     "exchange": "perp",
@@ -601,12 +1035,26 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/btc-usdt-swap"
   },
+  "BTC-USD_UM_XPERP-310404": {
+    "exchange": "perp",
+    "base": "bitcoin",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/btc-usd_um_xperp-5yearly"
+  },
   "BTW-USDT-SWAP": {
     "exchange": "perp",
     "base": "bitway",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/btw-usdt-swap"
+  },
+  "BTW-USD_UM_XPERP-311024": {
+    "exchange": "perp",
+    "base": "bitway",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/btw-usd_um_xperp-5yearly"
   },
   "BWET-USDT-SWAP": {
     "exchange": "perp",
@@ -622,12 +1070,26 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/bx-usdt-swap"
   },
+  "BYD-USDT-SWAP": {
+    "exchange": "perp",
+    "base": "byd",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.okx.com/trade-swap/byd-usdt-swap"
+  },
   "BZ-USDT-SWAP": {
     "exchange": "perp",
     "base": "brent",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/bz-usdt-swap"
+  },
+  "BZ-USD_UM_XPERP-310509": {
+    "exchange": "perp",
+    "base": "brent",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/bz-usd_um_xperp-5yearly"
   },
   "CAP-USDT-SWAP": {
     "exchange": "perp",
@@ -636,6 +1098,13 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/cap-usdt-swap"
   },
+  "CAP-USD_UM_XPERP-310704": {
+    "exchange": "perp",
+    "base": "cap",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/cap-usd_um_xperp-5yearly"
+  },
   "CASHCAT-USDT-SWAP": {
     "exchange": "perp",
     "base": "cash-cat",
@@ -643,12 +1112,33 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/cashcat-usdt-swap"
   },
+  "CASHCAT-USD_UM_XPERP-310926": {
+    "exchange": "perp",
+    "base": "cash-cat",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/cashcat-usd_um_xperp-5yearly"
+  },
+  "CATERPILLAR-USDT-SWAP": {
+    "exchange": "perp",
+    "base": "caterpillar",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.okx.com/trade-swap/caterpillar-usdt-swap"
+  },
   "CBRS-USDT-SWAP": {
     "exchange": "perp",
     "base": "cerebras-systems",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/cbrs-usdt-swap"
+  },
+  "CBRS-USD_UM_XPERP-310704": {
+    "exchange": "perp",
+    "base": "cerebras-systems",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/cbrs-usd_um_xperp-5yearly"
   },
   "CC-USDT-SWAP": {
     "exchange": "perp",
@@ -678,6 +1168,13 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/cfx-usdt-swap"
   },
+  "CFX-USD_UM_XPERP-310926": {
+    "exchange": "perp",
+    "base": "conflux",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/cfx-usd_um_xperp-5yearly"
+  },
   "CGNX-USDT-SWAP": {
     "exchange": "perp",
     "base": "cognex",
@@ -691,6 +1188,13 @@
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/chip-usdt-swap"
+  },
+  "CHIP-USD_UM_XPERP-310822": {
+    "exchange": "perp",
+    "base": "usd-ai",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/chip-usd_um_xperp-5yearly"
   },
   "CHZ-USDT-SWAP": {
     "exchange": "perp",
@@ -713,12 +1217,26 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/cl-usdt-swap"
   },
+  "CL-USD_UM_XPERP-310509": {
+    "exchange": "perp",
+    "base": "west-texas-intermediate",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/cl-usd_um_xperp-5yearly"
+  },
   "CNPY-USDT-SWAP": {
     "exchange": "perp",
     "base": "canopy",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/cnpy-usdt-swap"
+  },
+  "CNPY-USD_UM_XPERP-310926": {
+    "exchange": "perp",
+    "base": "canopy",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/cnpy-usd_um_xperp-5yearly"
   },
   "COAI-USDT-SWAP": {
     "exchange": "perp",
@@ -734,12 +1252,26 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/cohr-usdt-swap"
   },
+  "COHR-USD_UM_XPERP-310919": {
+    "exchange": "perp",
+    "base": "coherent-corp",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/cohr-usd_um_xperp-5yearly"
+  },
   "COIN-USDT-SWAP": {
     "exchange": "perp",
     "base": "coinbase",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/coin-usdt-swap"
+  },
+  "COIN-USD_UM_XPERP-310801": {
+    "exchange": "perp",
+    "base": "coinbase",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/coin-usd_um_xperp-5yearly"
   },
   "COMP-USDT-SWAP": {
     "exchange": "perp",
@@ -755,6 +1287,13 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/core-usdt-swap"
   },
+  "CORE-USD_UM_XPERP-310926": {
+    "exchange": "perp",
+    "base": "core",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/core-usd_um_xperp-5yearly"
+  },
   "COST-USDT-SWAP": {
     "exchange": "perp",
     "base": "costco-wholesale",
@@ -769,6 +1308,13 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/cp-usdt-swap"
   },
+  "CP-USD_UM_XPERP-310905": {
+    "exchange": "perp",
+    "base": "cluster-protocol",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/cp-usd_um_xperp-5yearly"
+  },
   "CRCL-USDT-SWAP": {
     "exchange": "perp",
     "base": "circle-internet-group",
@@ -776,12 +1322,26 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/crcl-usdt-swap"
   },
+  "CRCL-USD_UM_XPERP-310704": {
+    "exchange": "perp",
+    "base": "circle-internet-group",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/crcl-usd_um_xperp-5yearly"
+  },
   "CRDO-USDT-SWAP": {
     "exchange": "perp",
     "base": "credo-technology-group",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/crdo-usdt-swap"
+  },
+  "CRDO-USD_UM_XPERP-310926": {
+    "exchange": "perp",
+    "base": "credo-technology-group",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/crdo-usd_um_xperp-5yearly"
   },
   "CRM-USDT-SWAP": {
     "exchange": "perp",
@@ -811,12 +1371,26 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/crv-usdt-swap"
   },
+  "CRV-USD_UM_XPERP-310815": {
+    "exchange": "perp",
+    "base": "curve-dao",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/crv-usd_um_xperp-5yearly"
+  },
   "CRWD-USDT-SWAP": {
     "exchange": "perp",
     "base": "crowdstrike",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/crwd-usdt-swap"
+  },
+  "CRWD-USD_UM_XPERP-311212": {
+    "exchange": "perp",
+    "base": "crowdstrike",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/crwd-usd_um_xperp-5yearly"
   },
   "CRWV-USDT-SWAP": {
     "exchange": "perp",
@@ -825,6 +1399,13 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/crwv-usdt-swap"
   },
+  "CRWV-USD_UM_XPERP-310822": {
+    "exchange": "perp",
+    "base": "coreweave",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/crwv-usd_um_xperp-5yearly"
+  },
   "CSCO-USDT-SWAP": {
     "exchange": "perp",
     "base": "cisco",
@@ -832,12 +1413,33 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/csco-usdt-swap"
   },
+  "CSOPSAMSUNG2L-USDT-SWAP": {
+    "exchange": "perp",
+    "base": "csop-samsung-electronics-daily-2x",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.okx.com/trade-swap/csopsamsung2l-usdt-swap"
+  },
+  "CSOPSKHYNIX2L-USDT-SWAP": {
+    "exchange": "perp",
+    "base": "csop-sk-hynix-daily-2x",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.okx.com/trade-swap/csopskhynix2l-usdt-swap"
+  },
   "CT-USDT-SWAP": {
     "exchange": "perp",
     "base": "concrete",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/ct-usdt-swap"
+  },
+  "CT-USD_UM_XPERP-311003": {
+    "exchange": "perp",
+    "base": "concrete",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/ct-usd_um_xperp-5yearly"
   },
   "CVNA-USDT-SWAP": {
     "exchange": "perp",
@@ -853,12 +1455,33 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/cvx-usdt-swap"
   },
+  "CXMT-USDT-SWAP": {
+    "exchange": "perp",
+    "base": "cxmt",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.okx.com/trade-swap/cxmt-usdt-swap"
+  },
+  "CXMT-USD_UM_XPERP-311017": {
+    "exchange": "perp",
+    "base": "cxmt",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/cxmt-usd_um_xperp-5yearly"
+  },
   "CYPH-USDT-SWAP": {
     "exchange": "perp",
     "base": "cypherpunk-technologies",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/cyph-usdt-swap"
+  },
+  "DAMD-USDT-SWAP": {
+    "exchange": "perp",
+    "base": "defiance-daily-target-2x-short-amd-etf",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.okx.com/trade-swap/damd-usdt-swap"
   },
   "DASH-USDT-SWAP": {
     "exchange": "perp",
@@ -867,12 +1490,40 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/dash-usdt-swap"
   },
+  "DASH-USD_UM_XPERP-310829": {
+    "exchange": "perp",
+    "base": "dash",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/dash-usd_um_xperp-5yearly"
+  },
+  "DATA-USDT-SWAP": {
+    "exchange": "perp",
+    "base": "story",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.okx.com/trade-swap/data-usdt-swap"
+  },
+  "DATA-USD_UM_XPERP-311003": {
+    "exchange": "perp",
+    "base": "story",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/data-usd_um_xperp-5yearly"
+  },
   "DDOG-USDT-SWAP": {
     "exchange": "perp",
     "base": "datadog",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/ddog-usdt-swap"
+  },
+  "DDOG-USD_UM_XPERP-311114": {
+    "exchange": "perp",
+    "base": "datadog",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/ddog-usd_um_xperp-5yearly"
   },
   "DELL-USDT-SWAP": {
     "exchange": "perp",
@@ -881,12 +1532,40 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/dell-usdt-swap"
   },
+  "DELL-USD_UM_XPERP-310822": {
+    "exchange": "perp",
+    "base": "dell-technologies",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/dell-usd_um_xperp-5yearly"
+  },
   "DGAI-USDT-SWAP": {
     "exchange": "perp",
     "base": "dgrid-ai",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/dgai-usdt-swap"
+  },
+  "DGAI-USD_UM_XPERP-310919": {
+    "exchange": "perp",
+    "base": "dgrid-ai",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/dgai-usd_um_xperp-5yearly"
+  },
+  "DIS-USDT-SWAP": {
+    "exchange": "perp",
+    "base": "walt-disney",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.okx.com/trade-swap/dis-usdt-swap"
+  },
+  "DJT-USDT-SWAP": {
+    "exchange": "perp",
+    "base": "trump-media-technology-group",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.okx.com/trade-swap/djt-usdt-swap"
   },
   "DKNG-USDT-SWAP": {
     "exchange": "perp",
@@ -902,6 +1581,13 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/dna-usdt-swap"
   },
+  "DNA-USD_UM_XPERP-311017": {
+    "exchange": "perp",
+    "base": "neosoul",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/dna-usd_um_xperp-5yearly"
+  },
   "DOGE-USD-SWAP": {
     "exchange": "perp",
     "base": "dogecoin",
@@ -916,6 +1602,13 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/doge-usdt-swap"
   },
+  "DOGE-USD_UM_XPERP-310404": {
+    "exchange": "perp",
+    "base": "dogecoin",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/doge-usd_um_xperp-5yearly"
+  },
   "DOOD-USDT-SWAP": {
     "exchange": "perp",
     "base": "doodles",
@@ -923,12 +1616,26 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/dood-usdt-swap"
   },
+  "DOOD-USD_UM_XPERP-311024": {
+    "exchange": "perp",
+    "base": "doodles",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/dood-usd_um_xperp-5yearly"
+  },
   "DOS-USDT-SWAP": {
     "exchange": "perp",
     "base": "dappos",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/dos-usdt-swap"
+  },
+  "DOS-USD_UM_XPERP-310815": {
+    "exchange": "perp",
+    "base": "dappos",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/dos-usd_um_xperp-5yearly"
   },
   "DOT-USD-SWAP": {
     "exchange": "perp",
@@ -944,6 +1651,13 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/dot-usdt-swap"
   },
+  "DOT-USD_UM_XPERP-310808": {
+    "exchange": "perp",
+    "base": "polkadot",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/dot-usd_um_xperp-5yearly"
+  },
   "DRAM-USDT-SWAP": {
     "exchange": "perp",
     "base": "roundhill-memory-etf",
@@ -951,12 +1665,26 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/dram-usdt-swap"
   },
+  "DRAM-USD_UM_XPERP-310627": {
+    "exchange": "perp",
+    "base": "roundhill-memory-etf",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/dram-usd_um_xperp-5yearly"
+  },
   "DYDX-USDT-SWAP": {
     "exchange": "perp",
     "base": "dydx",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/dydx-usdt-swap"
+  },
+  "DYDX-USD_UM_XPERP-310822": {
+    "exchange": "perp",
+    "base": "dydx",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/dydx-usd_um_xperp-5yearly"
   },
   "EDEN-USDT-SWAP": {
     "exchange": "perp",
@@ -972,12 +1700,26 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/edge-usdt-swap"
   },
+  "EDGE-USD_UM_XPERP-310822": {
+    "exchange": "perp",
+    "base": "edgex",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/edge-usd_um_xperp-5yearly"
+  },
   "EGLD-USDT-SWAP": {
     "exchange": "perp",
     "base": "multiversx",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/egld-usdt-swap"
+  },
+  "EIDO-USDT-SWAP": {
+    "exchange": "perp",
+    "base": "ishares-msci-indonesia-etf",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.okx.com/trade-swap/eido-usdt-swap"
   },
   "EIGEN-USDT-SWAP": {
     "exchange": "perp",
@@ -986,12 +1728,26 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/eigen-usdt-swap"
   },
+  "EIGEN-USD_UM_XPERP-311003": {
+    "exchange": "perp",
+    "base": "eigen-layer",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/eigen-usd_um_xperp-5yearly"
+  },
   "ENA-USDT-SWAP": {
     "exchange": "perp",
     "base": "ethena",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/ena-usdt-swap"
+  },
+  "ENA-USD_UM_XPERP-310613": {
+    "exchange": "perp",
+    "base": "ethena",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/ena-usd_um_xperp-5yearly"
   },
   "ENJ-USDT-SWAP": {
     "exchange": "perp",
@@ -1014,12 +1770,33 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/enso-usdt-swap"
   },
+  "ENSO-USD_UM_XPERP-310822": {
+    "exchange": "perp",
+    "base": "enso",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/enso-usd_um_xperp-5yearly"
+  },
+  "EQT-USDT-SWAP": {
+    "exchange": "perp",
+    "base": "eqt",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.okx.com/trade-swap/eqt-usdt-swap"
+  },
   "ESP-USDT-SWAP": {
     "exchange": "perp",
     "base": "espresso",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/esp-usdt-swap"
+  },
+  "ESP-USD_UM_XPERP-310801": {
+    "exchange": "perp",
+    "base": "espresso",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/esp-usd_um_xperp-5yearly"
   },
   "ETC-USD-SWAP": {
     "exchange": "perp",
@@ -1035,6 +1812,13 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/etc-usdt-swap"
   },
+  "ETC-USD_UM_XPERP-310808": {
+    "exchange": "perp",
+    "base": "ethereum-classic",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/etc-usd_um_xperp-5yearly"
+  },
   "ETH-USD-SWAP": {
     "exchange": "perp",
     "base": "ethereum",
@@ -1049,12 +1833,26 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/eth-usdt-swap"
   },
+  "ETH-USD_UM_XPERP-310404": {
+    "exchange": "perp",
+    "base": "ethereum",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/eth-usd_um_xperp-5yearly"
+  },
   "ETHFI-USDT-SWAP": {
     "exchange": "perp",
     "base": "ether-fi",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/ethfi-usdt-swap"
+  },
+  "ETHFI-USD_UM_XPERP-310822": {
+    "exchange": "perp",
+    "base": "ether-fi",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/ethfi-usd_um_xperp-5yearly"
   },
   "ETHW-USDT-SWAP": {
     "exchange": "perp",
@@ -1084,12 +1882,33 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/ewy-usdt-swap"
   },
+  "EWY-USD_UM_XPERP-310704": {
+    "exchange": "perp",
+    "base": "ishares-msci-south-korea-etf",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/ewy-usd_um_xperp-5yearly"
+  },
   "EWZ-USDT-SWAP": {
     "exchange": "perp",
     "base": "ishares-msci-brazil-etf",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/ewz-usdt-swap"
+  },
+  "EWZ-USD_UM_XPERP-311010": {
+    "exchange": "perp",
+    "base": "ishares-msci-brazil-etf",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/ewz-usd_um_xperp-5yearly"
+  },
+  "EWZS-USDT-SWAP": {
+    "exchange": "perp",
+    "base": "ishares-msci-brazil-small-cap-etf",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.okx.com/trade-swap/ewzs-usdt-swap"
   },
   "F-USDT-SWAP": {
     "exchange": "perp",
@@ -1112,6 +1931,13 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/fet-usdt-swap"
   },
+  "FET-USD_UM_XPERP-310912": {
+    "exchange": "perp",
+    "base": "fetch-ai",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/fet-usd_um_xperp-5yearly"
+  },
   "FIL-USD-SWAP": {
     "exchange": "perp",
     "base": "filecoin",
@@ -1126,6 +1952,20 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/fil-usdt-swap"
   },
+  "FIL-USD_UM_XPERP-310718": {
+    "exchange": "perp",
+    "base": "filecoin",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/fil-usd_um_xperp-5yearly"
+  },
+  "FLEX-USDT-SWAP": {
+    "exchange": "perp",
+    "base": "flex-ltd",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.okx.com/trade-swap/flex-usdt-swap"
+  },
   "FLNC-USDT-SWAP": {
     "exchange": "perp",
     "base": "fluence-energy",
@@ -1133,12 +1973,26 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/flnc-usdt-swap"
   },
+  "FLNC-USD_UM_XPERP-310919": {
+    "exchange": "perp",
+    "base": "fluence-energy",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/flnc-usd_um_xperp-5yearly"
+  },
   "FLOCK-USDT-SWAP": {
     "exchange": "perp",
     "base": "flock",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/flock-usdt-swap"
+  },
+  "FLOCK-USD_UM_XPERP-310926": {
+    "exchange": "perp",
+    "base": "flock",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/flock-usd_um_xperp-5yearly"
   },
   "FLOKI-USDT-SWAP": {
     "exchange": "perp",
@@ -1153,6 +2007,13 @@
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/flow-usdt-swap"
+  },
+  "FLY-USDT-SWAP": {
+    "exchange": "perp",
+    "base": "firefly-aerospace",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.okx.com/trade-swap/fly-usdt-swap"
   },
   "FOGO-USDT-SWAP": {
     "exchange": "perp",
@@ -1175,6 +2036,13 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/gala-usdt-swap"
   },
+  "GALA-USD_UM_XPERP-310822": {
+    "exchange": "perp",
+    "base": "gala",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/gala-usd_um_xperp-5yearly"
+  },
   "GAS-USDT-SWAP": {
     "exchange": "perp",
     "base": "neo-gas",
@@ -1196,12 +2064,33 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/gev-usdt-swap"
   },
+  "GEV-USD_UM_XPERP-311031": {
+    "exchange": "perp",
+    "base": "ge-vernova",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/gev-usd_um_xperp-5yearly"
+  },
+  "GIGADEV-USDT-SWAP": {
+    "exchange": "perp",
+    "base": "gigadevice-semiconductor",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.okx.com/trade-swap/gigadev-usdt-swap"
+  },
   "GIGGLE-USDT-SWAP": {
     "exchange": "perp",
     "base": "giggle-fund",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/giggle-usdt-swap"
+  },
+  "GILD-USDT-SWAP": {
+    "exchange": "perp",
+    "base": "gilead-sciences",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.okx.com/trade-swap/gild-usdt-swap"
   },
   "GLM-USDT-SWAP": {
     "exchange": "perp",
@@ -1216,6 +2105,13 @@
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/glw-usdt-swap"
+  },
+  "GLW-USD_UM_XPERP-310926": {
+    "exchange": "perp",
+    "base": "corning",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/glw-usd_um_xperp-5yearly"
   },
   "GME-USDT-SWAP": {
     "exchange": "perp",
@@ -1245,12 +2141,26 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/googl-usdt-swap"
   },
+  "GOOGL-USD_UM_XPERP-310613": {
+    "exchange": "perp",
+    "base": "alphabet",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/googl-usd_um_xperp-5yearly"
+  },
   "GPRO-USDT-SWAP": {
     "exchange": "perp",
     "base": "gopro",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/gpro-usdt-swap"
+  },
+  "GPRO-USD_UM_XPERP-311107": {
+    "exchange": "perp",
+    "base": "gopro",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/gpro-usd_um_xperp-5yearly"
   },
   "GPS-USDT-SWAP": {
     "exchange": "perp",
@@ -1266,12 +2176,26 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/gram-usdt-swap"
   },
+  "GRAM-USD_UM_XPERP-310620": {
+    "exchange": "perp",
+    "base": "toncoin",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/gram-usd_um_xperp-5yearly"
+  },
   "GRASS-USDT-SWAP": {
     "exchange": "perp",
     "base": "grass",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/grass-usdt-swap"
+  },
+  "GRASS-USD_UM_XPERP-310829": {
+    "exchange": "perp",
+    "base": "grass",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/grass-usd_um_xperp-5yearly"
   },
   "GRT-USDT-SWAP": {
     "exchange": "perp",
@@ -1286,6 +2210,13 @@
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/grvt-usdt-swap"
+  },
+  "GRVT-USD_UM_XPERP-310801": {
+    "exchange": "perp",
+    "base": "grvt",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/grvt-usd_um_xperp-5yearly"
   },
   "GS-USDT-SWAP": {
     "exchange": "perp",
@@ -1308,6 +2239,13 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/h-usdt-swap"
   },
+  "H-USD_UM_XPERP-310815": {
+    "exchange": "perp",
+    "base": "humanity",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/h-usd_um_xperp-5yearly"
+  },
   "H100-USDT-SWAP": {
     "exchange": "perp",
     "base": "ornn-h100-compute-price-index",
@@ -1315,12 +2253,26 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/h100-usdt-swap"
   },
+  "HANMI-USDT-SWAP": {
+    "exchange": "perp",
+    "base": "hanmi-semiconductor",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.okx.com/trade-swap/hanmi-usdt-swap"
+  },
   "HBAR-USDT-SWAP": {
     "exchange": "perp",
     "base": "hedera",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/hbar-usdt-swap"
+  },
+  "HBAR-USD_UM_XPERP-310815": {
+    "exchange": "perp",
+    "base": "hedera",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/hbar-usd_um_xperp-5yearly"
   },
   "HIMS-USDT-SWAP": {
     "exchange": "perp",
@@ -1343,12 +2295,26 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/home-usdt-swap"
   },
+  "HOME-USD_UM_XPERP-310808": {
+    "exchange": "perp",
+    "base": "defi-app",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/home-usd_um_xperp-5yearly"
+  },
   "HOOD-USDT-SWAP": {
     "exchange": "perp",
     "base": "robinhood-markets",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/hood-usdt-swap"
+  },
+  "HOOD-USD_UM_XPERP-310801": {
+    "exchange": "perp",
+    "base": "robinhood-markets",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/hood-usd_um_xperp-5yearly"
   },
   "HPE-USDT-SWAP": {
     "exchange": "perp",
@@ -1363,6 +2329,13 @@
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/huma-usdt-swap"
+  },
+  "HUMA-USD_UM_XPERP-311031": {
+    "exchange": "perp",
+    "base": "huma-finance",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/huma-usd_um_xperp-5yearly"
   },
   "HUT-USDT-SWAP": {
     "exchange": "perp",
@@ -1385,6 +2358,27 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/hype-usdt-swap"
   },
+  "HYPE-USD_UM_XPERP-310523": {
+    "exchange": "perp",
+    "base": "hyperliquid",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/hype-usd_um_xperp-5yearly"
+  },
+  "HYUNDAI-USDT-SWAP": {
+    "exchange": "perp",
+    "base": "hyundai-motor",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.okx.com/trade-swap/hyundai-usdt-swap"
+  },
+  "IBIT-USDT-SWAP": {
+    "exchange": "perp",
+    "base": "ishares-bitcoin-trust",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.okx.com/trade-swap/ibit-usdt-swap"
+  },
   "IBKR-USDT-SWAP": {
     "exchange": "perp",
     "base": "interactive-brokers-group",
@@ -1399,12 +2393,33 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/ibm-usdt-swap"
   },
+  "IBM-USD_UM_XPERP-311024": {
+    "exchange": "perp",
+    "base": "international-business-machines",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/ibm-usd_um_xperp-5yearly"
+  },
   "ICP-USDT-SWAP": {
     "exchange": "perp",
     "base": "internet-computer",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/icp-usdt-swap"
+  },
+  "ICP-USD_UM_XPERP-310711": {
+    "exchange": "perp",
+    "base": "internet-computer",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/icp-usd_um_xperp-5yearly"
+  },
+  "ILMN-USDT-SWAP": {
+    "exchange": "perp",
+    "base": "illumina",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.okx.com/trade-swap/ilmn-usdt-swap"
   },
   "IMX-USDT-SWAP": {
     "exchange": "perp",
@@ -1434,12 +2449,33 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/inj-usdt-swap"
   },
+  "INJ-USD_UM_XPERP-310711": {
+    "exchange": "perp",
+    "base": "injective",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/inj-usd_um_xperp-5yearly"
+  },
   "INTC-USDT-SWAP": {
     "exchange": "perp",
     "base": "intel",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/intc-usdt-swap"
+  },
+  "INTC-USD_UM_XPERP-310627": {
+    "exchange": "perp",
+    "base": "intel",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/intc-usd_um_xperp-5yearly"
+  },
+  "INTU-USDT-SWAP": {
+    "exchange": "perp",
+    "base": "intuit",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.okx.com/trade-swap/intu-usdt-swap"
   },
   "INTW-USDT-SWAP": {
     "exchange": "perp",
@@ -1455,12 +2491,26 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/ionq-usdt-swap"
   },
+  "IONQ-USD_UM_XPERP-310926": {
+    "exchange": "perp",
+    "base": "ionq",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/ionq-usd_um_xperp-5yearly"
+  },
   "IOST-USDT-SWAP": {
     "exchange": "perp",
     "base": "iost",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/iost-usdt-swap"
+  },
+  "IOST-USD_UM_XPERP-310919": {
+    "exchange": "perp",
+    "base": "iost",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/iost-usd_um_xperp-5yearly"
   },
   "IOTA-USDT-SWAP": {
     "exchange": "perp",
@@ -1476,12 +2526,26 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/iren-usdt-swap"
   },
+  "IREN-USD_UM_XPERP-310926": {
+    "exchange": "perp",
+    "base": "iren",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/iren-usd_um_xperp-5yearly"
+  },
   "IRYS-USDT-SWAP": {
     "exchange": "perp",
     "base": "irys",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/irys-usdt-swap"
+  },
+  "IRYS-USD_UM_XPERP-310530": {
+    "exchange": "perp",
+    "base": "irys",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/irys-usd_um_xperp-5yearly"
   },
   "ISRG-USDT-SWAP": {
     "exchange": "perp",
@@ -1497,6 +2561,27 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/iwm-usdt-swap"
   },
+  "JCT-USDT-SWAP": {
+    "exchange": "perp",
+    "base": "janction",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.okx.com/trade-swap/jct-usdt-swap"
+  },
+  "JCT-USD_UM_XPERP-311121": {
+    "exchange": "perp",
+    "base": "janction",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/jct-usd_um_xperp-5yearly"
+  },
+  "JD-USDT-SWAP": {
+    "exchange": "perp",
+    "base": "jd-com-adr",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.okx.com/trade-swap/jd-usdt-swap"
+  },
   "JELLYJELLY-USDT-SWAP": {
     "exchange": "perp",
     "base": "jelly-my-jelly",
@@ -1510,6 +2595,14 @@
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/jnj-usdt-swap"
+  },
+  "JP225-USDT-SWAP": {
+    "exchange": "perp",
+    "base": "nikkei-225-index",
+    "quote": "japanese-yen",
+    "settlement": "tether",
+    "quanto": true,
+    "url": "https://www.okx.com/trade-swap/jp225-usdt-swap"
   },
   "JPM-USDT-SWAP": {
     "exchange": "perp",
@@ -1525,12 +2618,26 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/jto-usdt-swap"
   },
+  "JTO-USD_UM_XPERP-310725": {
+    "exchange": "perp",
+    "base": "jito",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/jto-usd_um_xperp-5yearly"
+  },
   "JUP-USDT-SWAP": {
     "exchange": "perp",
     "base": "jupiter",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/jup-usdt-swap"
+  },
+  "JUP-USD_UM_XPERP-310829": {
+    "exchange": "perp",
+    "base": "jupiter",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/jup-usd_um_xperp-5yearly"
   },
   "KAITO-USDT-SWAP": {
     "exchange": "perp",
@@ -1539,12 +2646,26 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/kaito-usdt-swap"
   },
+  "KAITO-USD_UM_XPERP-310725": {
+    "exchange": "perp",
+    "base": "kaito",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/kaito-usd_um_xperp-5yearly"
+  },
   "KAT-USDT-SWAP": {
     "exchange": "perp",
     "base": "katana-network-token",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/kat-usdt-swap"
+  },
+  "KBLAMINATES-USDT-SWAP": {
+    "exchange": "perp",
+    "base": "kingboard-laminates",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.okx.com/trade-swap/kblaminates-usdt-swap"
   },
   "KGEN-USDT-SWAP": {
     "exchange": "perp",
@@ -1560,12 +2681,33 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/kii-usdt-swap"
   },
+  "KII-USD_UM_XPERP-310926": {
+    "exchange": "perp",
+    "base": "kiichain",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/kii-usd_um_xperp-5yearly"
+  },
+  "KIOXIA-USDT-SWAP": {
+    "exchange": "perp",
+    "base": "kioxia",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.okx.com/trade-swap/kioxia-usdt-swap"
+  },
   "KITE-USDT-SWAP": {
     "exchange": "perp",
     "base": "kite",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/kite-usdt-swap"
+  },
+  "KITE-USD_UM_XPERP-310905": {
+    "exchange": "perp",
+    "base": "kite",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/kite-usd_um_xperp-5yearly"
   },
   "KLAC-USDT-SWAP": {
     "exchange": "perp",
@@ -1581,12 +2723,26 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/kmno-usdt-swap"
   },
+  "KMNO-USD_UM_XPERP-310926": {
+    "exchange": "perp",
+    "base": "kamino",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/kmno-usd_um_xperp-5yearly"
+  },
   "KO-USDT-SWAP": {
     "exchange": "perp",
     "base": "coca-cola",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/ko-usdt-swap"
+  },
+  "KO-USD_UM_XPERP-310912": {
+    "exchange": "perp",
+    "base": "coca-cola",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/ko-usd_um_xperp-5yearly"
   },
   "KORU-USDT-SWAP": {
     "exchange": "perp",
@@ -1595,6 +2751,21 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/koru-usdt-swap"
   },
+  "KORU-USD_UM_XPERP-310919": {
+    "exchange": "perp",
+    "base": "direxion-daily-msci-south-korea-bull-3x",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/koru-usd_um_xperp-5yearly"
+  },
+  "KR200-USDT-SWAP": {
+    "exchange": "perp",
+    "base": "kospi-200-index",
+    "quote": "south-korean-won",
+    "settlement": "tether",
+    "quanto": true,
+    "url": "https://www.okx.com/trade-swap/kr200-usdt-swap"
+  },
   "KSM-USDT-SWAP": {
     "exchange": "perp",
     "base": "kusama",
@@ -1602,12 +2773,33 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/ksm-usdt-swap"
   },
+  "KSM-USD_UM_XPERP-310919": {
+    "exchange": "perp",
+    "base": "kusama",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/ksm-usd_um_xperp-5yearly"
+  },
   "KSTR-USDT-SWAP": {
     "exchange": "perp",
     "base": "kraneshares-star-50-etf",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/kstr-usdt-swap"
+  },
+  "KUAISHOU-USDT-SWAP": {
+    "exchange": "perp",
+    "base": "kuaishou",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.okx.com/trade-swap/kuaishou-usdt-swap"
+  },
+  "KWEB-USDT-SWAP": {
+    "exchange": "perp",
+    "base": "kraneshares-csi-china-internet-etf",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.okx.com/trade-swap/kweb-usdt-swap"
   },
   "LA-USDT-SWAP": {
     "exchange": "perp",
@@ -1637,6 +2829,34 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/ldo-usdt-swap"
   },
+  "LDO-USD_UM_XPERP-310822": {
+    "exchange": "perp",
+    "base": "lido-dao",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/ldo-usd_um_xperp-5yearly"
+  },
+  "LENOVO-USDT-SWAP": {
+    "exchange": "perp",
+    "base": "lenovo-group",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.okx.com/trade-swap/lenovo-usdt-swap"
+  },
+  "LGELECTRONICS-USDT-SWAP": {
+    "exchange": "perp",
+    "base": "lg-electronics",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.okx.com/trade-swap/lgelectronics-usdt-swap"
+  },
+  "LI-USDT-SWAP": {
+    "exchange": "perp",
+    "base": "li-auto-adr",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.okx.com/trade-swap/li-usdt-swap"
+  },
   "LIGHT-USDT-SWAP": {
     "exchange": "perp",
     "base": "bitlight",
@@ -1665,12 +2885,26 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/link-usdt-swap"
   },
+  "LINK-USD_UM_XPERP-310523": {
+    "exchange": "perp",
+    "base": "chainlink",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/link-usd_um_xperp-5yearly"
+  },
   "LIT-USDT-SWAP": {
     "exchange": "perp",
     "base": "lighter",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/lit-usdt-swap"
+  },
+  "LIT-USD_UM_XPERP-310704": {
+    "exchange": "perp",
+    "base": "lighter",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/lit-usd_um_xperp-5yearly"
   },
   "LITE-USDT-SWAP": {
     "exchange": "perp",
@@ -1679,12 +2913,26 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/lite-usdt-swap"
   },
+  "LITE-USD_UM_XPERP-310815": {
+    "exchange": "perp",
+    "base": "lumentum-holdings",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/lite-usd_um_xperp-5yearly"
+  },
   "LLY-USDT-SWAP": {
     "exchange": "perp",
     "base": "eli-lilly",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/lly-usdt-swap"
+  },
+  "LLY-USD_UM_XPERP-311024": {
+    "exchange": "perp",
+    "base": "eli-lilly",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/lly-usd_um_xperp-5yearly"
   },
   "LPT-USDT-SWAP": {
     "exchange": "perp",
@@ -1721,6 +2969,13 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/ltc-usdt-swap"
   },
+  "LTC-USD_UM_XPERP-310404": {
+    "exchange": "perp",
+    "base": "litecoin",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/ltc-usd_um_xperp-5yearly"
+  },
   "LUNA-USDT-SWAP": {
     "exchange": "perp",
     "base": "terra",
@@ -1734,6 +2989,13 @@
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/lunr-usdt-swap"
+  },
+  "LUNR-USD_UM_XPERP-311114": {
+    "exchange": "perp",
+    "base": "intuitive-machines",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/lunr-usd_um_xperp-5yearly"
   },
   "LYTE-USDT-SWAP": {
     "exchange": "perp",
@@ -1763,6 +3025,13 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/mara-usdt-swap"
   },
+  "MARA-USD_UM_XPERP-311114": {
+    "exchange": "perp",
+    "base": "mara-holdings",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/mara-usd_um_xperp-5yearly"
+  },
   "MASK-USDT-SWAP": {
     "exchange": "perp",
     "base": "mask-network",
@@ -1776,6 +3045,13 @@
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/mcd-usdt-swap"
+  },
+  "MDB-USDT-SWAP": {
+    "exchange": "perp",
+    "base": "mongodb",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.okx.com/trade-swap/mdb-usdt-swap"
   },
   "ME-USDT-SWAP": {
     "exchange": "perp",
@@ -1791,12 +3067,33 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/mega-usdt-swap"
   },
+  "MEITUAN-USDT-SWAP": {
+    "exchange": "perp",
+    "base": "meituan",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.okx.com/trade-swap/meituan-usdt-swap"
+  },
+  "MELI-USDT-SWAP": {
+    "exchange": "perp",
+    "base": "mercadolibre",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.okx.com/trade-swap/meli-usdt-swap"
+  },
   "MEME-USDT-SWAP": {
     "exchange": "perp",
     "base": "memecoin",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/meme-usdt-swap"
+  },
+  "MEME-USD_UM_XPERP-311212": {
+    "exchange": "perp",
+    "base": "memecoin",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/meme-usd_um_xperp-5yearly"
   },
   "MERL-USDT-SWAP": {
     "exchange": "perp",
@@ -1812,12 +3109,26 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/met-usdt-swap"
   },
+  "MET-USD_UM_XPERP-310926": {
+    "exchange": "perp",
+    "base": "meteora",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/met-usd_um_xperp-5yearly"
+  },
   "META-USDT-SWAP": {
     "exchange": "perp",
     "base": "meta-platforms",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/meta-usdt-swap"
+  },
+  "META-USD_UM_XPERP-310613": {
+    "exchange": "perp",
+    "base": "meta-platforms",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/meta-usd_um_xperp-5yearly"
   },
   "METIS-USDT-SWAP": {
     "exchange": "perp",
@@ -1833,12 +3144,40 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/mew-usdt-swap"
   },
+  "MEW-USD_UM_XPERP-311024": {
+    "exchange": "perp",
+    "base": "cat-in-a-dogs-world",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/mew-usd_um_xperp-5yearly"
+  },
   "MINA-USDT-SWAP": {
     "exchange": "perp",
     "base": "mina-protocol",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/mina-usdt-swap"
+  },
+  "MINA-USD_UM_XPERP-310926": {
+    "exchange": "perp",
+    "base": "mina-protocol",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/mina-usd_um_xperp-5yearly"
+  },
+  "MINIMAX-USDT-SWAP": {
+    "exchange": "perp",
+    "base": "minimax",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.okx.com/trade-swap/minimax-usdt-swap"
+  },
+  "MINIMAX-USD_UM_XPERP-310919": {
+    "exchange": "perp",
+    "base": "minimax",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/minimax-usd_um_xperp-5yearly"
   },
   "MMT-USDT-SWAP": {
     "exchange": "perp",
@@ -1854,12 +3193,26 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/mon-usdt-swap"
   },
+  "MON-USD_UM_XPERP-310711": {
+    "exchange": "perp",
+    "base": "monad",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/mon-usd_um_xperp-5yearly"
+  },
   "MOODENG-USDT-SWAP": {
     "exchange": "perp",
     "base": "moo-deng",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/moodeng-usdt-swap"
+  },
+  "MOODENG-USD_UM_XPERP-310815": {
+    "exchange": "perp",
+    "base": "moo-deng",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/moodeng-usd_um_xperp-5yearly"
   },
   "MOONSHOT-USDT-SWAP": {
     "exchange": "perp",
@@ -1874,6 +3227,13 @@
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/morpho-usdt-swap"
+  },
+  "MORPHO-USD_UM_XPERP-310905": {
+    "exchange": "perp",
+    "base": "morpho",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/morpho-usd_um_xperp-5yearly"
   },
   "MOVE-USDT-SWAP": {
     "exchange": "perp",
@@ -1910,12 +3270,26 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/mrna-usdt-swap"
   },
+  "MRNA-USD_UM_XPERP-310905": {
+    "exchange": "perp",
+    "base": "moderna",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/mrna-usd_um_xperp-5yearly"
+  },
   "MRVL-USDT-SWAP": {
     "exchange": "perp",
     "base": "marvell-technology",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/mrvl-usdt-swap"
+  },
+  "MRVL-USD_UM_XPERP-310627": {
+    "exchange": "perp",
+    "base": "marvell-technology",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/mrvl-usd_um_xperp-5yearly"
   },
   "MSFT-USDT-SWAP": {
     "exchange": "perp",
@@ -1924,12 +3298,26 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/msft-usdt-swap"
   },
+  "MSFT-USD_UM_XPERP-310613": {
+    "exchange": "perp",
+    "base": "microsoft",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/msft-usd_um_xperp-5yearly"
+  },
   "MSTR-USDT-SWAP": {
     "exchange": "perp",
     "base": "microstrategy",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/mstr-usdt-swap"
+  },
+  "MSTR-USD_UM_XPERP-310704": {
+    "exchange": "perp",
+    "base": "microstrategy",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/mstr-usd_um_xperp-5yearly"
   },
   "MSTU-USDT-SWAP": {
     "exchange": "perp",
@@ -1945,12 +3333,26 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/mu-usdt-swap"
   },
+  "MU-USD_UM_XPERP-310627": {
+    "exchange": "perp",
+    "base": "micron-technology",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/mu-usd_um_xperp-5yearly"
+  },
   "MUBARAK-USDT-SWAP": {
     "exchange": "perp",
     "base": "mubarak",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/mubarak-usdt-swap"
+  },
+  "MURATA-USDT-SWAP": {
+    "exchange": "perp",
+    "base": "murata-manufacturing",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.okx.com/trade-swap/murata-usdt-swap"
   },
   "MUU-USDT-SWAP": {
     "exchange": "perp",
@@ -1959,12 +3361,26 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/muu-usdt-swap"
   },
+  "MUU-USD_UM_XPERP-310926": {
+    "exchange": "perp",
+    "base": "direxion-daily-mu-bull-2x",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/muu-usd_um_xperp-5yearly"
+  },
   "MVLL-USDT-SWAP": {
     "exchange": "perp",
     "base": "graniteshares-2x-long-mrvl-daily-etf",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/mvll-usdt-swap"
+  },
+  "NAVER-USDT-SWAP": {
+    "exchange": "perp",
+    "base": "naver",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.okx.com/trade-swap/naver-usdt-swap"
   },
   "NBIS-USDT-SWAP": {
     "exchange": "perp",
@@ -1973,12 +3389,33 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/nbis-usdt-swap"
   },
+  "NBIS-USD_UM_XPERP-310711": {
+    "exchange": "perp",
+    "base": "nebius-group",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/nbis-usd_um_xperp-5yearly"
+  },
   "NEAR-USDT-SWAP": {
     "exchange": "perp",
     "base": "near",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/near-usdt-swap"
+  },
+  "NEAR-USD_UM_XPERP-310613": {
+    "exchange": "perp",
+    "base": "near",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/near-usd_um_xperp-5yearly"
+  },
+  "NEIRO-USDT-SWAP": {
+    "exchange": "perp",
+    "base": "neiro",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.okx.com/trade-swap/neiro-usdt-swap"
   },
   "NEO-USDT-SWAP": {
     "exchange": "perp",
@@ -1994,6 +3431,13 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/nes-usdt-swap"
   },
+  "NES-USD_UM_XPERP-310627": {
+    "exchange": "perp",
+    "base": "nesa",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/nes-usd_um_xperp-5yearly"
+  },
   "NET-USDT-SWAP": {
     "exchange": "perp",
     "base": "cloudflare",
@@ -2008,6 +3452,13 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/nflx-usdt-swap"
   },
+  "NFLX-USD_UM_XPERP-311010": {
+    "exchange": "perp",
+    "base": "netflix",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/nflx-usd_um_xperp-5yearly"
+  },
   "NG-USDT-SWAP": {
     "exchange": "perp",
     "base": "natural-gas",
@@ -2021,6 +3472,20 @@
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/night-usdt-swap"
+  },
+  "NIGHT-USD_UM_XPERP-310718": {
+    "exchange": "perp",
+    "base": "midnight",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/night-usd_um_xperp-5yearly"
+  },
+  "NIO-USDT-SWAP": {
+    "exchange": "perp",
+    "base": "nio-adr",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.okx.com/trade-swap/nio-usdt-swap"
   },
   "NKE-USDT-SWAP": {
     "exchange": "perp",
@@ -2050,6 +3515,13 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/not-usdt-swap"
   },
+  "NOT-USD_UM_XPERP-310905": {
+    "exchange": "perp",
+    "base": "notcoin",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/not-usd_um_xperp-5yearly"
+  },
   "NOW-USDT-SWAP": {
     "exchange": "perp",
     "base": "servicenow",
@@ -2057,12 +3529,33 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/now-usdt-swap"
   },
+  "NOW-USD_UM_XPERP-311031": {
+    "exchange": "perp",
+    "base": "servicenow",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/now-usd_um_xperp-5yearly"
+  },
+  "NVD-USDT-SWAP": {
+    "exchange": "perp",
+    "base": "graniteshares-2x-short-nvda-daily-etf",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.okx.com/trade-swap/nvd-usdt-swap"
+  },
   "NVDA-USDT-SWAP": {
     "exchange": "perp",
     "base": "nvidia",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/nvda-usdt-swap"
+  },
+  "NVDA-USD_UM_XPERP-310613": {
+    "exchange": "perp",
+    "base": "nvidia",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/nvda-usd_um_xperp-5yearly"
   },
   "NVDL-USDT-SWAP": {
     "exchange": "perp",
@@ -2085,6 +3578,13 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/o-usdt-swap"
   },
+  "O-USD_UM_XPERP-310620": {
+    "exchange": "perp",
+    "base": "o1-exchange",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/o-usd_um_xperp-5yearly"
+  },
   "OFC-USDT-SWAP": {
     "exchange": "perp",
     "base": "onefootball-club",
@@ -2098,6 +3598,13 @@
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/okb-usdt-swap"
+  },
+  "OKB-USD_UM_XPERP-311003": {
+    "exchange": "perp",
+    "base": "okb",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/okb-usd_um_xperp-5yearly"
   },
   "OKLO-USDT-SWAP": {
     "exchange": "perp",
@@ -2113,12 +3620,40 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/okta-usdt-swap"
   },
+  "OKTA-USD_UM_XPERP-310829": {
+    "exchange": "perp",
+    "base": "okta",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/okta-usd_um_xperp-5yearly"
+  },
   "OL-USDT-SWAP": {
     "exchange": "perp",
     "base": "open-loot",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/ol-usdt-swap"
+  },
+  "OL-USD_UM_XPERP-310912": {
+    "exchange": "perp",
+    "base": "open-loot",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/ol-usd_um_xperp-5yearly"
+  },
+  "ON-USDT-SWAP": {
+    "exchange": "perp",
+    "base": "onsemi",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.okx.com/trade-swap/on-usdt-swap"
+  },
+  "ON-USD_UM_XPERP-311031": {
+    "exchange": "perp",
+    "base": "onsemi",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/on-usd_um_xperp-5yearly"
   },
   "ONDO-USDT-SWAP": {
     "exchange": "perp",
@@ -2127,12 +3662,26 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/ondo-usdt-swap"
   },
+  "ONDO-USD_UM_XPERP-310620": {
+    "exchange": "perp",
+    "base": "ondo",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/ondo-usd_um_xperp-5yearly"
+  },
   "ONDS-USDT-SWAP": {
     "exchange": "perp",
     "base": "ondas",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/onds-usdt-swap"
+  },
+  "ONDS-USD_UM_XPERP-311114": {
+    "exchange": "perp",
+    "base": "ondas",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/onds-usd_um_xperp-5yearly"
   },
   "ONE-USDT-SWAP": {
     "exchange": "perp",
@@ -2141,6 +3690,13 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/one-usdt-swap"
   },
+  "ONE-USD_UM_XPERP-311003": {
+    "exchange": "perp",
+    "base": "harmony",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/one-usd_um_xperp-5yearly"
+  },
   "ONT-USDT-SWAP": {
     "exchange": "perp",
     "base": "ontology",
@@ -2148,12 +3704,26 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/ont-usdt-swap"
   },
+  "ONT-USD_UM_XPERP-310829": {
+    "exchange": "perp",
+    "base": "ontology",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/ont-usd_um_xperp-5yearly"
+  },
   "OP-USDT-SWAP": {
     "exchange": "perp",
     "base": "optimism",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/op-usdt-swap"
+  },
+  "OP-USD_UM_XPERP-310815": {
+    "exchange": "perp",
+    "base": "optimism",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/op-usd_um_xperp-5yearly"
   },
   "OPG-USDT-SWAP": {
     "exchange": "perp",
@@ -2169,12 +3739,26 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/opn-usdt-swap"
   },
+  "OPN-USD_UM_XPERP-310822": {
+    "exchange": "perp",
+    "base": "opinion",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/opn-usd_um_xperp-5yearly"
+  },
   "ORCL-USDT-SWAP": {
     "exchange": "perp",
     "base": "oracle",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/orcl-usdt-swap"
+  },
+  "ORCL-USD_UM_XPERP-310912": {
+    "exchange": "perp",
+    "base": "oracle",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/orcl-usd_um_xperp-5yearly"
   },
   "ORDER-USDT-SWAP": {
     "exchange": "perp",
@@ -2190,6 +3774,20 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/ordi-usdt-swap"
   },
+  "ORDI-USD_UM_XPERP-310815": {
+    "exchange": "perp",
+    "base": "ordi",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/ordi-usd_um_xperp-5yearly"
+  },
+  "OSCR-USDT-SWAP": {
+    "exchange": "perp",
+    "base": "oscar-health",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.okx.com/trade-swap/oscr-usdt-swap"
+  },
   "OURA-USDT-SWAP": {
     "exchange": "perp",
     "base": "oura-health",
@@ -2204,12 +3802,26 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/oust-usdt-swap"
   },
+  "OXY-USDT-SWAP": {
+    "exchange": "perp",
+    "base": "occidental-petroleum",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.okx.com/trade-swap/oxy-usdt-swap"
+  },
   "PANW-USDT-SWAP": {
     "exchange": "perp",
     "base": "palo-alto-networks",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/panw-usdt-swap"
+  },
+  "PANW-USD_UM_XPERP-311024": {
+    "exchange": "perp",
+    "base": "palo-alto-networks",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/panw-usd_um_xperp-5yearly"
   },
   "PARTI-USDT-SWAP": {
     "exchange": "perp",
@@ -2218,12 +3830,33 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/parti-usdt-swap"
   },
+  "PARTI-USD_UM_XPERP-311010": {
+    "exchange": "perp",
+    "base": "particle-network",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/parti-usd_um_xperp-5yearly"
+  },
+  "PDD-USDT-SWAP": {
+    "exchange": "perp",
+    "base": "pdd-holdings",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.okx.com/trade-swap/pdd-usdt-swap"
+  },
   "PENDLE-USDT-SWAP": {
     "exchange": "perp",
     "base": "pendle",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/pendle-usdt-swap"
+  },
+  "PENDLE-USD_UM_XPERP-310919": {
+    "exchange": "perp",
+    "base": "pendle",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/pendle-usd_um_xperp-5yearly"
   },
   "PENG-USDT-SWAP": {
     "exchange": "perp",
@@ -2232,12 +3865,26 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/peng-usdt-swap"
   },
+  "PENG-USD_UM_XPERP-311010": {
+    "exchange": "perp",
+    "base": "penguin-solutions",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/peng-usd_um_xperp-5yearly"
+  },
   "PENGU-USDT-SWAP": {
     "exchange": "perp",
     "base": "pudgy-penguins",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/pengu-usdt-swap"
+  },
+  "PENGU-USD_UM_XPERP-310711": {
+    "exchange": "perp",
+    "base": "pudgy-penguins",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/pengu-usd_um_xperp-5yearly"
   },
   "PEOPLE-USDT-SWAP": {
     "exchange": "perp",
@@ -2246,12 +3893,40 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/people-usdt-swap"
   },
+  "PEOPLE-USD_UM_XPERP-311003": {
+    "exchange": "perp",
+    "base": "constitutiondao",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/people-usd_um_xperp-5yearly"
+  },
+  "PEP-USDT-SWAP": {
+    "exchange": "perp",
+    "base": "pepsico",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.okx.com/trade-swap/pep-usdt-swap"
+  },
   "PEPE-USDT-SWAP": {
     "exchange": "perp",
     "base": "pepe",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/pepe-usdt-swap"
+  },
+  "PEPE-USD_UM_XPERP-310404": {
+    "exchange": "perp",
+    "base": "pepe",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/pepe-usd_um_xperp-5yearly"
+  },
+  "PFE-USDT-SWAP": {
+    "exchange": "perp",
+    "base": "pfizer",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.okx.com/trade-swap/pfe-usdt-swap"
   },
   "PI-USDT-SWAP": {
     "exchange": "perp",
@@ -2267,6 +3942,13 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/pieverse-usdt-swap"
   },
+  "PIEVERSE-USD_UM_XPERP-310822": {
+    "exchange": "perp",
+    "base": "pieverse",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/pieverse-usd_um_xperp-5yearly"
+  },
   "PIPPIN-USDT-SWAP": {
     "exchange": "perp",
     "base": "pippin",
@@ -2281,6 +3963,13 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/pltr-usdt-swap"
   },
+  "PLTR-USD_UM_XPERP-310801": {
+    "exchange": "perp",
+    "base": "palantir-technologies",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/pltr-usd_um_xperp-5yearly"
+  },
   "PLUME-USDT-SWAP": {
     "exchange": "perp",
     "base": "plume",
@@ -2293,7 +3982,7 @@
     "base": "peanut-the-squirrel",
     "quote": "tether",
     "settlement": "tether",
-    "url": "https://www.okx.com/trade-swap/pnut-usdt-swap"
+    "delisted": true
   },
   "POET-USDT-SWAP": {
     "exchange": "perp",
@@ -2309,12 +3998,26 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/pol-usdt-swap"
   },
+  "POL-USD_UM_XPERP-310829": {
+    "exchange": "perp",
+    "base": "polygon",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/pol-usd_um_xperp-5yearly"
+  },
   "PONS-USDT-SWAP": {
     "exchange": "perp",
     "base": "pons",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/pons-usdt-swap"
+  },
+  "PONS-USD_UM_XPERP-310919": {
+    "exchange": "perp",
+    "base": "pons",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/pons-usd_um_xperp-5yearly"
   },
   "POPCAT-USDT-SWAP": {
     "exchange": "perp",
@@ -2323,12 +4026,26 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/popcat-usdt-swap"
   },
+  "POPMART-USDT-SWAP": {
+    "exchange": "perp",
+    "base": "pop-mart",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.okx.com/trade-swap/popmart-usdt-swap"
+  },
   "PROS-USDT-SWAP": {
     "exchange": "perp",
     "base": "pharos-network",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/pros-usdt-swap"
+  },
+  "PROS-USD_UM_XPERP-310801": {
+    "exchange": "perp",
+    "base": "pharos-network",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/pros-usd_um_xperp-5yearly"
   },
   "PROVE-USDT-SWAP": {
     "exchange": "perp",
@@ -2344,12 +4061,26 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/pump-usdt-swap"
   },
+  "PUMP-USD_UM_XPERP-310404": {
+    "exchange": "perp",
+    "base": "pump",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/pump-usd_um_xperp-5yearly"
+  },
   "PURR-USDT-SWAP": {
     "exchange": "perp",
     "base": "hyperliquid-strategies",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/purr-usdt-swap"
+  },
+  "PURR-USD_UM_XPERP-311003": {
+    "exchange": "perp",
+    "base": "hyperliquid-strategies",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/purr-usd_um_xperp-5yearly"
   },
   "PYPL-USDT-SWAP": {
     "exchange": "perp",
@@ -2365,12 +4096,26 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/pyth-usdt-swap"
   },
+  "PYTH-USD_UM_XPERP-310829": {
+    "exchange": "perp",
+    "base": "pyth-network",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/pyth-usd_um_xperp-5yearly"
+  },
   "QCOM-USDT-SWAP": {
     "exchange": "perp",
     "base": "qualcomm",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/qcom-usdt-swap"
+  },
+  "QCOM-USD_UM_XPERP-310801": {
+    "exchange": "perp",
+    "base": "qualcomm",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/qcom-usd_um_xperp-5yearly"
   },
   "QNT-USDT-SWAP": {
     "exchange": "perp",
@@ -2386,6 +4131,13 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/qqq-usdt-swap"
   },
+  "QQQ-USD_UM_XPERP-310613": {
+    "exchange": "perp",
+    "base": "invesco-qqq",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/qqq-usd_um_xperp-5yearly"
+  },
   "QTUM-USDT-SWAP": {
     "exchange": "perp",
     "base": "qtum",
@@ -2399,6 +4151,13 @@
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/quant-usdt-swap"
+  },
+  "QUANT-USD_UM_XPERP-311003": {
+    "exchange": "perp",
+    "base": "quant",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/quant-usd_um_xperp-5yearly"
   },
   "RAM-USDT-SWAP": {
     "exchange": "perp",
@@ -2414,12 +4173,26 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/rave-usdt-swap"
   },
+  "RAVE-USD_UM_XPERP-310815": {
+    "exchange": "perp",
+    "base": "ravedao",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/rave-usd_um_xperp-5yearly"
+  },
   "RAY-USDT-SWAP": {
     "exchange": "perp",
     "base": "raydium",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/ray-usdt-swap"
+  },
+  "RAY-USD_UM_XPERP-310919": {
+    "exchange": "perp",
+    "base": "raydium",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/ray-usd_um_xperp-5yearly"
   },
   "RDDT-USDT-SWAP": {
     "exchange": "perp",
@@ -2442,6 +4215,13 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/re-usdt-swap"
   },
+  "RE-USD_UM_XPERP-310620": {
+    "exchange": "perp",
+    "base": "re",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/re-usd_um_xperp-5yearly"
+  },
   "RECALL-USDT-SWAP": {
     "exchange": "perp",
     "base": "recall",
@@ -2456,12 +4236,26 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/render-usdt-swap"
   },
+  "RENDER-USD_UM_XPERP-310711": {
+    "exchange": "perp",
+    "base": "render",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/render-usd_um_xperp-5yearly"
+  },
   "RESOLV-USDT-SWAP": {
     "exchange": "perp",
     "base": "resolv",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/resolv-usdt-swap"
+  },
+  "RESOLV-USD_UM_XPERP-310704": {
+    "exchange": "perp",
+    "base": "resolv",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/resolv-usd_um_xperp-5yearly"
   },
   "RIOT-USDT-SWAP": {
     "exchange": "perp",
@@ -2491,6 +4285,13 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/rklb-usdt-swap"
   },
+  "RKLB-USD_UM_XPERP-310822": {
+    "exchange": "perp",
+    "base": "rocket-lab",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/rklb-usd_um_xperp-5yearly"
+  },
   "RLS-USDT-SWAP": {
     "exchange": "perp",
     "base": "rayls",
@@ -2498,12 +4299,26 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/rls-usdt-swap"
   },
+  "RLS-USD_UM_XPERP-310829": {
+    "exchange": "perp",
+    "base": "rayls",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/rls-usd_um_xperp-5yearly"
+  },
   "ROBO-USDT-SWAP": {
     "exchange": "perp",
     "base": "fabric-protocol",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/robo-usdt-swap"
+  },
+  "ROBO-USD_UM_XPERP-310815": {
+    "exchange": "perp",
+    "base": "fabric-protocol",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/robo-usd_um_xperp-5yearly"
   },
   "ROK-USDT-SWAP": {
     "exchange": "perp",
@@ -2531,7 +4346,7 @@
     "base": "ravencoin",
     "quote": "tether",
     "settlement": "tether",
-    "url": "https://www.okx.com/trade-swap/rvn-usdt-swap"
+    "delisted": true
   },
   "S-USDT-SWAP": {
     "exchange": "perp",
@@ -2547,12 +4362,40 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/sahara-usdt-swap"
   },
+  "SAHARA-USD_UM_XPERP-310912": {
+    "exchange": "perp",
+    "base": "sahara-ai",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/sahara-usd_um_xperp-5yearly"
+  },
+  "SAMSUNG-USDT-SWAP": {
+    "exchange": "perp",
+    "base": "samsung-electronics",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.okx.com/trade-swap/samsung-usdt-swap"
+  },
+  "SAMSUNG-USD_UM_XPERP-310704": {
+    "exchange": "perp",
+    "base": "samsung-electronics",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/samsung-usd_um_xperp-5yearly"
+  },
   "SAND-USDT-SWAP": {
     "exchange": "perp",
     "base": "the-sandbox",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/sand-usdt-swap"
+  },
+  "SAND-USD_UM_XPERP-311010": {
+    "exchange": "perp",
+    "base": "the-sandbox",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/sand-usd_um_xperp-5yearly"
   },
   "SAPIEN-USDT-SWAP": {
     "exchange": "perp",
@@ -2582,6 +4425,13 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/sei-usdt-swap"
   },
+  "SEI-USD_UM_XPERP-310926": {
+    "exchange": "perp",
+    "base": "sei",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/sei-usd_um_xperp-5yearly"
+  },
   "SENT-USDT-SWAP": {
     "exchange": "perp",
     "base": "sentient",
@@ -2596,6 +4446,13 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/shaz-usdt-swap"
   },
+  "SHEIN-USDT-SWAP": {
+    "exchange": "perp",
+    "base": "shein",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.okx.com/trade-swap/shein-usdt-swap"
+  },
   "SHELL-USDT-SWAP": {
     "exchange": "perp",
     "base": "myshell",
@@ -2609,6 +4466,13 @@
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/shib-usdt-swap"
+  },
+  "SHIB-USD_UM_XPERP-310801": {
+    "exchange": "perp",
+    "base": "shiba-inu",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/shib-usd_um_xperp-5yearly"
   },
   "SHLD-USDT-SWAP": {
     "exchange": "perp",
@@ -2631,6 +4495,13 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/sign-usdt-swap"
   },
+  "SIMO-USDT-SWAP": {
+    "exchange": "perp",
+    "base": "silicon-motion-technology-adr",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.okx.com/trade-swap/simo-usdt-swap"
+  },
   "SKDD-USDT-SWAP": {
     "exchange": "perp",
     "base": "graniteshares-2x-short-sk-hynix-daily-etf",
@@ -2638,12 +4509,40 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/skdd-usdt-swap"
   },
+  "SKDD-USD_UM_XPERP-310926": {
+    "exchange": "perp",
+    "base": "graniteshares-2x-short-sk-hynix-daily-etf",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/skdd-usd_um_xperp-5yearly"
+  },
   "SKHY-USDT-SWAP": {
     "exchange": "perp",
     "base": "sk-hynix-adr",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/skhy-usdt-swap"
+  },
+  "SKHY-USD_UM_XPERP-310822": {
+    "exchange": "perp",
+    "base": "sk-hynix-adr",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/skhy-usd_um_xperp-5yearly"
+  },
+  "SKHYNIX-USDT-SWAP": {
+    "exchange": "perp",
+    "base": "sk-hynix",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.okx.com/trade-swap/skhynix-usdt-swap"
+  },
+  "SKHYNIX-USD_UM_XPERP-310704": {
+    "exchange": "perp",
+    "base": "sk-hynix",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/skhynix-usd_um_xperp-5yearly"
   },
   "SKUU-USDT-SWAP": {
     "exchange": "perp",
@@ -2666,12 +4565,26 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/slx-usdt-swap"
   },
+  "SLX-USD_UM_XPERP-310606": {
+    "exchange": "perp",
+    "base": "solstice",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/slx-usd_um_xperp-5yearly"
+  },
   "SMCI-USDT-SWAP": {
     "exchange": "perp",
     "base": "super-micro-computer",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/smci-usdt-swap"
+  },
+  "SMCI-USD_UM_XPERP-310926": {
+    "exchange": "perp",
+    "base": "super-micro-computer",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/smci-usd_um_xperp-5yearly"
   },
   "SMH-USDT-SWAP": {
     "exchange": "perp",
@@ -2680,6 +4593,13 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/smh-usdt-swap"
   },
+  "SMR-USDT-SWAP": {
+    "exchange": "perp",
+    "base": "nuscale-power",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.okx.com/trade-swap/smr-usdt-swap"
+  },
   "SNDK-USDT-SWAP": {
     "exchange": "perp",
     "base": "sandisk",
@@ -2687,12 +4607,26 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/sndk-usdt-swap"
   },
+  "SNDK-USD_UM_XPERP-310627": {
+    "exchange": "perp",
+    "base": "sandisk",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/sndk-usd_um_xperp-5yearly"
+  },
   "SNOW-USDT-SWAP": {
     "exchange": "perp",
     "base": "snowflake",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/snow-usdt-swap"
+  },
+  "SNPS-USDT-SWAP": {
+    "exchange": "perp",
+    "base": "synopsys",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.okx.com/trade-swap/snps-usdt-swap"
   },
   "SNX-USDT-SWAP": {
     "exchange": "perp",
@@ -2708,12 +4642,33 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/snxx-usdt-swap"
   },
+  "SNXX-USD_UM_XPERP-310822": {
+    "exchange": "perp",
+    "base": "tradr-2x-long-sndk-daily-etf",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/snxx-usd_um_xperp-5yearly"
+  },
   "SOFI-USDT-SWAP": {
     "exchange": "perp",
     "base": "sofi-technologies",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/sofi-usdt-swap"
+  },
+  "SOFTBANK-USDT-SWAP": {
+    "exchange": "perp",
+    "base": "softbank-group",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.okx.com/trade-swap/softbank-usdt-swap"
+  },
+  "SOFTBANK-USD_UM_XPERP-310704": {
+    "exchange": "perp",
+    "base": "softbank-group",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/softbank-usd_um_xperp-5yearly"
   },
   "SOL-USD-SWAP": {
     "exchange": "perp",
@@ -2729,6 +4684,13 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/sol-usdt-swap"
   },
+  "SOL-USD_UM_XPERP-310404": {
+    "exchange": "perp",
+    "base": "solana",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/sol-usd_um_xperp-5yearly"
+  },
   "SONY-USDT-SWAP": {
     "exchange": "perp",
     "base": "sony-group-adr",
@@ -2743,12 +4705,19 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/soon-usdt-swap"
   },
+  "SOON-USD_UM_XPERP-311003": {
+    "exchange": "perp",
+    "base": "soon",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/soon-usd_um_xperp-5yearly"
+  },
   "SOPH-USDT-SWAP": {
     "exchange": "perp",
     "base": "sophon",
     "quote": "tether",
     "settlement": "tether",
-    "url": "https://www.okx.com/trade-swap/soph-usdt-swap"
+    "delisted": true
   },
   "SOXL-USDT-SWAP": {
     "exchange": "perp",
@@ -2757,12 +4726,40 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/soxl-usdt-swap"
   },
+  "SOXL-USD_UM_XPERP-310627": {
+    "exchange": "perp",
+    "base": "direxion-daily-semiconductor-bull-3x",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/soxl-usd_um_xperp-5yearly"
+  },
   "SOXS-USDT-SWAP": {
     "exchange": "perp",
     "base": "direxion-daily-semiconductor-bear-3x",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/soxs-usdt-swap"
+  },
+  "SOXS-USD_UM_XPERP-310912": {
+    "exchange": "perp",
+    "base": "direxion-daily-semiconductor-bear-3x",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/soxs-usd_um_xperp-5yearly"
+  },
+  "SOXX-USDT-SWAP": {
+    "exchange": "perp",
+    "base": "ishares-semiconductor-etf",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.okx.com/trade-swap/soxx-usdt-swap"
+  },
+  "SOXX-USD_UM_XPERP-311212": {
+    "exchange": "perp",
+    "base": "ishares-semiconductor-etf",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/soxx-usd_um_xperp-5yearly"
   },
   "SPACE-USDT-SWAP": {
     "exchange": "perp",
@@ -2785,12 +4782,26 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/spcx-usdt-swap"
   },
+  "SPCX-USD_UM_XPERP-310613": {
+    "exchange": "perp",
+    "base": "spacex",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/spcx-usd_um_xperp-5yearly"
+  },
   "SPK-USDT-SWAP": {
     "exchange": "perp",
     "base": "spark",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/spk-usdt-swap"
+  },
+  "SPK-USD_UM_XPERP-310829": {
+    "exchange": "perp",
+    "base": "spark",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/spk-usd_um_xperp-5yearly"
   },
   "SPX-USDT-SWAP": {
     "exchange": "perp",
@@ -2806,12 +4817,26 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/spy-usdt-swap"
   },
+  "SPY-USD_UM_XPERP-310613": {
+    "exchange": "perp",
+    "base": "spdr-sp500-etf-trust",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/spy-usd_um_xperp-5yearly"
+  },
   "SQQQ-USDT-SWAP": {
     "exchange": "perp",
     "base": "proshares-ultrapro-short-qqq",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/sqqq-usdt-swap"
+  },
+  "SSPC-USDT-SWAP": {
+    "exchange": "perp",
+    "base": "leverage-shares-2x-short-spcx-daily-etf",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.okx.com/trade-swap/sspc-usdt-swap"
   },
   "SSV-USDT-SWAP": {
     "exchange": "perp",
@@ -2841,12 +4866,40 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/strk-usdt-swap"
   },
+  "STRK-USD_UM_XPERP-310919": {
+    "exchange": "perp",
+    "base": "starknet",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/strk-usd_um_xperp-5yearly"
+  },
+  "STRN-USDT-SWAP": {
+    "exchange": "perp",
+    "base": "saturn",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.okx.com/trade-swap/strn-usdt-swap"
+  },
+  "STRN-USD_UM_XPERP-311212": {
+    "exchange": "perp",
+    "base": "saturn",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/strn-usd_um_xperp-5yearly"
+  },
   "STX-USDT-SWAP": {
     "exchange": "perp",
     "base": "stacks",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/stx-usdt-swap"
+  },
+  "STX-USD_UM_XPERP-310829": {
+    "exchange": "perp",
+    "base": "stacks",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/stx-usd_um_xperp-5yearly"
   },
   "SUI-USD-SWAP": {
     "exchange": "perp",
@@ -2862,12 +4915,26 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/sui-usdt-swap"
   },
+  "SUI-USD_UM_XPERP-310404": {
+    "exchange": "perp",
+    "base": "sui",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/sui-usd_um_xperp-5yearly"
+  },
   "SUSHI-USDT-SWAP": {
     "exchange": "perp",
     "base": "sushi",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/sushi-usdt-swap"
+  },
+  "SUSHI-USD_UM_XPERP-310912": {
+    "exchange": "perp",
+    "base": "sushi",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/sushi-usd_um_xperp-5yearly"
   },
   "SYRUP-USDT-SWAP": {
     "exchange": "perp",
@@ -2883,6 +4950,13 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/tao-usdt-swap"
   },
+  "TAO-USD_UM_XPERP-310523": {
+    "exchange": "perp",
+    "base": "bittensor",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/tao-usd_um_xperp-5yearly"
+  },
   "TEAM-USDT-SWAP": {
     "exchange": "perp",
     "base": "atlassian",
@@ -2896,6 +4970,13 @@
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/tem-usdt-swap"
+  },
+  "TENCENT-USDT-SWAP": {
+    "exchange": "perp",
+    "base": "tencent-holdings",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.okx.com/trade-swap/tencent-usdt-swap"
   },
   "TER-USDT-SWAP": {
     "exchange": "perp",
@@ -2918,6 +4999,13 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/tia-usdt-swap"
   },
+  "TIA-USD_UM_XPERP-310905": {
+    "exchange": "perp",
+    "base": "celestia",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/tia-usd_um_xperp-5yearly"
+  },
   "TLT-USDT-SWAP": {
     "exchange": "perp",
     "base": "ishares-20-year-treasury-bond-etf",
@@ -2939,12 +5027,26 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/tqqq-usdt-swap"
   },
+  "TQQQ-USD_UM_XPERP-311017": {
+    "exchange": "perp",
+    "base": "proshares-ultrapro-qqq",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/tqqq-usd_um_xperp-5yearly"
+  },
   "TRB-USDT-SWAP": {
     "exchange": "perp",
     "base": "tellor",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/trb-usdt-swap"
+  },
+  "TRB-USD_UM_XPERP-310815": {
+    "exchange": "perp",
+    "base": "tellor",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/trb-usd_um_xperp-5yearly"
   },
   "TRIA-USDT-SWAP": {
     "exchange": "perp",
@@ -2953,12 +5055,26 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/tria-usdt-swap"
   },
+  "TRIA-USD_UM_XPERP-310905": {
+    "exchange": "perp",
+    "base": "tria",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/tria-usd_um_xperp-5yearly"
+  },
   "TRUMP-USDT-SWAP": {
     "exchange": "perp",
     "base": "official-trump",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/trump-usdt-swap"
+  },
+  "TRUMP-USD_UM_XPERP-310704": {
+    "exchange": "perp",
+    "base": "official-trump",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/trump-usd_um_xperp-5yearly"
   },
   "TRUST-USDT-SWAP": {
     "exchange": "perp",
@@ -2981,6 +5097,13 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/trx-usdt-swap"
   },
+  "TRX-USD_UM_XPERP-310523": {
+    "exchange": "perp",
+    "base": "tron",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/trx-usd_um_xperp-5yearly"
+  },
   "TSEM-USDT-SWAP": {
     "exchange": "perp",
     "base": "tower-semiconductor",
@@ -2994,6 +5117,13 @@
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/tsla-usdt-swap"
+  },
+  "TSLA-USD_UM_XPERP-310613": {
+    "exchange": "perp",
+    "base": "tesla",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/tsla-usd_um_xperp-5yearly"
   },
   "TSLL-USDT-SWAP": {
     "exchange": "perp",
@@ -3009,12 +5139,33 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/tsm-usdt-swap"
   },
+  "TSM-USD_UM_XPERP-310926": {
+    "exchange": "perp",
+    "base": "taiwan-semiconductor-adr",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/tsm-usd_um_xperp-5yearly"
+  },
+  "TTMI-USDT-SWAP": {
+    "exchange": "perp",
+    "base": "ttm-technologies",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.okx.com/trade-swap/ttmi-usdt-swap"
+  },
   "TTWO-USDT-SWAP": {
     "exchange": "perp",
     "base": "take-two-interactive",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/ttwo-usdt-swap"
+  },
+  "TTWO-USD_UM_XPERP-311121": {
+    "exchange": "perp",
+    "base": "take-two-interactive",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/ttwo-usd_um_xperp-5yearly"
   },
   "TURBO-USDT-SWAP": {
     "exchange": "perp",
@@ -3051,12 +5202,26 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/ub-usdt-swap"
   },
+  "UB-USD_UM_XPERP-310627": {
+    "exchange": "perp",
+    "base": "unibase",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/ub-usd_um_xperp-5yearly"
+  },
   "UMA-USDT-SWAP": {
     "exchange": "perp",
     "base": "uma",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/uma-usdt-swap"
+  },
+  "UMC-USDT-SWAP": {
+    "exchange": "perp",
+    "base": "united-microelectronics-adr",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.okx.com/trade-swap/umc-usdt-swap"
   },
   "UNH-USDT-SWAP": {
     "exchange": "perp",
@@ -3079,12 +5244,40 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/uni-usdt-swap"
   },
+  "UNI-USD_UM_XPERP-310718": {
+    "exchange": "perp",
+    "base": "uniswap",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/uni-usd_um_xperp-5yearly"
+  },
+  "UNITREE-USDT-SWAP": {
+    "exchange": "perp",
+    "base": "unitree-robotics",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.okx.com/trade-swap/unitree-usdt-swap"
+  },
+  "UNITREE-USD_UM_XPERP-311017": {
+    "exchange": "perp",
+    "base": "unitree-robotics",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/unitree-usd_um_xperp-5yearly"
+  },
   "UP-USDT-SWAP": {
     "exchange": "perp",
     "base": "unitas",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/up-usdt-swap"
+  },
+  "UP-USD_UM_XPERP-310919": {
+    "exchange": "perp",
+    "base": "unitas",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/up-usd_um_xperp-5yearly"
   },
   "URNM-USDT-SWAP": {
     "exchange": "perp",
@@ -3093,12 +5286,47 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/urnm-usdt-swap"
   },
+  "US100-USDT-SWAP": {
+    "exchange": "perp",
+    "base": "nasdaq-100-index",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.okx.com/trade-swap/us100-usdt-swap"
+  },
+  "US100-USD_UM_XPERP-311010": {
+    "exchange": "perp",
+    "base": "nasdaq-100-index",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/us100-usd_um_xperp-5yearly"
+  },
+  "US500-USDT-SWAP": {
+    "exchange": "perp",
+    "base": "sp-500-index",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.okx.com/trade-swap/us500-usdt-swap"
+  },
+  "US500-USD_UM_XPERP-311107": {
+    "exchange": "perp",
+    "base": "sp-500-index",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/us500-usd_um_xperp-5yearly"
+  },
   "USAR-USDT-SWAP": {
     "exchange": "perp",
     "base": "usa-rare-earth",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/usar-usdt-swap"
+  },
+  "USAR-USD_UM_XPERP-310926": {
+    "exchange": "perp",
+    "base": "usa-rare-earth",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/usar-usd_um_xperp-5yearly"
   },
   "USDC-USDT-SWAP": {
     "exchange": "perp",
@@ -3113,6 +5341,20 @@
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/useless-usdt-swap"
+  },
+  "USELESS-USD_UM_XPERP-310912": {
+    "exchange": "perp",
+    "base": "useless-coin",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/useless-usd_um_xperp-5yearly"
+  },
+  "USO-USDT-SWAP": {
+    "exchange": "perp",
+    "base": "united-states-oil-fund",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.okx.com/trade-swap/uso-usdt-swap"
   },
   "UVXY-USDT-SWAP": {
     "exchange": "perp",
@@ -3149,6 +5391,13 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/virtual-usdt-swap"
   },
+  "VIRTUAL-USD_UM_XPERP-310815": {
+    "exchange": "perp",
+    "base": "virtuals-protocol",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/virtual-usd_um_xperp-5yearly"
+  },
   "VRT-USDT-SWAP": {
     "exchange": "perp",
     "base": "vertiv",
@@ -3163,6 +5412,13 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/vst-usdt-swap"
   },
+  "VT-USDT-SWAP": {
+    "exchange": "perp",
+    "base": "vanguard-total-world-stock-etf",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.okx.com/trade-swap/vt-usdt-swap"
+  },
   "VVV-USDT-SWAP": {
     "exchange": "perp",
     "base": "venice-token",
@@ -3170,12 +5426,26 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/vvv-usdt-swap"
   },
+  "VVV-USD_UM_XPERP-310704": {
+    "exchange": "perp",
+    "base": "venice-token",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/vvv-usd_um_xperp-5yearly"
+  },
   "W-USDT-SWAP": {
     "exchange": "perp",
     "base": "wormhole",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/w-usdt-swap"
+  },
+  "W-USD_UM_XPERP-311017": {
+    "exchange": "perp",
+    "base": "wormhole",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/w-usd_um_xperp-5yearly"
   },
   "WAL-USDT-SWAP": {
     "exchange": "perp",
@@ -3198,6 +5468,13 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/wdc-usdt-swap"
   },
+  "WDC-USD_UM_XPERP-310829": {
+    "exchange": "perp",
+    "base": "western-digital",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/wdc-usd_um_xperp-5yearly"
+  },
   "WEN-USDT-SWAP": {
     "exchange": "perp",
     "base": "wendys",
@@ -3219,6 +5496,13 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/wif-usdt-swap"
   },
+  "WIF-USD_UM_XPERP-310815": {
+    "exchange": "perp",
+    "base": "dogwifcoin",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/wif-usd_um_xperp-5yearly"
+  },
   "WLD-USDT-SWAP": {
     "exchange": "perp",
     "base": "worldcoin",
@@ -3226,12 +5510,26 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/wld-usdt-swap"
   },
+  "WLD-USD_UM_XPERP-310613": {
+    "exchange": "perp",
+    "base": "worldcoin",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/wld-usd_um_xperp-5yearly"
+  },
   "WLFI-USDT-SWAP": {
     "exchange": "perp",
     "base": "world-liberty-financial",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/wlfi-usdt-swap"
+  },
+  "WLFI-USD_UM_XPERP-310725": {
+    "exchange": "perp",
+    "base": "world-liberty-financial",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/wlfi-usd_um_xperp-5yearly"
   },
   "WMT-USDT-SWAP": {
     "exchange": "perp",
@@ -3247,6 +5545,13 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/woo-usdt-swap"
   },
+  "WUXIBIO-USDT-SWAP": {
+    "exchange": "perp",
+    "base": "wuxi-biologics",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.okx.com/trade-swap/wuxibio-usdt-swap"
+  },
   "XAG-USDT-SWAP": {
     "exchange": "perp",
     "base": "silver",
@@ -3254,12 +5559,26 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/xag-usdt-swap"
   },
+  "XAG-USD_UM_XPERP-310509": {
+    "exchange": "perp",
+    "base": "silver",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/xag-usd_um_xperp-5yearly"
+  },
   "XAU-USDT-SWAP": {
     "exchange": "perp",
     "base": "gold",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/xau-usdt-swap"
+  },
+  "XAU-USD_UM_XPERP-310502": {
+    "exchange": "perp",
+    "base": "gold",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/xau-usd_um_xperp-5yearly"
   },
   "XBI-USDT-SWAP": {
     "exchange": "perp",
@@ -3275,12 +5594,40 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/xcu-usdt-swap"
   },
+  "XCU-USD_UM_XPERP-311219": {
+    "exchange": "perp",
+    "base": "copper",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/xcu-usd_um_xperp-5yearly"
+  },
   "XDP-USDT-SWAP": {
     "exchange": "perp",
     "base": "doppler-finance",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/xdp-usdt-swap"
+  },
+  "XDP-USD_UM_XPERP-311003": {
+    "exchange": "perp",
+    "base": "doppler-finance",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/xdp-usd_um_xperp-5yearly"
+  },
+  "XIAOMI-USDT-SWAP": {
+    "exchange": "perp",
+    "base": "xiaomi",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.okx.com/trade-swap/xiaomi-usdt-swap"
+  },
+  "XIAOMI-USD_UM_XPERP-310919": {
+    "exchange": "perp",
+    "base": "xiaomi",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/xiaomi-usd_um_xperp-5yearly"
   },
   "XLE-USDT-SWAP": {
     "exchange": "perp",
@@ -3289,12 +5636,33 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/xle-usdt-swap"
   },
+  "XLF-USDT-SWAP": {
+    "exchange": "perp",
+    "base": "financial-select-sector-spdr-fund",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.okx.com/trade-swap/xlf-usdt-swap"
+  },
   "XLM-USDT-SWAP": {
     "exchange": "perp",
     "base": "stellar",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/xlm-usdt-swap"
+  },
+  "XLM-USD_UM_XPERP-310704": {
+    "exchange": "perp",
+    "base": "stellar",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/xlm-usd_um_xperp-5yearly"
+  },
+  "XLV-USDT-SWAP": {
+    "exchange": "perp",
+    "base": "health-care-select-sector-spdr-fund",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.okx.com/trade-swap/xlv-usdt-swap"
   },
   "XOM-USDT-SWAP": {
     "exchange": "perp",
@@ -3310,6 +5678,13 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/xpd-usdt-swap"
   },
+  "XPD-USD_UM_XPERP-311219": {
+    "exchange": "perp",
+    "base": "palladium",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/xpd-usd_um_xperp-5yearly"
+  },
   "XPL-USDT-SWAP": {
     "exchange": "perp",
     "base": "plasma",
@@ -3317,12 +5692,26 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/xpl-usdt-swap"
   },
+  "XPL-USD_UM_XPERP-310711": {
+    "exchange": "perp",
+    "base": "plasma",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/xpl-usd_um_xperp-5yearly"
+  },
   "XPT-USDT-SWAP": {
     "exchange": "perp",
     "base": "platinum",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/xpt-usdt-swap"
+  },
+  "XPT-USD_UM_XPERP-311219": {
+    "exchange": "perp",
+    "base": "platinum",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/xpt-usd_um_xperp-5yearly"
   },
   "XRP-USD-SWAP": {
     "exchange": "perp",
@@ -3338,6 +5727,13 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/xrp-usdt-swap"
   },
+  "XRP-USD_UM_XPERP-310404": {
+    "exchange": "perp",
+    "base": "xrp",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/xrp-usd_um_xperp-5yearly"
+  },
   "XTZ-USDT-SWAP": {
     "exchange": "perp",
     "base": "tezos",
@@ -3351,6 +5747,13 @@
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/yb-usdt-swap"
+  },
+  "YB-USD_UM_XPERP-310829": {
+    "exchange": "perp",
+    "base": "yield-basis",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/yb-usd_um_xperp-5yearly"
   },
   "YFI-USDT-SWAP": {
     "exchange": "perp",
@@ -3373,6 +5776,13 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/zama-usdt-swap"
   },
+  "ZAMA-USD_UM_XPERP-310725": {
+    "exchange": "perp",
+    "base": "zama",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/zama-usd_um_xperp-5yearly"
+  },
   "ZBT-USDT-SWAP": {
     "exchange": "perp",
     "base": "zerobase",
@@ -3387,12 +5797,26 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/zec-usdt-swap"
   },
+  "ZEC-USD_UM_XPERP-310530": {
+    "exchange": "perp",
+    "base": "zcash",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/zec-usd_um_xperp-5yearly"
+  },
   "ZEN-USDT-SWAP": {
     "exchange": "perp",
     "base": "horizen",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/zen-usdt-swap"
+  },
+  "ZEN-USD_UM_XPERP-310912": {
+    "exchange": "perp",
+    "base": "horizen",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/zen-usd_um_xperp-5yearly"
   },
   "ZETA-USDT-SWAP": {
     "exchange": "perp",
@@ -3401,12 +5825,47 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/zeta-usdt-swap"
   },
+  "ZETA-USD_UM_XPERP-311212": {
+    "exchange": "perp",
+    "base": "zetachain",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/zeta-usd_um_xperp-5yearly"
+  },
+  "ZHIPU-USDT-SWAP": {
+    "exchange": "perp",
+    "base": "zhipu-ai",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.okx.com/trade-swap/zhipu-usdt-swap"
+  },
+  "ZHIPU-USD_UM_XPERP-310926": {
+    "exchange": "perp",
+    "base": "zhipu-ai",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/zhipu-usd_um_xperp-5yearly"
+  },
+  "ZHONGJI-USDT-SWAP": {
+    "exchange": "perp",
+    "base": "zhongji-innolight-h-shares",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.okx.com/trade-swap/zhongji-usdt-swap"
+  },
   "ZIL-USDT-SWAP": {
     "exchange": "perp",
     "base": "zilliqa",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/zil-usdt-swap"
+  },
+  "ZIL-USD_UM_XPERP-310801": {
+    "exchange": "perp",
+    "base": "zilliqa",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/zil-usd_um_xperp-5yearly"
   },
   "ZK-USDT-SWAP": {
     "exchange": "perp",
@@ -3415,12 +5874,26 @@
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/zk-usdt-swap"
   },
+  "ZK-USD_UM_XPERP-311212": {
+    "exchange": "perp",
+    "base": "zksync",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/zk-usd_um_xperp-5yearly"
+  },
   "ZKP-USDT-SWAP": {
     "exchange": "perp",
     "base": "zkpass",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/zkp-usdt-swap"
+  },
+  "ZKP-USD_UM_XPERP-310905": {
+    "exchange": "perp",
+    "base": "zkpass",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/zkp-usd_um_xperp-5yearly"
   },
   "ZM-USDT-SWAP": {
     "exchange": "perp",
@@ -3442,6 +5915,13 @@
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.okx.com/trade-swap/zro-usdt-swap"
+  },
+  "ZRO-USD_UM_XPERP-310822": {
+    "exchange": "perp",
+    "base": "layer-zero",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.okx.com/trade-futures/zro-usd_um_xperp-5yearly"
   },
   "ZRX-USDT-SWAP": {
     "exchange": "perp",

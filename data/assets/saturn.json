@@ -1,0 +1,22 @@
+{
+  "id": "saturn",
+  "display_name": "Saturn",
+  "symbol": "STRN",
+  "category": "crypto",
+  "tags": [
+    "DeFi",
+    "Governance"
+  ],
+  "about": {
+    "en": "STRN is the governance and utility token of Saturn (saturn.credit), a protocol that issues the USDat stablecoin and its staked version sUSDat, which carries exposure to Strategy's STRC preferred stock. Holders vote on the risk committee and governance rules, and staking STRN reduces fees on sUSDat. It is an ERC-20 token on Ethereum at 0x72934CD27C70F69C55371EE5C744b27A758882E2 with 18 decimals and a total supply of 1,000,000,000. It is unrelated to Starknet (STRK) and to other tokens named Saturn."
+  },
+  "urls": {
+    "Website": "https://saturn.credit/",
+    "Documentation": "https://saturncredit.gitbook.io/saturn-docs",
+    "Source code": "https://github.com/saturn-organization"
+  },
+  "external": {
+    "coingecko": "saturn",
+    "coinmarketcap": "42982"
+  }
+}
