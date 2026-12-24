@@ -28,7 +28,7 @@
     "base": "4stock",
     "quote": "usd-coin",
     "settlement": "usd-coin",
-    "url": "https://pro.edgex.exchange/en-US/perpetuals/4STOCKUSDC"
+    "delisted": true
   },
   "AAOIUSDC": {
     "exchange": "perp",
@@ -329,7 +329,7 @@
     "base": "cypherpunk-technologies",
     "quote": "usd-coin",
     "settlement": "usd-coin",
-    "url": "https://pro.edgex.exchange/en-US/perpetuals/CYPHUSDC"
+    "delisted": true
   },
   "CYSUSDC": {
     "exchange": "perp",
@@ -1023,7 +1023,7 @@
     "base": "tradr-2x-long-sndk-daily-etf",
     "quote": "usd-coin",
     "settlement": "usd-coin",
-    "url": "https://pro.edgex.exchange/en-US/perpetuals/SNXXUSDC"
+    "delisted": true
   },
   "SOFIUSDC": {
     "exchange": "perp",
