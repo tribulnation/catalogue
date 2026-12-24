@@ -39,7 +39,8 @@ class GtradeTest(unittest.TestCase):
   def test_committed_file_matches_generator(self):
     """The committed file is exactly what the generator makes from the fixture."""
     fixture = json.loads(gtrade.FIXTURE.read_text())
-    self.assertEqual(gtrade.OUTPUT.read_text(), gtrade.render(gtrade.instruments(fixture)),
+    text = gtrade.OUTPUT.read_text()
+    self.assertEqual(text, gtrade.render(gtrade.instruments(fixture, json.loads(text))),
                      'gtrade.json differs from scripts/gtrade.py output; run the script and commit the result')
 
   def test_fixture_is_in_its_canonical_form(self):
@@ -57,7 +58,7 @@ class GtradeTest(unittest.TestCase):
       {USDC: ['1', '1', '1', '0', '1'],
        WETH: ['1', '1', '1', '1', '1']},
     )}
-    out = gtrade.instruments(fx, TICKERS)
+    out = gtrade.instruments(fx, {}, TICKERS)
     self.assertEqual(list(out), ['arbitrum-usdc:BTC/USD', 'arbitrum-usdc:TSLA/USD', 'arbitrum-usdc:USD/JPY',
                                  'arbitrum-weth:BTC/USD', 'arbitrum-weth:TSLA/USD', 'arbitrum-weth:TSLA_1/USD',
                                  'arbitrum-weth:USD/JPY'])
@@ -89,7 +90,7 @@ class GtradeTest(unittest.TestCase):
     the plain TSLA, which `#TSLA-USD` no longer opens once TSLA_1 exists."""
     fx = {'arbitrum': chain([['TSLA', 'USD', 0, 0], ['TSLA_1', 'USD', 0, 0]], {USDC: ['1'] * 2})}
     with self.assertRaises(ValueError) as e:
-      gtrade.instruments(fx, TICKERS)
+      gtrade.instruments(fx, {}, TICKERS)
     self.assertIn('arbitrum-usdc:TSLA/USD: https://gains.trade/trading#TSLA-USD', str(e.exception))
     self.assertNotIn('TSLA_1/USD:', str(e.exception))
 
@@ -106,11 +107,24 @@ class GtradeTest(unittest.TestCase):
     pair whose maxLeverage is not 1."""
     fx = {'arbitrum': chain([['BTC', 'USD', 0, 1], ['USD', 'JPY', 0, 0]], {USDC: ['1'] * 2},
                             trading_state=1)}
-    out = gtrade.instruments(fx, TICKERS)
+    out = gtrade.instruments(fx, {}, TICKERS)
     self.assertEqual(list(out), ['arbitrum-usdc:BTC/USD', 'arbitrum-usdc:USD/JPY'])
     for id, inst in out.items():
       self.assertIs(inst['delisted'], True, id)
       self.assertNotIn('url', inst)
+
+  def test_committed_instrument_is_never_removed(self):
+    """One the fixture no longer lists (its cap dropped to 0) stays, `delisted` and without a
+    URL, on every later run too; it is live again once the venue lists it again."""
+    def btc(cap: str) -> dict:
+      return {'arbitrum': chain([['BTC', 'USD', 0, 0]], {USDC: [cap]})}
+    live = gtrade.instruments(btc('1'), {}, TICKERS)
+    closed = gtrade.instruments(btc('0'), live, TICKERS)
+    self.assertEqual(closed, {'arbitrum-usdc:BTC/USD': {
+      'exchange': 'arbitrum-usdc', 'base': 'bitcoin', 'quote': 'usd', 'settlement': 'usd-coin', 'delisted': True,
+    }})
+    self.assertEqual(gtrade.instruments(btc('0'), closed, TICKERS), closed)
+    self.assertEqual(gtrade.instruments(btc('1'), closed, TICKERS), live)
 
   def test_unknown_ticker_fails_with_list(self):
     """A new listing is not guessed: the run fails naming every unmapped ticker."""
@@ -119,7 +133,7 @@ class GtradeTest(unittest.TestCase):
       {USDC: ['1'] * 3},
     )}
     with self.assertRaises(ValueError) as e:
-      gtrade.instruments(fx, TICKERS)
+      gtrade.instruments(fx, {}, TICKERS)
     message = str(e.exception)
     self.assertIn('NEWCOIN: arbitrum-usdc:NEWCOIN/USD', message)
     self.assertIn('CHF: arbitrum-usdc:BTC/CHF', message)
@@ -132,7 +146,7 @@ class GtradeTest(unittest.TestCase):
     rows = ['1', '1']
     fx = {'arbitrum': chain([['BTC', 'USD', 0, 0], ['ETH', 'USD', 0, 1]], {USDC: rows, DAI: rows, WETH: rows},
                             inactive=('WETH',))}
-    out = gtrade.instruments(fx, TICKERS)
+    out = gtrade.instruments(fx, {}, TICKERS)
     self.assertEqual(list(out), ['arbitrum-dai:BTC/USD', 'arbitrum-usdc:BTC/USD', 'arbitrum-weth:BTC/USD'])
     for id in ('arbitrum-dai:BTC/USD', 'arbitrum-weth:BTC/USD'):
       self.assertIs(out[id]['delisted'], True, id)
@@ -157,13 +171,12 @@ class GtradeTest(unittest.TestCase):
     self.assertEqual({out[k]['quanto'] for k in cross}, {True})
 
   def test_changes_summary(self):
-    """The weekly refresh's pull request lists the ids added, removed and changed."""
-    old = {'a': {'base': 'x'}, 'b': {'base': 'y', 'url': 'u'}, 'c': {'base': 'z'}}
+    """The weekly refresh's pull request lists the ids added and changed."""
+    old = {'a': {'base': 'x'}, 'b': {'base': 'y', 'url': 'u'}}
     new = {'a': {'base': 'x'}, 'b': {'base': 'y', 'delisted': True}, 'd': {'base': 'w'}}
     text = gtrade.changes(old, new)
-    self.assertIn('1 added, 1 removed, 1 changed', text)
+    self.assertIn('1 added, 1 changed', text)
     self.assertIn('### Added (1)\n\n- `d`', text)
-    self.assertIn('### Removed (1)\n\n- `c`', text)
     self.assertIn('- `b`: `delisted`, `url`', text)
     self.assertEqual(gtrade.changes(old, old), 'No change to `gtrade.json`.\n')
     self.assertIn('- ... and 1 more', gtrade.changes({}, {'a': {}, 'b': {}}, limit=1))

@@ -20,7 +20,7 @@ The input is each chain's `GET https://backend-<chain>.gains.trade/trading-varia
     # this through lib/tests/test_gtrade.py)
     PYTHONPATH=lib/src .venv/bin/python scripts/gtrade.py --check
 
-`--markdown PATH` also writes the ids added, removed and changed against the committed
+`--markdown PATH` also writes the ids added and changed against the committed
 file. `.github/workflows/gtrade-sync.yml` runs `--refresh` weekly and opens a pull
 request when the instruments change; `scripts/check_gtrade_close_only.py` checks
 `CLOSE_ONLY` against the venue in the same workflow.
@@ -40,7 +40,9 @@ A pair is listed in a vault when:
 - and the vault gives it an open-interest cap (`pairOis[i].beforeV10.max` > 0).
 
 A delisted pair keeps its instruments too, marked `delisted` (and without a `url`), because
-trades opened before can still be open. One whose ticker is not mapped is skipped.
+trades opened before can still be open. One whose ticker is not mapped is skipped. For the
+same reason, an instrument in the committed file is never removed: one that no longer meets
+the two conditions, such as a pair whose cap drops to 0, is marked `delisted`.
 
 A vault that takes no new trades keeps its instruments the same way: every vault of a chain
 whose `tradingState` is not 0 (MegaETH is close-only, 1, since 2026-09-28), one whose
@@ -200,8 +202,11 @@ def _pegged_to(asset: str) -> str | None:
   return (record.get('pegged_to') or {}).get('asset')
 
 
-def instruments(fixture: Mapping[str, Any], tickers: Mapping[str, str] | None = None) -> dict[str, dict[str, Any]]:
-  """The perpetuals the fixture lists, keyed and ordered as in the committed file.
+def instruments(
+  fixture: Mapping[str, Any], committed: Mapping[str, Mapping[str, Any]], tickers: Mapping[str, str] | None = None,
+) -> dict[str, dict[str, Any]]:
+  """The perpetuals the fixture lists, and as `delisted` those in the `committed` file it no
+  longer does, keyed and ordered as in that file.
 
   Raises `ValueError` naming every listed ticker or collateral with no mapping, or every
   trading-page URL the app would open on another pair.
@@ -259,6 +264,9 @@ def instruments(fixture: Mapping[str, Any], tickers: Mapping[str, str] | None = 
       'gains.trade would open another pair for these URLs (see `app_pair`); fix `gtrade_url` '
       'in scripts/instrument_urls.py:\n' + '\n'.join(misrouted)
     )
+  for id, inst in committed.items():
+    if id not in out:
+      out[id] = {k: v for k, v in inst.items() if k != 'url'} | {'delisted': True}
   return dict(sorted(out.items(), key=lambda kv: kv[0].split(':', 1)))
 
 
@@ -268,21 +276,19 @@ def render(items: Mapping[str, Any]) -> str:
 
 def changes(old: Mapping[str, Any], new: Mapping[str, Any], limit: int = 50) -> str:
   """Markdown summary of how a regenerated file differs from the committed one: the ids
-  added, removed and changed (with the fields that changed), `limit` per list."""
+  added and changed (with the fields that changed), `limit` per list."""
   added = [id for id in new if id not in old]
-  removed = [id for id in old if id not in new]
   changed = {
     id: sorted(k for k in old[id].keys() | new[id].keys() if old[id].get(k) != new[id].get(k))
     for id in new if id in old and old[id] != new[id]
   }
-  if not (added or removed or changed):
+  if not (added or changed):
     return 'No change to `gtrade.json`.\n'
   def section(title: str, lines: list[str]) -> list[str]:
     more = [f'- ... and {len(lines) - limit} more'] if len(lines) > limit else []
     return [f'### {title} ({len(lines)})', '', *lines[:limit], *more, ''] if lines else []
-  out = [f'`gtrade.json`: {len(added)} added, {len(removed)} removed, {len(changed)} changed.', '']
+  out = [f'`gtrade.json`: {len(added)} added, {len(changed)} changed.', '']
   out += section('Added', [f'- `{id}`' for id in added])
-  out += section('Removed', [f'- `{id}`' for id in removed])
   out += section('Changed', [f'- `{id}`: {", ".join(f"`{k}`" for k in keys)}' for id, keys in changed.items()])
   return '\n'.join(out)
 
@@ -295,8 +301,7 @@ def findings(old: Mapping[str, Any], new: Mapping[str, Any]) -> list[dict]:
   """How the regenerated file differs from the committed one, as maintenance findings
   (`--report-json`), each with the draft that regenerating would apply.
 
-  An added id is `untranslated-market`, a removed one `stale-listing`, a flipped
-  `delisted` flag `stale-listing` or `delisted-live`, and any other changed field
+  An added id is `untranslated-market`, a flipped `delisted` flag `stale-listing` or `delisted-live`, and any other changed field
   (base, quote, settlement, quanto) `base-quote`.
   """
   file = 'data/instruments/perpetual/gtrade.json'
@@ -306,13 +311,6 @@ def findings(old: Mapping[str, Any], new: Mapping[str, Any]) -> list[dict]:
       out.append(generators.missing('gtrade', file, id, instrument['exchange'], instrument=instrument, volume_usd=None, evidence={}))
   for id, instrument in old.items():
     subject = market_subject(instrument.get('exchange', ''), id)
-    if id not in new:
-      out.append(make(
-        'stale-listing', platform='gtrade', subject=subject, severity='medium',
-        summary=f'gtrade {subject} is listed in the catalogue but no longer generated from the backend',
-        evidence={'venue_lists_it': False, 'draft': {'file': file, 'id': id, 'remove': True}},
-      ))
-      continue
     target = new[id]
     flipped = generators.flag(
       'gtrade', file, id, instrument.get('exchange', ''),
@@ -353,14 +351,15 @@ def main() -> None:
     FIXTURE.write_text(dump_fixture(fixture))
     print(f'Recorded {FIXTURE.relative_to(ROOT)}')
   fixture = json.loads(FIXTURE.read_text())
+  committed = json.loads(OUTPUT.read_text())
   try:
-    text = render(instruments(fixture))
+    text = render(instruments(fixture, committed))
   except ValueError as e:
     sys.exit(str(e))
   if args.markdown:
-    args.markdown.write_text(changes(json.loads(OUTPUT.read_text()), json.loads(text)))
+    args.markdown.write_text(changes(committed, json.loads(text)))
   if args.report_json:
-    generators.write(args.report_json, 'scripts/gtrade.py', ['gtrade'], CHECKS, findings(json.loads(OUTPUT.read_text()), json.loads(text)))
+    generators.write(args.report_json, 'scripts/gtrade.py', ['gtrade'], CHECKS, findings(committed, json.loads(text)))
   if args.check:
     if OUTPUT.read_text() != text:
       sys.exit(f'{OUTPUT.relative_to(ROOT)} differs from scripts/gtrade.py\'s output; run it and commit the result')

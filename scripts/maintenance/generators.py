@@ -7,8 +7,7 @@ A finding whose fix code can decide carries it in `evidence["draft"]`:
 
   {"file": "data/instruments/perpetual/hyperliquid.json", "id": "xyz:MU",
    "add": {...instrument...}            # a new instrument
-   | "set": {"delisted": true}, "unset": ["url"]   # fields to change on an existing one
-   | "remove": true}
+   | "set": {"delisted": true}, "unset": ["url"]}   # fields to change on an existing one
 
 `scripts/maintain.py --extra FILE` merges such reports into a run, so their findings get
 the same exceptions and the same output.

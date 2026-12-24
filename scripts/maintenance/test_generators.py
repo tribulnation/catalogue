@@ -73,7 +73,6 @@ class GtradeTest(unittest.TestCase):
     old = {
       'a:BTC/USD': {'exchange': 'a', 'base': 'bitcoin', 'quote': 'usd', 'settlement': 'usd-coin'},
       'a:ETH/USD': {'exchange': 'a', 'base': 'ethereum', 'quote': 'usd', 'settlement': 'usd-coin'},
-      'a:GONE/USD': {'exchange': 'a', 'base': 'gone', 'quote': 'usd', 'settlement': 'usd-coin'},
     }
     new = {
       'a:BTC/USD': {**old['a:BTC/USD'], 'delisted': True},
@@ -84,16 +83,14 @@ class GtradeTest(unittest.TestCase):
     self.assertEqual(sorted(found), [
       'base-quote:gtrade:a:a:ETH/USD',
       'stale-listing:gtrade:a:a:BTC/USD',
-      'stale-listing:gtrade:a:a:GONE/USD',
       'untranslated-market:gtrade:a:a:SOL/USD',
     ])
     self.assertEqual(found['base-quote:gtrade:a:a:ETH/USD']['evidence']['draft']['set'], {'quote': 'tether'})
-    self.assertTrue(found['stale-listing:gtrade:a:a:GONE/USD']['evidence']['draft']['remove'])
 
   def test_committed_file_matches(self):
     """The committed file is the fixture's output, so there is nothing to report."""
     old = json.loads(gtrade.OUTPUT.read_text())
-    self.assertEqual(gtrade.findings(old, json.loads(gtrade.render(gtrade.instruments(json.loads(gtrade.FIXTURE.read_text()))))), [])
+    self.assertEqual(gtrade.findings(old, json.loads(gtrade.render(gtrade.instruments(json.loads(gtrade.FIXTURE.read_text()), old)))), [])
 
 
 class BinanceGapsTest(unittest.TestCase):

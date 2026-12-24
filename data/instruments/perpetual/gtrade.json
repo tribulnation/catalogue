@@ -1997,6 +1997,14 @@
     "quanto": true,
     "url": "https://gains.trade/trading#META-USD"
   },
+  "arbitrum-gns:MNT/USD": {
+    "exchange": "arbitrum-gns",
+    "base": "mantle",
+    "quote": "usd",
+    "settlement": "gains-network",
+    "quanto": true,
+    "delisted": true
+  },
   "arbitrum-gns:MON/USD": {
     "exchange": "arbitrum-gns",
     "base": "monad",
@@ -4743,6 +4751,14 @@
     "settlement": "wrapped-ether",
     "quanto": true,
     "url": "https://gains.trade/trading#META-USD"
+  },
+  "arbitrum-weth:MNT/USD": {
+    "exchange": "arbitrum-weth",
+    "base": "mantle",
+    "quote": "usd",
+    "settlement": "wrapped-ether",
+    "quanto": true,
+    "delisted": true
   },
   "arbitrum-weth:MON/USD": {
     "exchange": "arbitrum-weth",
@@ -12098,6 +12114,14 @@
   "polygon-weth:META/USD": {
     "exchange": "polygon-weth",
     "base": "meta-platforms",
+    "quote": "usd",
+    "settlement": "wrapped-ether",
+    "quanto": true,
+    "delisted": true
+  },
+  "polygon-weth:MNT/USD": {
+    "exchange": "polygon-weth",
+    "base": "mantle",
     "quote": "usd",
     "settlement": "wrapped-ether",
     "quanto": true,
