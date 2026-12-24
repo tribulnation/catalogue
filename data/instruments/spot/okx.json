@@ -191,6 +191,30 @@
     "quote": "tether",
     "url": "https://www.okx.com/trade-spot/aeon-usdt"
   },
+  "AERO-EUR": {
+    "exchange": "spot",
+    "base": "aerodrome",
+    "quote": "euro",
+    "url": "https://www.okx.com/trade-spot/aero-eur"
+  },
+  "AERO-TRY": {
+    "exchange": "spot",
+    "base": "aerodrome",
+    "quote": "turkish-lira",
+    "url": "https://www.okx.com/trade-spot/aero-try"
+  },
+  "AERO-USDC": {
+    "exchange": "spot",
+    "base": "aerodrome",
+    "quote": "usd-coin",
+    "url": "https://www.okx.com/trade-spot/aero-usdc"
+  },
+  "AERO-USDT": {
+    "exchange": "spot",
+    "base": "aerodrome",
+    "quote": "tether",
+    "url": "https://www.okx.com/trade-spot/aero-usdt"
+  },
   "AEVO-EUR": {
     "exchange": "spot",
     "base": "aevo-exchange",
@@ -677,6 +701,18 @@
     "quote": "tether",
     "url": "https://www.okx.com/trade-spot/auction-usdt"
   },
+  "AUDM-AUD": {
+    "exchange": "spot",
+    "base": "audm",
+    "quote": "australian-dollar",
+    "url": "https://www.okx.com/trade-spot/audm-aud"
+  },
+  "AUDM-USDT": {
+    "exchange": "spot",
+    "base": "audm",
+    "quote": "tether",
+    "url": "https://www.okx.com/trade-spot/audm-usdt"
+  },
   "AVAX-EUR": {
     "exchange": "spot",
     "base": "avalanche",
@@ -958,6 +994,18 @@
     "base": "berachain",
     "quote": "tether",
     "url": "https://www.okx.com/trade-spot/bera-usdt"
+  },
+  "BETH-ETH": {
+    "exchange": "spot",
+    "base": "okx-beth",
+    "quote": "ethereum",
+    "url": "https://www.okx.com/trade-spot/beth-eth"
+  },
+  "BETH-USDT": {
+    "exchange": "spot",
+    "base": "okx-beth",
+    "quote": "tether",
+    "url": "https://www.okx.com/trade-spot/beth-usdt"
   },
   "BICO-EUR": {
     "exchange": "spot",
@@ -1367,6 +1415,12 @@
     "quote": "tether",
     "url": "https://www.okx.com/trade-spot/celr-usdt"
   },
+  "CETUS-EUR": {
+    "exchange": "spot",
+    "base": "cetus-protocol",
+    "quote": "euro",
+    "url": "https://www.okx.com/trade-spot/cetus-eur"
+  },
   "CETUS-USDC": {
     "exchange": "spot",
     "base": "cetus-protocol",
@@ -1756,6 +1810,30 @@
     "base": "dash",
     "quote": "tether",
     "url": "https://www.okx.com/trade-spot/dash-usdt"
+  },
+  "DATA-EUR": {
+    "exchange": "spot",
+    "base": "story",
+    "quote": "euro",
+    "url": "https://www.okx.com/trade-spot/data-eur"
+  },
+  "DATA-TRY": {
+    "exchange": "spot",
+    "base": "story",
+    "quote": "turkish-lira",
+    "url": "https://www.okx.com/trade-spot/data-try"
+  },
+  "DATA-USDC": {
+    "exchange": "spot",
+    "base": "story",
+    "quote": "usd-coin",
+    "url": "https://www.okx.com/trade-spot/data-usdc"
+  },
+  "DATA-USDT": {
+    "exchange": "spot",
+    "base": "story",
+    "quote": "tether",
+    "url": "https://www.okx.com/trade-spot/data-usdt"
   },
   "DEGEN-EUR": {
     "exchange": "spot",
@@ -2458,6 +2536,12 @@
     "base": "gala",
     "quote": "tether",
     "url": "https://www.okx.com/trade-spot/gala-usdt"
+  },
+  "GALFT-USDT": {
+    "exchange": "spot",
+    "base": "galatasaray-fan-token",
+    "quote": "tether",
+    "url": "https://www.okx.com/trade-spot/galft-usdt"
   },
   "GAS-EUR": {
     "exchange": "spot",
@@ -3623,6 +3707,24 @@
     "quote": "tether",
     "url": "https://www.okx.com/trade-spot/meme-usdt"
   },
+  "MENGO-EUR": {
+    "exchange": "spot",
+    "base": "flamengo-fan-token",
+    "quote": "euro",
+    "url": "https://www.okx.com/trade-spot/mengo-eur"
+  },
+  "MENGO-USDC": {
+    "exchange": "spot",
+    "base": "flamengo-fan-token",
+    "quote": "usd-coin",
+    "url": "https://www.okx.com/trade-spot/mengo-usdc"
+  },
+  "MENGO-USDT": {
+    "exchange": "spot",
+    "base": "flamengo-fan-token",
+    "quote": "tether",
+    "url": "https://www.okx.com/trade-spot/mengo-usdt"
+  },
   "MERL-EUR": {
     "exchange": "spot",
     "base": "merlin-chain",
@@ -3863,6 +3965,30 @@
     "quote": "tether",
     "url": "https://www.okx.com/trade-spot/near-usdt"
   },
+  "NEIRO-EUR": {
+    "exchange": "spot",
+    "base": "neiro",
+    "quote": "euro",
+    "url": "https://www.okx.com/trade-spot/neiro-eur"
+  },
+  "NEIRO-TRY": {
+    "exchange": "spot",
+    "base": "neiro",
+    "quote": "turkish-lira",
+    "url": "https://www.okx.com/trade-spot/neiro-try"
+  },
+  "NEIRO-USDC": {
+    "exchange": "spot",
+    "base": "neiro",
+    "quote": "usd-coin",
+    "url": "https://www.okx.com/trade-spot/neiro-usdc"
+  },
+  "NEIRO-USDT": {
+    "exchange": "spot",
+    "base": "neiro",
+    "quote": "tether",
+    "url": "https://www.okx.com/trade-spot/neiro-usdt"
+  },
   "NEO-EUR": {
     "exchange": "spot",
     "base": "neo",
@@ -4036,6 +4162,18 @@
     "base": "okb",
     "quote": "tether",
     "url": "https://www.okx.com/trade-spot/okb-usdt"
+  },
+  "OKSOL-SOL": {
+    "exchange": "spot",
+    "base": "oksol",
+    "quote": "solana",
+    "url": "https://www.okx.com/trade-spot/oksol-sol"
+  },
+  "OKSOL-USDT": {
+    "exchange": "spot",
+    "base": "oksol",
+    "quote": "tether",
+    "url": "https://www.okx.com/trade-spot/oksol-usdt"
   },
   "OL-EUR": {
     "exchange": "spot",
@@ -4516,6 +4654,24 @@
     "base": "pons",
     "quote": "tether",
     "url": "https://www.okx.com/trade-spot/pons-usdt"
+  },
+  "POR-EUR": {
+    "exchange": "spot",
+    "base": "portugal-national-team-fan-token",
+    "quote": "euro",
+    "url": "https://www.okx.com/trade-spot/por-eur"
+  },
+  "POR-USDC": {
+    "exchange": "spot",
+    "base": "portugal-national-team-fan-token",
+    "quote": "usd-coin",
+    "url": "https://www.okx.com/trade-spot/por-usdc"
+  },
+  "POR-USDT": {
+    "exchange": "spot",
+    "base": "portugal-national-team-fan-token",
+    "quote": "tether",
+    "url": "https://www.okx.com/trade-spot/por-usdt"
   },
   "PROMPT-EUR": {
     "exchange": "spot",
@@ -5333,6 +5489,24 @@
     "quote": "tether",
     "url": "https://www.okx.com/trade-spot/spk-usdt"
   },
+  "SPURS-EUR": {
+    "exchange": "spot",
+    "base": "tottenham-hotspur-fan-token",
+    "quote": "euro",
+    "url": "https://www.okx.com/trade-spot/spurs-eur"
+  },
+  "SPURS-USDC": {
+    "exchange": "spot",
+    "base": "tottenham-hotspur-fan-token",
+    "quote": "usd-coin",
+    "url": "https://www.okx.com/trade-spot/spurs-usdc"
+  },
+  "SPURS-USDT": {
+    "exchange": "spot",
+    "base": "tottenham-hotspur-fan-token",
+    "quote": "tether",
+    "url": "https://www.okx.com/trade-spot/spurs-usdt"
+  },
   "SSV-EUR": {
     "exchange": "spot",
     "base": "ssv-network",
@@ -5398,6 +5572,30 @@
     "base": "starknet",
     "quote": "tether",
     "url": "https://www.okx.com/trade-spot/strk-usdt"
+  },
+  "STRN-EUR": {
+    "exchange": "spot",
+    "base": "saturn",
+    "quote": "euro",
+    "url": "https://www.okx.com/trade-spot/strn-eur"
+  },
+  "STRN-TRY": {
+    "exchange": "spot",
+    "base": "saturn",
+    "quote": "turkish-lira",
+    "url": "https://www.okx.com/trade-spot/strn-try"
+  },
+  "STRN-USDC": {
+    "exchange": "spot",
+    "base": "saturn",
+    "quote": "usd-coin",
+    "url": "https://www.okx.com/trade-spot/strn-usdc"
+  },
+  "STRN-USDT": {
+    "exchange": "spot",
+    "base": "saturn",
+    "quote": "tether",
+    "url": "https://www.okx.com/trade-spot/strn-usdt"
   },
   "STX-EUR": {
     "exchange": "spot",
@@ -5645,6 +5843,24 @@
     "quote": "tether",
     "url": "https://www.okx.com/trade-spot/toshi-usdt"
   },
+  "TRA-EUR": {
+    "exchange": "spot",
+    "base": "trabzonspor-fan-token",
+    "quote": "euro",
+    "url": "https://www.okx.com/trade-spot/tra-eur"
+  },
+  "TRA-USDC": {
+    "exchange": "spot",
+    "base": "trabzonspor-fan-token",
+    "quote": "usd-coin",
+    "url": "https://www.okx.com/trade-spot/tra-usdc"
+  },
+  "TRA-USDT": {
+    "exchange": "spot",
+    "base": "trabzonspor-fan-token",
+    "quote": "tether",
+    "url": "https://www.okx.com/trade-spot/tra-usdt"
+  },
   "TRB-EUR": {
     "exchange": "spot",
     "base": "tellor",
@@ -5831,6 +6047,12 @@
     "quote": "tether",
     "url": "https://www.okx.com/trade-spot/usd1-usdt"
   },
+  "USDC-AED": {
+    "exchange": "spot",
+    "base": "usd-coin",
+    "quote": "uae-dirham",
+    "url": "https://www.okx.com/trade-spot/usdc-aed"
+  },
   "USDC-AUD": {
     "exchange": "spot",
     "base": "usd-coin",
@@ -5926,6 +6148,12 @@
     "base": "tether",
     "quote": "brazilian-real",
     "url": "https://www.okx.com/trade-spot/usdt-brl"
+  },
+  "USDT-BRL1": {
+    "exchange": "spot",
+    "base": "tether",
+    "quote": "brl1",
+    "url": "https://www.okx.com/trade-spot/usdt-brl1"
   },
   "USDT-EUR": {
     "exchange": "spot",
