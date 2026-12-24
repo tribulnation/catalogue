@@ -118,6 +118,20 @@ class NadoUrlsTest(unittest.TestCase):
         )
 
 
+class OkxUrlsTest(unittest.TestCase):
+  """Swap pages use the instrument ID; X-Perp pages replace the expiry with the tenor."""
+
+  def test_perpetual_urls(self):
+    """The dated X-Perp path opens another market, so it must not be written."""
+    symbols = Symbols(Path(__file__).resolve().parents[1] / 'data')
+    for id, path in (
+      ('BTC-USDT-SWAP', 'trade-swap/btc-usdt-swap'),
+      ('BTC-USD_UM_XPERP-310404', 'trade-futures/btc-usd_um_xperp-5yearly'),
+    ):
+      with self.subTest(id=id):
+        self.assertEqual(PERPETUAL_RULES['okx'](id, {}, symbols), f'https://www.okx.com/{path}')
+
+
 class MarginTradeUrlsTest(unittest.TestCase):
   """Pairs use the app's `-` slug."""
 

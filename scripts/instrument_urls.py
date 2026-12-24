@@ -209,6 +209,15 @@ def blofin_perpetual_url(id: str, instrument: Instrument, symbols: Symbols) -> s
   return f'https://blofin.com/futures/{id}'
 
 
+def okx_perpetual_url(id: str, instrument: Instrument, symbols: Symbols) -> str:
+  """`BTC-USDT-SWAP` trades at `/trade-swap/btc-usdt-swap`. An X-Perp's page names its
+  tenor, not its expiry: `BTC-USD_UM_XPERP-310404` trades at
+  `/trade-futures/btc-usd_um_xperp-5yearly`; the dated path opens another market."""
+  if '_XPERP-' in id:
+    return f'https://www.okx.com/trade-futures/{id.rsplit("-", 1)[0].lower()}-5yearly'
+  return f'https://www.okx.com/trade-swap/{id.lower()}'
+
+
 def ostium_url(id: str, instrument: Instrument, symbols: Symbols) -> str:
   """`BTC-USD` trades at `/trade?from=BTC&to=USD`."""
   base, quote = id.split('-')
@@ -330,7 +339,7 @@ PERPETUAL_RULES: dict[str, Rule] = {
   'margin-trade': margin_trade_url,
   'mexc': lambda id, inst, sym: f'https://www.mexc.com/futures/{id}',
   'nado': lambda id, inst, sym: 'https://app.nado.xyz/perpetuals?market=' + id.removesuffix('-PERP'),
-  'okx': lambda id, inst, sym: f'https://www.okx.com/trade-swap/{id.lower()}',
+  'okx': okx_perpetual_url,
   'paradex': lambda id, inst, sym: f'https://app.paradex.trade/trade/{id}',
   'variational': lambda id, inst, sym: 'https://omni.variational.io/perpetual/' + id.removesuffix('-PERP'),
   'phemex': lambda id, inst, sym: f'https://phemex.com/futures/trade/{id}',
