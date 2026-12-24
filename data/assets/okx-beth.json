@@ -1,0 +1,18 @@
+{
+  "id": "okx-beth",
+  "display_name": "OKX BETH",
+  "symbol": "BETH",
+  "category": "crypto",
+  "about": {
+    "en": "BETH is OKX's liquid staking token for staked ETH. Users who stake ETH through OKX receive BETH at a 1:1 ratio, earn staking rewards on their BETH balance, and can trade it or use it as collateral on OKX. Where OKX allows withdrawal, it leaves for X Layer as xBETH, a separate token whose rewards accrue in its conversion rate. It is a claim on OKX and is unrelated to Binance's token of the same symbol."
+  },
+  "pegged_to": {
+    "asset": "ethereum"
+  },
+  "urls": {
+    "Documentation": "https://www.okx.com/help/eth-staking-faq"
+  },
+  "external": {
+    "coingecko": "okx-beth"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "oksol",
+  "display_name": "OKX Liquid Staked Solana",
+  "symbol": "OKSOL",
+  "category": "crypto",
+  "about": {
+    "en": "OKSOL is OKX's in-platform liquid staking token for staked SOL. Users who stake SOL through OKX receive OKSOL at a 1:1 ratio, keep earning staking rewards, and can trade it or use it as collateral on OKX. It is a claim on OKX, distinct from SOL and from on-chain staking tokens such as JitoSOL."
+  },
+  "pegged_to": {
+    "asset": "solana"
+  },
+  "urls": {
+    "Documentation": "https://www.okx.com/learn/what-is-oksol"
+  }
+}
