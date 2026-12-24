@@ -254,6 +254,13 @@
     "settlement": "usd-coin",
     "url": "https://pro.edgex.exchange/en-US/perpetuals/CBRSUSDC"
   },
+  "CCUSDC": {
+    "exchange": "perp",
+    "base": "canton",
+    "quote": "usd-coin",
+    "settlement": "usd-coin",
+    "url": "https://pro.edgex.exchange/en-US/perpetuals/CCUSDC"
+  },
   "CLUSDC": {
     "exchange": "perp",
     "base": "west-texas-intermediate",
@@ -807,6 +814,13 @@
     "settlement": "usd-coin",
     "url": "https://pro.edgex.exchange/en-US/perpetuals/OUSTUSDC"
   },
+  "PAPERUSDC": {
+    "exchange": "perp",
+    "base": "papertrade",
+    "quote": "usd-coin",
+    "settlement": "usd-coin",
+    "delisted": true
+  },
   "PATHUSDC": {
     "exchange": "perp",
     "base": "uipath",
@@ -988,6 +1002,14 @@
     "quote": "usd-coin",
     "settlement": "usd-coin",
     "url": "https://pro.edgex.exchange/en-US/perpetuals/SKUUUSDC"
+  },
+  "SNDK2USDC": {
+    "exchange": "perp",
+    "base": "sandisk",
+    "quote": "usd-coin",
+    "settlement": "usd-coin",
+    "multiplier": 8,
+    "delisted": true
   },
   "SNDKUSDC": {
     "exchange": "perp",
@@ -1184,6 +1206,13 @@
     "quote": "usd-coin",
     "settlement": "usd-coin",
     "url": "https://pro.edgex.exchange/en-US/perpetuals/USUSDC"
+  },
+  "VARUSDC": {
+    "exchange": "perp",
+    "base": "variational",
+    "quote": "usd-coin",
+    "settlement": "usd-coin",
+    "url": "https://pro.edgex.exchange/en-US/perpetuals/VARUSDC"
   },
   "VELVETUSDC": {
     "exchange": "perp",
