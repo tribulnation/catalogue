@@ -28,7 +28,7 @@
     "base": "4stock",
     "quote": "usd-coin",
     "settlement": "usd-coin",
-    "url": "https://pro.edgex.exchange/en-US/perpetuals/4STOCKUSDC"
+    "delisted": true
   },
   "AAOIUSDC": {
     "exchange": "perp",
@@ -254,6 +254,13 @@
     "settlement": "usd-coin",
     "url": "https://pro.edgex.exchange/en-US/perpetuals/CBRSUSDC"
   },
+  "CCUSDC": {
+    "exchange": "perp",
+    "base": "canton",
+    "quote": "usd-coin",
+    "settlement": "usd-coin",
+    "url": "https://pro.edgex.exchange/en-US/perpetuals/CCUSDC"
+  },
   "CLUSDC": {
     "exchange": "perp",
     "base": "west-texas-intermediate",
@@ -322,7 +329,7 @@
     "base": "cypherpunk-technologies",
     "quote": "usd-coin",
     "settlement": "usd-coin",
-    "url": "https://pro.edgex.exchange/en-US/perpetuals/CYPHUSDC"
+    "delisted": true
   },
   "CYSUSDC": {
     "exchange": "perp",
@@ -807,6 +814,13 @@
     "settlement": "usd-coin",
     "url": "https://pro.edgex.exchange/en-US/perpetuals/OUSTUSDC"
   },
+  "PAPERUSDC": {
+    "exchange": "perp",
+    "base": "papertrade",
+    "quote": "usd-coin",
+    "settlement": "usd-coin",
+    "delisted": true
+  },
   "PATHUSDC": {
     "exchange": "perp",
     "base": "uipath",
@@ -989,6 +1003,14 @@
     "settlement": "usd-coin",
     "url": "https://pro.edgex.exchange/en-US/perpetuals/SKUUUSDC"
   },
+  "SNDK2USDC": {
+    "exchange": "perp",
+    "base": "sandisk",
+    "quote": "usd-coin",
+    "settlement": "usd-coin",
+    "multiplier": 8,
+    "delisted": true
+  },
   "SNDKUSDC": {
     "exchange": "perp",
     "base": "sandisk",
@@ -1001,7 +1023,7 @@
     "base": "tradr-2x-long-sndk-daily-etf",
     "quote": "usd-coin",
     "settlement": "usd-coin",
-    "url": "https://pro.edgex.exchange/en-US/perpetuals/SNXXUSDC"
+    "delisted": true
   },
   "SOFIUSDC": {
     "exchange": "perp",
@@ -1184,6 +1206,13 @@
     "quote": "usd-coin",
     "settlement": "usd-coin",
     "url": "https://pro.edgex.exchange/en-US/perpetuals/USUSDC"
+  },
+  "VARUSDC": {
+    "exchange": "perp",
+    "base": "variational",
+    "quote": "usd-coin",
+    "settlement": "usd-coin",
+    "url": "https://pro.edgex.exchange/en-US/perpetuals/VARUSDC"
   },
   "VELVETUSDC": {
     "exchange": "perp",
