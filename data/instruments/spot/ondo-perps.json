@@ -1,0 +1,80 @@
+{
+  "GLD-USDC": {
+    "exchange": "spot",
+    "base": "spdr-gold-shares-ondo-tokenized-etf",
+    "quote": "usd-coin",
+    "url": "https://app.ondoperps.xyz/trade/spot/GLD-USDC"
+  },
+  "SLV-USDC": {
+    "exchange": "spot",
+    "base": "ishares-silver-trust-ondo-tokenized-stock",
+    "quote": "usd-coin",
+    "url": "https://app.ondoperps.xyz/trade/spot/SLV-USDC"
+  },
+  "CRCL-USDC": {
+    "exchange": "spot",
+    "base": "circle-internet-group-ondo-tokenized-stock",
+    "quote": "usd-coin",
+    "url": "https://app.ondoperps.xyz/trade/spot/CRCL-USDC"
+  },
+  "SPCX-USDC": {
+    "exchange": "spot",
+    "base": "spacex-ondo-tokenized-stock",
+    "quote": "usd-coin",
+    "url": "https://app.ondoperps.xyz/trade/spot/SPCX-USDC"
+  },
+  "TSLA-USDC": {
+    "exchange": "spot",
+    "base": "tesla-ondo-tokenized-stock",
+    "quote": "usd-coin",
+    "url": "https://app.ondoperps.xyz/trade/spot/TSLA-USDC"
+  },
+  "DRAM-USDC": {
+    "exchange": "spot",
+    "base": "roundhill-memory-etf-ondo-tokenized-etf",
+    "quote": "usd-coin",
+    "url": "https://app.ondoperps.xyz/trade/spot/DRAM-USDC"
+  },
+  "MSTR-USDC": {
+    "exchange": "spot",
+    "base": "microstrategy-ondo-tokenized-stock",
+    "quote": "usd-coin",
+    "url": "https://app.ondoperps.xyz/trade/spot/MSTR-USDC"
+  },
+  "INTC-USDC": {
+    "exchange": "spot",
+    "base": "intel-ondo-tokenized-stock",
+    "quote": "usd-coin",
+    "url": "https://app.ondoperps.xyz/trade/spot/INTC-USDC"
+  },
+  "COIN-USDC": {
+    "exchange": "spot",
+    "base": "coinbase-ondo-tokenized-stock",
+    "quote": "usd-coin",
+    "url": "https://app.ondoperps.xyz/trade/spot/COIN-USDC"
+  },
+  "AMD-USDC": {
+    "exchange": "spot",
+    "base": "amd-ondo-tokenized-stock",
+    "quote": "usd-coin",
+    "url": "https://app.ondoperps.xyz/trade/spot/AMD-USDC"
+  },
+  "ANT-USDC": {
+    "exchange": "spot",
+    "base": "anthropic-ondo-tokenized-stock",
+    "quote": "usd-coin",
+    "url": "https://app.ondoperps.xyz/trade/spot/ANT-USDC"
+  },
+  "OPAIPon-USDC": {
+    "exchange": "spot",
+    "base": "openai-ondo-private-market-note",
+    "quote": "usd-coin",
+    "url": "https://app.ondoperps.xyz/trade/spot/OPAIPon-USDC"
+  },
+  "USDY-USDC": {
+    "exchange": "spot",
+    "base": "ondo-us-dollar-yield",
+    "quote": "usd-coin",
+    "url": "https://app.ondoperps.xyz/trade/spot/USDY-USDC"
+  }
+}

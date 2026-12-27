@@ -1,0 +1,16 @@
+{
+  "id": "openai-ondo-private-market-note",
+  "display_name": "OpenAI (Ondo Private Market Note)",
+  "symbol": "OPAIPon",
+  "category": "rwa",
+  "about": {
+    "en": "OPAIPon is an Ondo Private Markets Note on OpenAI, issued by PM Issuer Co (BVI) Limited. One note references one OpenAI common share and pays out once, in the settlement currency, after a qualifying event such as an IPO or an acquisition. It is an unsecured debt obligation of the issuer: it is not backed by OpenAI shares and gives no ownership or shareholder rights. It is an ERC-20 on Ethereum at 0x1201dcfc7c0b2ce46c7604bf104234ab42a56bbd."
+  },
+  "urls": {
+    "Documentation": "https://docs.ondo.finance/private-markets/overview",
+    "Website": "https://app.ondo.finance/"
+  },
+  "external": {
+    "coingecko": "openai-ondo-private-market-note"
+  }
+}

@@ -1,0 +1,753 @@
+{
+  "AAVE-USD.P": {
+    "exchange": "perp",
+    "base": "aave",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.ondoperps.xyz/trade/perps/AAVE-USD.P"
+  },
+  "BNB-USD.P": {
+    "exchange": "perp",
+    "base": "bnb",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.ondoperps.xyz/trade/perps/BNB-USD.P"
+  },
+  "BTC-USD.P": {
+    "exchange": "perp",
+    "base": "bitcoin",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.ondoperps.xyz/trade/perps/BTC-USD.P"
+  },
+  "ENA-USD.P": {
+    "exchange": "perp",
+    "base": "ethena",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.ondoperps.xyz/trade/perps/ENA-USD.P"
+  },
+  "ETH-USD.P": {
+    "exchange": "perp",
+    "base": "ethereum",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.ondoperps.xyz/trade/perps/ETH-USD.P"
+  },
+  "HYPE-USD.P": {
+    "exchange": "perp",
+    "base": "hyperliquid",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.ondoperps.xyz/trade/perps/HYPE-USD.P"
+  },
+  "kPEPE-USD.P": {
+    "exchange": "perp",
+    "base": "pepe",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "multiplier": 1000,
+    "url": "https://app.ondoperps.xyz/trade/perps/kPEPE-USD.P"
+  },
+  "LIT-USD.P": {
+    "exchange": "perp",
+    "base": "lighter",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.ondoperps.xyz/trade/perps/LIT-USD.P"
+  },
+  "LINK-USD.P": {
+    "exchange": "perp",
+    "base": "chainlink",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.ondoperps.xyz/trade/perps/LINK-USD.P"
+  },
+  "NEAR-USD.P": {
+    "exchange": "perp",
+    "base": "near",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.ondoperps.xyz/trade/perps/NEAR-USD.P"
+  },
+  "ONDO-USD.P": {
+    "exchange": "perp",
+    "base": "ondo",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.ondoperps.xyz/trade/perps/ONDO-USD.P"
+  },
+  "PEARL-USD.P": {
+    "exchange": "perp",
+    "base": "pearl",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.ondoperps.xyz/trade/perps/PEARL-USD.P"
+  },
+  "PUMP-USD.P": {
+    "exchange": "perp",
+    "base": "pump",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.ondoperps.xyz/trade/perps/PUMP-USD.P"
+  },
+  "SOL-USD.P": {
+    "exchange": "perp",
+    "base": "solana",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.ondoperps.xyz/trade/perps/SOL-USD.P"
+  },
+  "SUI-USD.P": {
+    "exchange": "perp",
+    "base": "sui",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.ondoperps.xyz/trade/perps/SUI-USD.P"
+  },
+  "VVV-USD.P": {
+    "exchange": "perp",
+    "base": "venice-token",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.ondoperps.xyz/trade/perps/VVV-USD.P"
+  },
+  "XMR-USD.P": {
+    "exchange": "perp",
+    "base": "monero",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.ondoperps.xyz/trade/perps/XMR-USD.P"
+  },
+  "XRP-USD.P": {
+    "exchange": "perp",
+    "base": "xrp",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.ondoperps.xyz/trade/perps/XRP-USD.P"
+  },
+  "ZEC-USD.P": {
+    "exchange": "perp",
+    "base": "zcash",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.ondoperps.xyz/trade/perps/ZEC-USD.P"
+  },
+  "AAPL-USD.P": {
+    "exchange": "perp",
+    "base": "apple",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.ondoperps.xyz/trade/perps/AAPL-USD.P"
+  },
+  "ADBE-USD.P": {
+    "exchange": "perp",
+    "base": "adobe",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "delisted": true
+  },
+  "AMD-USD.P": {
+    "exchange": "perp",
+    "base": "advanced-micro-devices",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.ondoperps.xyz/trade/perps/AMD-USD.P"
+  },
+  "AMZN-USD.P": {
+    "exchange": "perp",
+    "base": "amazon",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.ondoperps.xyz/trade/perps/AMZN-USD.P"
+  },
+  "ARM-USD.P": {
+    "exchange": "perp",
+    "base": "arm-holdings-adr",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.ondoperps.xyz/trade/perps/ARM-USD.P"
+  },
+  "ASML-USD.P": {
+    "exchange": "perp",
+    "base": "asml-holding",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.ondoperps.xyz/trade/perps/ASML-USD.P"
+  },
+  "AVGO-USD.P": {
+    "exchange": "perp",
+    "base": "broadcom",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.ondoperps.xyz/trade/perps/AVGO-USD.P"
+  },
+  "BABA-USD.P": {
+    "exchange": "perp",
+    "base": "alibaba-group-adr",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.ondoperps.xyz/trade/perps/BABA-USD.P"
+  },
+  "BB-USD.P": {
+    "exchange": "perp",
+    "base": "blackberry",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.ondoperps.xyz/trade/perps/BB-USD.P"
+  },
+  "BE-USD.P": {
+    "exchange": "perp",
+    "base": "bloom-energy",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.ondoperps.xyz/trade/perps/BE-USD.P"
+  },
+  "BMNR-USD.P": {
+    "exchange": "perp",
+    "base": "bitmine-immersion-technologies",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.ondoperps.xyz/trade/perps/BMNR-USD.P"
+  },
+  "CBRS-USD.P": {
+    "exchange": "perp",
+    "base": "cerebras-systems",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.ondoperps.xyz/trade/perps/CBRS-USD.P"
+  },
+  "COIN-USD.P": {
+    "exchange": "perp",
+    "base": "coinbase",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.ondoperps.xyz/trade/perps/COIN-USD.P"
+  },
+  "COST-USD.P": {
+    "exchange": "perp",
+    "base": "costco-wholesale",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.ondoperps.xyz/trade/perps/COST-USD.P"
+  },
+  "CRCL-USD.P": {
+    "exchange": "perp",
+    "base": "circle-internet-group",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.ondoperps.xyz/trade/perps/CRCL-USD.P"
+  },
+  "CRWD-USD.P": {
+    "exchange": "perp",
+    "base": "crowdstrike",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.ondoperps.xyz/trade/perps/CRWD-USD.P"
+  },
+  "CRWV-USD.P": {
+    "exchange": "perp",
+    "base": "coreweave",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.ondoperps.xyz/trade/perps/CRWV-USD.P"
+  },
+  "CSCO-USD.P": {
+    "exchange": "perp",
+    "base": "cisco",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.ondoperps.xyz/trade/perps/CSCO-USD.P"
+  },
+  "CXMT-USD.P": {
+    "exchange": "perp",
+    "base": "cxmt",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.ondoperps.xyz/trade/perps/CXMT-USD.P"
+  },
+  "DKNG-USD.P": {
+    "exchange": "perp",
+    "base": "draftkings",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.ondoperps.xyz/trade/perps/DKNG-USD.P"
+  },
+  "GLW-USD.P": {
+    "exchange": "perp",
+    "base": "corning",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.ondoperps.xyz/trade/perps/GLW-USD.P"
+  },
+  "GOOGL-USD.P": {
+    "exchange": "perp",
+    "base": "alphabet",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.ondoperps.xyz/trade/perps/GOOGL-USD.P"
+  },
+  "HOOD-USD.P": {
+    "exchange": "perp",
+    "base": "robinhood-markets",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.ondoperps.xyz/trade/perps/HOOD-USD.P"
+  },
+  "IBM-USD.P": {
+    "exchange": "perp",
+    "base": "international-business-machines",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.ondoperps.xyz/trade/perps/IBM-USD.P"
+  },
+  "INTC-USD.P": {
+    "exchange": "perp",
+    "base": "intel",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.ondoperps.xyz/trade/perps/INTC-USD.P"
+  },
+  "LITE-USD.P": {
+    "exchange": "perp",
+    "base": "lumentum-holdings",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.ondoperps.xyz/trade/perps/LITE-USD.P"
+  },
+  "LLY-USD.P": {
+    "exchange": "perp",
+    "base": "eli-lilly",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.ondoperps.xyz/trade/perps/LLY-USD.P"
+  },
+  "LULU-USD.P": {
+    "exchange": "perp",
+    "base": "lululemon-athletica",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "delisted": true
+  },
+  "MINIMAX-USD.P": {
+    "exchange": "perp",
+    "base": "minimax",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.ondoperps.xyz/trade/perps/MINIMAX-USD.P"
+  },
+  "MRNA-USD.P": {
+    "exchange": "perp",
+    "base": "moderna",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.ondoperps.xyz/trade/perps/MRNA-USD.P"
+  },
+  "MRVL-USD.P": {
+    "exchange": "perp",
+    "base": "marvell-technology",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.ondoperps.xyz/trade/perps/MRVL-USD.P"
+  },
+  "META-USD.P": {
+    "exchange": "perp",
+    "base": "meta-platforms",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.ondoperps.xyz/trade/perps/META-USD.P"
+  },
+  "MSFT-USD.P": {
+    "exchange": "perp",
+    "base": "microsoft",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.ondoperps.xyz/trade/perps/MSFT-USD.P"
+  },
+  "MSTR-USD.P": {
+    "exchange": "perp",
+    "base": "microstrategy",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.ondoperps.xyz/trade/perps/MSTR-USD.P"
+  },
+  "MU-USD.P": {
+    "exchange": "perp",
+    "base": "micron-technology",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.ondoperps.xyz/trade/perps/MU-USD.P"
+  },
+  "NBIS-USD.P": {
+    "exchange": "perp",
+    "base": "nebius-group",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.ondoperps.xyz/trade/perps/NBIS-USD.P"
+  },
+  "NET-USD.P": {
+    "exchange": "perp",
+    "base": "cloudflare",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.ondoperps.xyz/trade/perps/NET-USD.P"
+  },
+  "NFLX-USD.P": {
+    "exchange": "perp",
+    "base": "netflix",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.ondoperps.xyz/trade/perps/NFLX-USD.P"
+  },
+  "NKE-USD.P": {
+    "exchange": "perp",
+    "base": "nike",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.ondoperps.xyz/trade/perps/NKE-USD.P"
+  },
+  "NOK-USD.P": {
+    "exchange": "perp",
+    "base": "nokia-adr",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "delisted": true
+  },
+  "NVDA-USD.P": {
+    "exchange": "perp",
+    "base": "nvidia",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.ondoperps.xyz/trade/perps/NVDA-USD.P"
+  },
+  "OKLO-USD.P": {
+    "exchange": "perp",
+    "base": "oklo",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "delisted": true
+  },
+  "ORCL-USD.P": {
+    "exchange": "perp",
+    "base": "oracle",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.ondoperps.xyz/trade/perps/ORCL-USD.P"
+  },
+  "PANW-USD.P": {
+    "exchange": "perp",
+    "base": "palo-alto-networks",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.ondoperps.xyz/trade/perps/PANW-USD.P"
+  },
+  "PLTR-USD.P": {
+    "exchange": "perp",
+    "base": "palantir-technologies",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.ondoperps.xyz/trade/perps/PLTR-USD.P"
+  },
+  "PURR-USD.P": {
+    "exchange": "perp",
+    "base": "hyperliquid-strategies",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.ondoperps.xyz/trade/perps/PURR-USD.P"
+  },
+  "RDDT-USD.P": {
+    "exchange": "perp",
+    "base": "reddit",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.ondoperps.xyz/trade/perps/RDDT-USD.P"
+  },
+  "SHEIN-USD.P": {
+    "exchange": "perp",
+    "base": "shein",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "delisted": true
+  },
+  "SMCI-USD.P": {
+    "exchange": "perp",
+    "base": "super-micro-computer",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "delisted": true
+  },
+  "SPCX-USD.P": {
+    "exchange": "perp",
+    "base": "spacex",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.ondoperps.xyz/trade/perps/SPCX-USD.P"
+  },
+  "SMSN-USD.P": {
+    "exchange": "perp",
+    "base": "samsung-electronics",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.ondoperps.xyz/trade/perps/SMSN-USD.P"
+  },
+  "SKHY-USD.P": {
+    "exchange": "perp",
+    "base": "sk-hynix-adr",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.ondoperps.xyz/trade/perps/SKHY-USD.P"
+  },
+  "SKHYNIX-USD.P": {
+    "exchange": "perp",
+    "base": "sk-hynix",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.ondoperps.xyz/trade/perps/SKHYNIX-USD.P"
+  },
+  "SNDK-USD.P": {
+    "exchange": "perp",
+    "base": "sandisk",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.ondoperps.xyz/trade/perps/SNDK-USD.P"
+  },
+  "STRC-USD.P": {
+    "exchange": "perp",
+    "base": "strategy-stretch-preferred-stock",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.ondoperps.xyz/trade/perps/STRC-USD.P"
+  },
+  "TSLA-USD.P": {
+    "exchange": "perp",
+    "base": "tesla",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.ondoperps.xyz/trade/perps/TSLA-USD.P"
+  },
+  "TSM-USD.P": {
+    "exchange": "perp",
+    "base": "taiwan-semiconductor-adr",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.ondoperps.xyz/trade/perps/TSM-USD.P"
+  },
+  "TTWO-USD.P": {
+    "exchange": "perp",
+    "base": "take-two-interactive",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.ondoperps.xyz/trade/perps/TTWO-USD.P"
+  },
+  "UNITREE-USD.P": {
+    "exchange": "perp",
+    "base": "unitree-robotics",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.ondoperps.xyz/trade/perps/UNITREE-USD.P"
+  },
+  "WEN-USD.P": {
+    "exchange": "perp",
+    "base": "wendys",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.ondoperps.xyz/trade/perps/WEN-USD.P"
+  },
+  "ZHIPU-USD.P": {
+    "exchange": "perp",
+    "base": "zhipu-ai",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.ondoperps.xyz/trade/perps/ZHIPU-USD.P"
+  },
+  "XIAOMI-USD.P": {
+    "exchange": "perp",
+    "base": "xiaomi",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.ondoperps.xyz/trade/perps/XIAOMI-USD.P"
+  },
+  "TENCENT-USD.P": {
+    "exchange": "perp",
+    "base": "tencent-holdings",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.ondoperps.xyz/trade/perps/TENCENT-USD.P"
+  },
+  "MEITUAN-USD.P": {
+    "exchange": "perp",
+    "base": "meituan",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "delisted": true
+  },
+  "GIGADEV-USD.P": {
+    "exchange": "perp",
+    "base": "gigadevice-semiconductor",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.ondoperps.xyz/trade/perps/GIGADEV-USD.P"
+  },
+  "BYD-USD.P": {
+    "exchange": "perp",
+    "base": "byd",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "delisted": true
+  },
+  "OPENAI-USD.P": {
+    "exchange": "perp",
+    "base": "openai",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.ondoperps.xyz/trade/perps/OPENAI-USD.P"
+  },
+  "ANT-USD.P": {
+    "exchange": "perp",
+    "base": "anthropic",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.ondoperps.xyz/trade/perps/ANT-USD.P"
+  },
+  "XAG-USD.P": {
+    "exchange": "perp",
+    "base": "silver",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.ondoperps.xyz/trade/perps/XAG-USD.P"
+  },
+  "XAU-USD.P": {
+    "exchange": "perp",
+    "base": "gold",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.ondoperps.xyz/trade/perps/XAU-USD.P"
+  },
+  "WTI-USD.P": {
+    "exchange": "perp",
+    "base": "west-texas-intermediate",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.ondoperps.xyz/trade/perps/WTI-USD.P"
+  },
+  "BRENT-USD.P": {
+    "exchange": "perp",
+    "base": "brent",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.ondoperps.xyz/trade/perps/BRENT-USD.P"
+  },
+  "COPPER-USD.P": {
+    "exchange": "perp",
+    "base": "copper",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.ondoperps.xyz/trade/perps/COPPER-USD.P"
+  },
+  "NATGAS-USD.P": {
+    "exchange": "perp",
+    "base": "natural-gas",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.ondoperps.xyz/trade/perps/NATGAS-USD.P"
+  },
+  "QQQ-USD.P": {
+    "exchange": "perp",
+    "base": "invesco-qqq",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.ondoperps.xyz/trade/perps/QQQ-USD.P"
+  },
+  "SPY-USD.P": {
+    "exchange": "perp",
+    "base": "spdr-sp500-etf-trust",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.ondoperps.xyz/trade/perps/SPY-USD.P"
+  },
+  "DRAM-USD.P": {
+    "exchange": "perp",
+    "base": "roundhill-memory-etf",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.ondoperps.xyz/trade/perps/DRAM-USD.P"
+  },
+  "EWY-USD.P": {
+    "exchange": "perp",
+    "base": "ishares-msci-south-korea-etf",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.ondoperps.xyz/trade/perps/EWY-USD.P"
+  },
+  "SOXL-USD.P": {
+    "exchange": "perp",
+    "base": "direxion-daily-semiconductor-bull-3x",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.ondoperps.xyz/trade/perps/SOXL-USD.P"
+  },
+  "KORU-USD.P": {
+    "exchange": "perp",
+    "base": "direxion-daily-msci-south-korea-bull-3x",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.ondoperps.xyz/trade/perps/KORU-USD.P"
+  },
+  "URNM-USD.P": {
+    "exchange": "perp",
+    "base": "sprott-uranium-miners-etf",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.ondoperps.xyz/trade/perps/URNM-USD.P"
+  },
+  "IBB-USD.P": {
+    "exchange": "perp",
+    "base": "ishares-biotechnology-etf",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "delisted": true
+  },
+  "SOXS-USD.P": {
+    "exchange": "perp",
+    "base": "direxion-daily-semiconductor-bear-3x",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.ondoperps.xyz/trade/perps/SOXS-USD.P"
+  },
+  "TQQQ-USD.P": {
+    "exchange": "perp",
+    "base": "proshares-ultrapro-qqq",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.ondoperps.xyz/trade/perps/TQQQ-USD.P"
+  },
+  "US100-USD.P": {
+    "exchange": "perp",
+    "base": "nasdaq-100-index",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.ondoperps.xyz/trade/perps/US100-USD.P"
+  },
+  "US500-USD.P": {
+    "exchange": "perp",
+    "base": "sp-500-index",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.ondoperps.xyz/trade/perps/US500-USD.P"
+  },
+  "USDJPY-USD.P": {
+    "exchange": "perp",
+    "base": "usd",
+    "quote": "japanese-yen",
+    "settlement": "usd-coin",
+    "quanto": true,
+    "url": "https://app.ondoperps.xyz/trade/perps/USDJPY-USD.P"
+  },
+  "EURUSD-USD.P": {
+    "exchange": "perp",
+    "base": "euro",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.ondoperps.xyz/trade/perps/EURUSD-USD.P"
+  }
+}
