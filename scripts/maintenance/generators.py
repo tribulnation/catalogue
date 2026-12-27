@@ -1,5 +1,5 @@
-"""Generator scripts' diffs as findings: `--report-json` of `hyperliquid.py`, `gtrade.py`
-and `check_binance_spot_gaps.py`.
+"""Generator scripts' diffs as findings: `--report-json` of `hyperliquid.py`, `gtrade.py`,
+`gmx.py` and `check_binance_spot_gaps.py`.
 
 Each report reads ``{"source", "generated_at", "platforms": [...], "checks": [...],
 "findings": [...]}``: the platforms and checks it covered, and what it found.

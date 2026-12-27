@@ -616,5 +616,824 @@
     "base": "layer-zero",
     "quote": "usd",
     "settlement": "usd-coin"
+  },
+  "arbitrum-usdc:0G/USD [BTC-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "zero-gravity",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=0G&pool=BTC-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:AAVE/USD [AAVE-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "aave",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=AAVE&pool=AAVE-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:AAVE/USD [WETH-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "aave",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=AAVE&pool=WETH-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:ADA/USD [BTC-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "cardano",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=ADA&pool=BTC-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:AERO/USD [WETH-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "aerodrome",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=AERO&pool=WETH-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:AIXBT/USD [WETH-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "aixbt",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=AIXBT&pool=WETH-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:ALGO/USD [BTC-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "algorand",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=ALGO&pool=BTC-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:ANIME/USD [ANIME-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "animecoin",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=ANIME&pool=ANIME-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:ANT/USD [WETH-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "anthropic",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=ANT&pool=WETH-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:APE/USD [APE-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "apecoin",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=APE&pool=APE-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:APT/USD [WETH-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "aptos",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=APT&pool=WETH-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:AR/USD [BTC-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "arweave",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=AR&pool=BTC-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:ARB/USD [ARB-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "arbitrum",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=ARB&pool=ARB-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:ASTER/USD [BTC-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "aster",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=ASTER&pool=BTC-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:ATOM/USD [WETH-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "cosmos",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=ATOM&pool=WETH-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:AVAX/USD [AVAX-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "avalanche",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=AVAX&pool=AVAX-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:AVNT/USD [WETH-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "avantis",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=AVNT&pool=WETH-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:BCH/USD [BTC-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "bitcoin-cash",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=BCH&pool=BTC-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:BERA/USD [WETH-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "berachain",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=BERA&pool=WETH-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:BNB/USD [BNB-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "bnb",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=BNB&pool=BNB-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:BNB/USD [BTC-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "bnb",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=BNB&pool=BTC-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:BRENTOIL/USD [WETH-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "brent",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=BRENTOIL&pool=WETH-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:BTC/USD [BTC-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "bitcoin",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=BTC&pool=BTC-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:CAKE/USD [BTC-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "pancakeswap",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=CAKE&pool=BTC-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:CC/USD [BTC-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "canton",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=CC&pool=BTC-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:CHZ/USD [WETH-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "chiliz",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=CHZ&pool=WETH-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:COPPER/USD [WETH-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "copper",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=COPPER&pool=WETH-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:CRO/USD [BTC-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "cronos",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=CRO&pool=BTC-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:CRV/USD [WETH-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "curve-dao",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=CRV&pool=WETH-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:CVX/USD [WETH-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "convex-finance",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=CVX&pool=WETH-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:DASH/USD [BTC-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "dash",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=DASH&pool=BTC-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:DOGE/USD [WETH-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "dogecoin",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=DOGE&pool=WETH-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:DOLO/USD [WETH-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "dolomite",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=DOLO&pool=WETH-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:DOT/USD [BTC-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "polkadot",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=DOT&pool=BTC-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:DRAM/USD [WETH-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "roundhill-memory-etf",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=DRAM&pool=WETH-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:DYDX/USD [BTC-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "dydx",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=DYDX&pool=BTC-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:EIGEN/USD [WETH-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "eigen-layer",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=EIGEN&pool=WETH-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:ENA/USD [WETH-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "ethena",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=ENA&pool=WETH-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:ETH/USD [WETH-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "ethereum",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=ETH&pool=WETH-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:EWY/USD [WETH-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "ishares-msci-south-korea-etf",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=EWY&pool=WETH-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:FARTCOIN/USD [BTC-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "fartcoin",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=FARTCOIN&pool=BTC-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:FET/USD [WETH-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "fetch-ai",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=FET&pool=WETH-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:FIL/USD [BTC-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "filecoin",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=FIL&pool=BTC-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:GMX/USD [GMX-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "gmx",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=GMX&pool=GMX-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:GOLD/USD [WETH-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "gold",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=GOLD&pool=WETH-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:HBAR/USD [BTC-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "hedera",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=HBAR&pool=BTC-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:HYPE/USD [BTC-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "hyperliquid",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=HYPE&pool=BTC-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:ICP/USD [BTC-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "internet-computer",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=ICP&pool=BTC-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:INJ/USD [BTC-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "injective",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=INJ&pool=BTC-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:JTO/USD [BTC-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "jito",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=JTO&pool=BTC-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:JUP/USD [BTC-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "jupiter",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=JUP&pool=BTC-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:KAS/USD [BTC-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "kaspa",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=KAS&pool=BTC-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:LDO/USD [WETH-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "lido-dao",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=LDO&pool=WETH-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:LINEA/USD [WETH-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "linea",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=LINEA&pool=WETH-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:LINK/USD [LINK-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "chainlink",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=LINK&pool=LINK-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:LINK/USD [WETH-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "chainlink",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=LINK&pool=WETH-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:LIT/USD [WETH-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "lighter",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=LIT&pool=WETH-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:LTC/USD [WETH-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "litecoin",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=LTC&pool=WETH-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:MEGA/USD [WETH-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "megaeth",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=MEGA&pool=WETH-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:MET/USD [BTC-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "meteora",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=MET&pool=BTC-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:MNT/USD [WETH-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "mantle",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=MNT&pool=WETH-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:MON/USD [WETH-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "monad",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=MON&pool=WETH-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:MOODENG/USD [BTC-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "moo-deng",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=MOODENG&pool=BTC-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:MORPHO/USD [WETH-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "morpho",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=MORPHO&pool=WETH-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:NATGAS/USD [WETH-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "natural-gas",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=NATGAS&pool=WETH-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:NEAR/USD [WETH-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "near",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=NEAR&pool=WETH-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:OKB/USD [WETH-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "okb",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=OKB&pool=WETH-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:ONDO/USD [WETH-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "ondo",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=ONDO&pool=WETH-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:OP/USD [OP-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "optimism",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=OP&pool=OP-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:ORDI/USD [BTC-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "ordi",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=ORDI&pool=BTC-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:PALLADIUM/USD [WETH-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "palladium",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=PALLADIUM&pool=WETH-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:PENDLE/USD [PENDLE-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "pendle",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=PENDLE&pool=PENDLE-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:PENGU/USD [BTC-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "pudgy-penguins",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=PENGU&pool=BTC-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:PLATINUM/USD [WETH-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "platinum",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=PLATINUM&pool=WETH-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:POL/USD [WETH-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "polygon",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=POL&pool=WETH-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:PUMP/USD [BTC-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "pump",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=PUMP&pool=BTC-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:QQQ/USD [WETH-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "invesco-qqq",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=QQQ&pool=WETH-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:RENDER/USD [WETH-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "render",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=RENDER&pool=WETH-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:S/USD [BTC-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "sonic",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=S&pool=BTC-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:SEI/USD [WETH-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "sei",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=SEI&pool=WETH-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:SILVER/USD [WETH-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "silver",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=SILVER&pool=WETH-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:SKY/USD [WETH-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "sky",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=SKY&pool=WETH-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:SOL/USD [BTC-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "solana",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=SOL&pool=BTC-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:SOL/USD [SOL-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "solana",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=SOL&pool=SOL-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:SPCX/USD [WETH-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "spacex",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=SPCX&pool=WETH-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:SPX6900/USD [WETH-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "spx6900",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=SPX6900&pool=WETH-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:SPY/USD [WETH-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "spdr-sp500-etf-trust",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=SPY&pool=WETH-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:STX/USD [BTC-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "stacks",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=STX&pool=BTC-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:SUI/USD [WETH-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "sui",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=SUI&pool=WETH-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:SYRUP/USD [WETH-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "syrup",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=SYRUP&pool=WETH-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:TAO/USD [BTC-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "bittensor",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=TAO&pool=BTC-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:TIA/USD [WETH-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "celestia",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=TIA&pool=WETH-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:TRUMP/USD [WETH-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "official-trump",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=TRUMP&pool=WETH-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:TRX/USD [WETH-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "tron",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=TRX&pool=WETH-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:UNI/USD [UNI-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "uniswap",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=UNI&pool=UNI-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:UNI/USD [WETH-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "uniswap",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=UNI&pool=WETH-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:US100/USD [WETH-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "nasdaq-100-index",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=US100&pool=WETH-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:VIRTUAL/USD [BTC-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "virtuals-protocol",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=VIRTUAL&pool=BTC-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:VVV/USD [WETH-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "venice-token",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=VVV&pool=WETH-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:WIF/USD [BTC-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "dogwifcoin",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=WIF&pool=BTC-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:WIF/USD [WIF-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "dogwifcoin",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=WIF&pool=WIF-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:WLD/USD [WETH-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "worldcoin",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=WLD&pool=WETH-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:WLFI/USD [WETH-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "world-liberty-financial",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=WLFI&pool=WETH-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:WTIOIL/USD [WETH-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "west-texas-intermediate",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=WTIOIL&pool=WETH-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:XAUT/USD [BTC-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "tether-gold",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=XAUT&pool=BTC-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:XLM/USD [BTC-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "stellar",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=XLM&pool=BTC-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:XMR/USD [BTC-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "monero",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=XMR&pool=BTC-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:XPL/USD [BTC-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "plasma",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=XPL&pool=BTC-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:XRP/USD [WETH-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "xrp",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=XRP&pool=WETH-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:ZEC/USD [BTC-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "zcash",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=ZEC&pool=BTC-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:ZORA/USD [WETH-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "zora",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=ZORA&pool=WETH-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:ZRO/USD [WETH-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "layer-zero",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=ZRO&pool=WETH-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:kBONK/USD [WETH-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "bonk",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=BONK&pool=WETH-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:kFLOKI/USD [BTC-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "floki",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=FLOKI&pool=BTC-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:kPEPE/USD [PEPE-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "pepe",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=PEPE&pool=PEPE-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:kPEPE/USD [WETH-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "pepe",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=PEPE&pool=WETH-USDC&chainId=42161"
+  },
+  "arbitrum-usdc:kSHIB/USD [WETH-USDC]": {
+    "exchange": "arbitrum-usdc",
+    "base": "shiba-inu",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://app.gmx.io/trade/long?market=SHIB&pool=WETH-USDC&chainId=42161"
   }
 }
