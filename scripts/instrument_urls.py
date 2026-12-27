@@ -236,14 +236,20 @@ def gtrade_url(id: str, instrument: Instrument, symbols: Symbols) -> str:
   return f'https://gains.trade/trading#{base.split("_")[0]}-{quote}'
 
 
+GMX_CHAIN_IDS = {'arbitrum': 42161, 'avalanche': 43114, 'megaeth': 4326}
+
+
 def gmx_url(id: str, instrument: Instrument, symbols: Symbols) -> str | None:
-  """`arbitrum-usdc:SOL/USD [BTC-USDC]` trades at `?market=SOL&pool=BTC-USDC`. The app knows
+  """`arbitrum-usdc:SOL/USD [BTC-USDC]` trades at `?market=SOL&pool=BTC-USDC&chainId=42161`,
+  the chain id from the exchange's chain (`avalanche-usdc:...` is 43114). The app knows
   `kPEPE` as `PEPE`, and opens BTC/USD for a name it doesn't know. None for the ids that
   name no pool (`SOL/USD`)."""
   if '[' not in id:
     return None
-  base, pool = id.split(':', 1)[1].removesuffix(']').split('/USD [')
-  return f'https://app.gmx.io/trade/long?market={base.removeprefix("k")}&pool={pool}&chainId=42161'
+  exchange, symbol = id.split(':', 1)
+  base, pool = symbol.removesuffix(']').split('/USD [')
+  chain = GMX_CHAIN_IDS[exchange.partition('-')[0]]
+  return f'https://app.gmx.io/trade/long?market={base.removeprefix("k")}&pool={pool}&chainId={chain}'
 
 
 def pionex_perpetual_url(id: str, instrument: Instrument, symbols: Symbols) -> str:

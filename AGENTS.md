@@ -314,11 +314,15 @@ check, which fails the run when it disagrees.
 
 `data/instruments/perpetual/gmx.json` holds two sets:
 
-- `arbitrum-usdc:SOL/USD [SOL-USDC]`: one instrument per pool, as the SDK names it, for the
-  perpetuals on Arbitrum whose short token is native USDC. `scripts/gmx.py` generates them
-  from GMX's API (`https://arbitrum.gmxapi.io/v1/markets`), recorded in
-  `scripts/gmx_fixture.json`; do not edit them by hand. `lib/tests/test_gmx.py` fails when
-  the file differs from what the fixture gives.
+- `<chain>-<short>:<symbol>`, e.g. `arbitrum-usdc:SOL/USD [SOL-USDC]`: one instrument per
+  perpetual pool, as the SDK names it, on every chain where GMX v2 serves its API publicly
+  (Arbitrum, Avalanche, MegaETH). The exchange is the chain and the pool's short token (the
+  last symbol in the brackets, lower-cased: `arbitrum-usdg`, `avalanche-xaut0`,
+  `megaeth-usdm`), as gTrade's is the chain and the collateral vault. Swap-only pools are
+  left out. `scripts/gmx.py` generates them from GMX's API
+  (`https://<chain>.gmxapi.io/v1/markets`), recorded in `scripts/gmx_fixture.json`; do not
+  edit them by hand. `lib/tests/test_gmx.py` fails when the file differs from what the
+  fixture gives.
 - `SOL/USD`, with exchange `perp`: one per index, whatever the pool. The script leaves them alone.
 
 ```sh
@@ -326,11 +330,17 @@ check, which fails the run when it disagrees.
 PYTHONPATH=lib/src .venv/bin/python scripts/gmx.py --refresh
 ```
 
-A new index token fails the run until its address is in `ASSETS` in the script; identify it
-by GMX's name for it (`/v1/tokens`) and its price, never by ticker alone.
+A new index token fails the run until its address is in `ASSETS` (per chain) in the script;
+identify it by GMX's name for it (`/v1/tokens`) and its price, never by ticker alone.
+`settlement` is the short token's asset through the chain's asset translations
+(`data/asset_translations/<chain>.json`, by contract address, under "EVM addresses"); an
+unmapped short token fails the run, and so does a short symbol that names two tokens on one
+chain. `quanto` is `false` on a pool settled in a non-dollar token (WETH, BTC, SOL, XAUt0,
+...): GMX keeps a position's P&L in USD and pays it in the collateral at the oracle price.
 `data/asset_translations/gmx.json` only has the assets the SDK names (`USDC`, `WETH`): GMX's
 token list also has a `BTC`, which is wrapped Bitcoin. The `k` names are priced per 1 token,
 so they take no `multiplier`. A market is never removed, only marked `delisted`.
+GMX on Botanix is not covered: its API hosts did not answer on 2026-12-27.
 
 ### Hyperliquid
 
