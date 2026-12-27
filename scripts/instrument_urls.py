@@ -318,6 +318,7 @@ PERPETUAL_RULES: dict[str, Rule] = {
   'helix': lambda id, inst, sym: 'https://helixapp.com/futures/' + id.lower().replace('/', '-').replace(' ', '-'),
   'ostium': ostium_url,
   'pacifica': lambda id, inst, sym: f'https://app.pacifica.fi/trade/{id}',
+  'phoenix': lambda id, inst, sym: f'https://www.phoenix.trade/{id}',
   'pionex': pionex_perpetual_url,
   'qfex': lambda id, inst, sym: f'https://www.qfex.com/trade/{id}',
   'btse': lambda id, inst, sym: f'https://www.btse.com/en/futures/{id.removesuffix("PFC")}-PERP-USDT',
