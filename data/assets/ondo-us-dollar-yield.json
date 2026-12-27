@@ -1,0 +1,17 @@
+{
+  "id": "ondo-us-dollar-yield",
+  "display_name": "Ondo US Dollar Yield",
+  "symbol": "USDY",
+  "category": "rwa",
+  "about": {
+    "en": "USDY is a tokenized note issued by Ondo Global Markets (BVI) Limited and secured by short-term US Treasuries and bank deposits. It is not pegged to one dollar: its price rises continuously as yield accrues, at a rate Ondo sets. It is offered to eligible investors outside the US. It is an ERC-20 on Ethereum at 0x96f6ef951840721adbf46ac996b59e0235cb985c, with deployments on Arbitrum, Solana and other networks."
+  },
+  "urls": {
+    "Website": "https://ondo.finance/usdy",
+    "Documentation": "https://docs.ondo.finance/general-access-products/usdy/overview"
+  },
+  "external": {
+    "coingecko": "ondo-us-dollar-yield",
+    "coinmarketcap": "29256"
+  }
+}
