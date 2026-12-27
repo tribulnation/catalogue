@@ -68,7 +68,7 @@ def main(argv: list[str] | None = None) -> int:
   parser.add_argument('--out', type=Path, help='Write the report here (default: stdout).')
   parser.add_argument('--checks', action='append', help='Only these checks (comma-separated, repeatable).')
   parser.add_argument('--extra', type=Path, action='append', default=[],
-                      help='Merge a generator report (--report-json of hyperliquid.py, gtrade.py, check_binance_spot_gaps.py).')
+                      help='Merge a generator report (--report-json of hyperliquid.py, gtrade.py, gmx.py, check_binance_spot_gaps.py).')
   parser.add_argument('--strict', action='store_true', help='Exit 1 when there is any finding.')
   parser.add_argument('--expect', type=Path, help='Exit 1 unless the result matches this recorded one.')
   parser.add_argument('--write-expect', action='store_true', help='Record the result into --expect instead.')
