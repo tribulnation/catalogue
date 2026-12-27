@@ -59,6 +59,12 @@
     "quote": "tether",
     "url": "https://www.gate.com/trade/AAVE_USDT"
   },
+  "ABT_USDT": {
+    "exchange": "spot",
+    "base": "arcblock",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/ABT_USDT"
+  },
   "AB_USDT": {
     "exchange": "spot",
     "base": "newton-project",
@@ -69,7 +75,7 @@
     "exchange": "spot",
     "base": "acala",
     "quote": "tether",
-    "url": "https://www.gate.com/trade/ACA_USDT"
+    "delisted": true
   },
   "ACE_USDT": {
     "exchange": "spot",
@@ -88,6 +94,18 @@
     "base": "ac-milan-fan-token",
     "quote": "tether",
     "url": "https://www.gate.com/trade/ACM_USDT"
+  },
+  "ACN1_USDT": {
+    "exchange": "spot",
+    "base": "solidus-aitech",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/ACN1_USDT"
+  },
+  "ACNON_USDT": {
+    "exchange": "spot",
+    "base": "accenture-ondo-tokenized-stock",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/ACNON_USDT"
   },
   "ACS_USDT": {
     "exchange": "spot",
@@ -155,6 +173,12 @@
     "quote": "tether",
     "url": "https://www.gate.com/trade/AEVO_USDT"
   },
+  "AFC_USDT": {
+    "exchange": "spot",
+    "base": "arsenal-fan-token",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/AFC_USDT"
+  },
   "AGI_USDT": {
     "exchange": "spot",
     "base": "delysium",
@@ -167,6 +191,12 @@
     "quote": "tether",
     "url": "https://www.gate.com/trade/AGLD_USDT"
   },
+  "AGT_USDT": {
+    "exchange": "spot",
+    "base": "alaya-ai",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/AGT_USDT"
+  },
   "AIA_USDT": {
     "exchange": "spot",
     "base": "deagentai",
@@ -178,6 +208,18 @@
     "base": "aidoge",
     "quote": "tether",
     "url": "https://www.gate.com/trade/AIDOGE_USDT"
+  },
+  "AIGENSYN_USDT": {
+    "exchange": "spot",
+    "base": "gensyn",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/AIGENSYN_USDT"
+  },
+  "AINVDA_USDT": {
+    "exchange": "spot",
+    "base": "artificial-inu",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/AINVDA_USDT"
   },
   "AIN_USDT": {
     "exchange": "spot",
@@ -305,6 +347,12 @@
     "quote": "tether",
     "url": "https://www.gate.com/trade/ALLO_USDT"
   },
+  "ALPH_USDT": {
+    "exchange": "spot",
+    "base": "alephium",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/ALPH_USDT"
+  },
   "ALPINE_USDT": {
     "exchange": "spot",
     "base": "alpine-f1-team-fan-token",
@@ -353,6 +401,18 @@
     "quote": "tether",
     "url": "https://www.gate.com/trade/AMZNX_USDT"
   },
+  "ANAVI_USDT": {
+    "exchange": "spot",
+    "base": "atlas-navi",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/ANAVI_USDT"
+  },
+  "ANDYETH_USDT": {
+    "exchange": "spot",
+    "base": "andy-eth",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/ANDYETH_USDT"
+  },
   "ANIME_USDT": {
     "exchange": "spot",
     "base": "animecoin",
@@ -377,6 +437,12 @@
     "quote": "tether",
     "url": "https://www.gate.com/trade/ANTFUN_USDT"
   },
+  "APEPE_USDT": {
+    "exchange": "spot",
+    "base": "ape-and-pepe",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/APEPE_USDT"
+  },
   "APE_USDT": {
     "exchange": "spot",
     "base": "apecoin",
@@ -400,6 +466,12 @@
     "base": "aptos",
     "quote": "tether",
     "url": "https://www.gate.com/trade/APT_USDT"
+  },
+  "APU_USDT": {
+    "exchange": "spot",
+    "base": "apu-apustaja",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/APU_USDT"
   },
   "ARB_USDC": {
     "exchange": "spot",
@@ -485,6 +557,12 @@
     "quote": "tether",
     "url": "https://www.gate.com/trade/AR_USDT"
   },
+  "ASM_USDT": {
+    "exchange": "spot",
+    "base": "assemble-protocol",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/ASM_USDT"
+  },
   "ASP_USDT": {
     "exchange": "spot",
     "base": "aspecta",
@@ -521,6 +599,12 @@
     "quote": "tether",
     "url": "https://www.gate.com/trade/ASTR_USDT"
   },
+  "ATA_USDT": {
+    "exchange": "spot",
+    "base": "automata",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/ATA_USDT"
+  },
   "ATH_USDT": {
     "exchange": "spot",
     "base": "aethir",
@@ -550,6 +634,12 @@
     "base": "cosmos",
     "quote": "tether",
     "url": "https://www.gate.com/trade/ATOM_USDT"
+  },
+  "ATS_USDT": {
+    "exchange": "spot",
+    "base": "alltoscan",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/ATS_USDT"
   },
   "AT_USDT": {
     "exchange": "spot",
@@ -617,6 +707,12 @@
     "quote": "tether",
     "url": "https://www.gate.com/trade/AVGOON_USDT"
   },
+  "AVGOX_USDT": {
+    "exchange": "spot",
+    "base": "broadcom-xstock",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/AVGOX_USDT"
+  },
   "AVL_USDT": {
     "exchange": "spot",
     "base": "avalon-labs",
@@ -628,6 +724,12 @@
     "base": "avantis",
     "quote": "tether",
     "url": "https://www.gate.com/trade/AVNT_USDT"
+  },
+  "AVT_USDT": {
+    "exchange": "spot",
+    "base": "aventus",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/AVT_USDT"
   },
   "AWE_USDT": {
     "exchange": "spot",
@@ -791,6 +893,12 @@
     "quote": "tether",
     "url": "https://www.gate.com/trade/BDX_USDT"
   },
+  "BEAMX_USDT": {
+    "exchange": "spot",
+    "base": "onbeam",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/BEAMX_USDT"
+  },
   "BEAT_USDT": {
     "exchange": "spot",
     "base": "audiera",
@@ -809,6 +917,12 @@
     "quote": "tether",
     "url": "https://www.gate.com/trade/BEL_USDT"
   },
+  "BENQI_USDT": {
+    "exchange": "spot",
+    "base": "benqi",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/BENQI_USDT"
+  },
   "BERA_USDT": {
     "exchange": "spot",
     "base": "berachain",
@@ -826,6 +940,12 @@
     "base": "bifrost",
     "quote": "tether",
     "url": "https://www.gate.com/trade/BFC_USDT"
+  },
+  "BGSC_USDT": {
+    "exchange": "spot",
+    "base": "bugscoin",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/BGSC_USDT"
   },
   "BICO_USDT": {
     "exchange": "spot",
@@ -995,6 +1115,12 @@
     "quote": "tether",
     "url": "https://www.gate.com/trade/BONER_USDT"
   },
+  "BONE_USDT": {
+    "exchange": "spot",
+    "base": "bone-shibaswap",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/BONE_USDT"
+  },
   "BONK_USDC": {
     "exchange": "spot",
     "base": "bonk",
@@ -1006,6 +1132,12 @@
     "base": "bonk",
     "quote": "tether",
     "url": "https://www.gate.com/trade/BONK_USDT"
+  },
+  "BORA_USDT": {
+    "exchange": "spot",
+    "base": "bora",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/BORA_USDT"
   },
   "BOSON_USDT": {
     "exchange": "spot",
@@ -1078,6 +1210,12 @@
     "base": "bitcoin",
     "quote": "tether",
     "url": "https://www.gate.com/trade/BTC_USDT"
+  },
+  "BTGOON_USDT": {
+    "exchange": "spot",
+    "base": "bitgo-holdings-ondo-tokenized-stock",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/BTGOON_USDT"
   },
   "BTRST_USDT": {
     "exchange": "spot",
@@ -1187,6 +1325,12 @@
     "quote": "tether",
     "url": "https://www.gate.com/trade/CC_USDT"
   },
+  "CELL_USDT": {
+    "exchange": "spot",
+    "base": "cellframe",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/CELL_USDT"
+  },
   "CELO_USDT": {
     "exchange": "spot",
     "base": "celo",
@@ -1247,6 +1391,12 @@
     "quote": "tether",
     "url": "https://www.gate.com/trade/CFX_USDT"
   },
+  "CGN_USDT": {
+    "exchange": "spot",
+    "base": "cygnus-finance",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/CGN_USDT"
+  },
   "CGPT_USDT": {
     "exchange": "spot",
     "base": "chaingpt",
@@ -1265,6 +1415,12 @@
     "quote": "tether",
     "url": "https://www.gate.com/trade/CHEEMS_USDT"
   },
+  "CHEQ_USDT": {
+    "exchange": "spot",
+    "base": "cheqd",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/CHEQ_USDT"
+  },
   "CHEX_USDT": {
     "exchange": "spot",
     "base": "chex-token",
@@ -1282,6 +1438,18 @@
     "base": "usd-ai",
     "quote": "tether",
     "url": "https://www.gate.com/trade/CHIP_USDT"
+  },
+  "CHIRP_USDT": {
+    "exchange": "spot",
+    "base": "chirp",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/CHIRP_USDT"
+  },
+  "CHO_USDT": {
+    "exchange": "spot",
+    "base": "choise",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/CHO_USDT"
   },
   "CHR_USDT": {
     "exchange": "spot",
@@ -1324,6 +1492,12 @@
     "base": "sanctum",
     "quote": "tether",
     "url": "https://www.gate.com/trade/CLOUD_USDT"
+  },
+  "CLO_USDT": {
+    "exchange": "spot",
+    "base": "yei-finance",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/CLO_USDT"
   },
   "CNPY_USDT": {
     "exchange": "spot",
@@ -1401,7 +1575,7 @@
     "exchange": "spot",
     "base": "clearpool",
     "quote": "tether",
-    "url": "https://www.gate.com/trade/CPOOL_USDT"
+    "delisted": true
   },
   "CP_USDT": {
     "exchange": "spot",
@@ -1481,6 +1655,12 @@
     "quote": "tether",
     "url": "https://www.gate.com/trade/CSCOON_USDT"
   },
+  "CSCOX_USDT": {
+    "exchange": "spot",
+    "base": "cisco-xstock",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/CSCOX_USDT"
+  },
   "CSPR_ETH": {
     "exchange": "spot",
     "base": "casper",
@@ -1523,6 +1703,12 @@
     "quote": "tether",
     "url": "https://www.gate.com/trade/CT_USDT"
   },
+  "CUDIS_USDT": {
+    "exchange": "spot",
+    "base": "cudis",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/CUDIS_USDT"
+  },
   "CVC_ETH": {
     "exchange": "spot",
     "base": "civic",
@@ -1534,6 +1720,12 @@
     "base": "civic",
     "quote": "tether",
     "url": "https://www.gate.com/trade/CVC_USDT"
+  },
+  "CVXON_USDT": {
+    "exchange": "spot",
+    "base": "chevron-ondo-tokenized-stock",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/CVXON_USDT"
   },
   "CVX_USDT": {
     "exchange": "spot",
@@ -1571,6 +1763,12 @@
     "quote": "tether",
     "url": "https://www.gate.com/trade/C_USDT"
   },
+  "DADDY_USDT": {
+    "exchange": "spot",
+    "base": "daddy-tate",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/DADDY_USDT"
+  },
   "DAG_USDT": {
     "exchange": "spot",
     "base": "constellation-labs",
@@ -1588,6 +1786,12 @@
     "base": "dash",
     "quote": "tether",
     "url": "https://www.gate.com/trade/DASH_USDT"
+  },
+  "DATA_USDT": {
+    "exchange": "spot",
+    "base": "story",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/DATA_USDT"
   },
   "DBR_USDT": {
     "exchange": "spot",
@@ -1625,6 +1829,12 @@
     "quote": "tether",
     "url": "https://www.gate.com/trade/DEXE_USDT"
   },
+  "DFDVX_USDT": {
+    "exchange": "spot",
+    "base": "dfdv-xstock",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/DFDVX_USDT"
+  },
   "DGAI_USDT": {
     "exchange": "spot",
     "base": "dgrid-ai",
@@ -1649,11 +1859,23 @@
     "quote": "tether",
     "url": "https://www.gate.com/trade/DIA_USDT"
   },
+  "DIMO_USDT": {
+    "exchange": "spot",
+    "base": "dimo",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/DIMO_USDT"
+  },
   "DIN_USDT": {
     "exchange": "spot",
     "base": "din",
     "quote": "tether",
     "url": "https://www.gate.com/trade/DIN_USDT"
+  },
+  "DKA_USDT": {
+    "exchange": "spot",
+    "base": "dkargo",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/DKA_USDT"
   },
   "DMC_USDT": {
     "exchange": "spot",
@@ -1685,6 +1907,12 @@
     "quote": "tether",
     "url": "https://www.gate.com/trade/DODO_USDT"
   },
+  "DOGELONMARS_USDT": {
+    "exchange": "spot",
+    "base": "dogelon-mars",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/DOGELONMARS_USDT"
+  },
   "DOGE_BTC": {
     "exchange": "spot",
     "base": "dogecoin",
@@ -1713,7 +1941,7 @@
     "exchange": "spot",
     "base": "doginme",
     "quote": "tether",
-    "url": "https://www.gate.com/trade/DOGINME_USDT"
+    "delisted": true
   },
   "DOGS_USDT": {
     "exchange": "spot",
@@ -1811,6 +2039,12 @@
     "quote": "tether",
     "url": "https://www.gate.com/trade/EDEN_USDT"
   },
+  "EDGEX_USDT": {
+    "exchange": "spot",
+    "base": "edgex",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/EDGEX_USDT"
+  },
   "EDGE_USDT": {
     "exchange": "spot",
     "base": "definitive",
@@ -1882,6 +2116,12 @@
     "base": "elixir-finance",
     "quote": "tether",
     "url": "https://www.gate.com/trade/ELX_USDT"
+  },
+  "EL_USDT": {
+    "exchange": "spot",
+    "base": "elysia",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/EL_USDT"
   },
   "ENA_USDC": {
     "exchange": "spot",
@@ -1971,7 +2211,7 @@
     "exchange": "spot",
     "base": "eclipse",
     "quote": "tether",
-    "url": "https://www.gate.com/trade/ES_USDT"
+    "delisted": true
   },
   "ETC_ETH": {
     "exchange": "spot",
@@ -2033,11 +2273,17 @@
     "quote": "tether",
     "url": "https://www.gate.com/trade/ETH_USDT"
   },
+  "ETNM_USDT": {
+    "exchange": "spot",
+    "base": "electroneum",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/ETNM_USDT"
+  },
   "ETN_USDT": {
     "exchange": "spot",
     "base": "electroneum",
     "quote": "tether",
-    "url": "https://www.gate.com/trade/ETN_USDT"
+    "delisted": true
   },
   "EUL_USDT": {
     "exchange": "spot",
@@ -2051,11 +2297,29 @@
     "quote": "tether",
     "url": "https://www.gate.com/trade/EVAA_USDT"
   },
+  "FAI_USDT": {
+    "exchange": "spot",
+    "base": "freysa-ai",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/FAI_USDT"
+  },
+  "FARM_USDT": {
+    "exchange": "spot",
+    "base": "harvest-finance",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/FARM_USDT"
+  },
   "FARTCOIN_USDT": {
     "exchange": "spot",
     "base": "fartcoin",
     "quote": "tether",
     "url": "https://www.gate.com/trade/FARTCOIN_USDT"
+  },
+  "FAR_USDT": {
+    "exchange": "spot",
+    "base": "far-labs",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/FAR_USDT"
   },
   "FB_USDT": {
     "exchange": "spot",
@@ -2068,6 +2332,12 @@
     "base": "first-digital-usd",
     "quote": "tether",
     "url": "https://www.gate.com/trade/FDUSD_USDT"
+  },
+  "FEG_USDT": {
+    "exchange": "spot",
+    "base": "feg-token",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/FEG_USDT"
   },
   "FET_USDC": {
     "exchange": "spot",
@@ -2171,6 +2441,12 @@
     "quote": "tether",
     "url": "https://www.gate.com/trade/FLR_USDT"
   },
+  "FLT_USDT": {
+    "exchange": "spot",
+    "base": "fluence-network",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/FLT_USDT"
+  },
   "FLUID_USDT": {
     "exchange": "spot",
     "base": "fluid",
@@ -2224,6 +2500,12 @@
     "base": "frax-share",
     "quote": "tether",
     "url": "https://www.gate.com/trade/FRAX_USDT"
+  },
+  "FTRB_USDT": {
+    "exchange": "spot",
+    "base": "faith-tribe",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/FTRB_USDT"
   },
   "FTT_ETH": {
     "exchange": "spot",
@@ -2285,6 +2567,12 @@
     "quote": "tether",
     "url": "https://www.gate.com/trade/GALA_USDT"
   },
+  "GALFAN_USDT": {
+    "exchange": "spot",
+    "base": "galatasaray-fan-token",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/GALFAN_USDT"
+  },
   "GAME2_USDT": {
     "exchange": "spot",
     "base": "gamebuild",
@@ -2315,6 +2603,12 @@
     "quote": "tether",
     "url": "https://www.gate.com/trade/GFI_USDT"
   },
+  "GF_USDT": {
+    "exchange": "spot",
+    "base": "goldfinger",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/GF_USDT"
+  },
   "GHO_USDT": {
     "exchange": "spot",
     "base": "gho",
@@ -2344,6 +2638,18 @@
     "base": "giggle-fund",
     "quote": "tether",
     "url": "https://www.gate.com/trade/GIGGLE_USDT"
+  },
+  "GITCOIN_USDT": {
+    "exchange": "spot",
+    "base": "gitcoin",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/GITCOIN_USDT"
+  },
+  "GLDX_USDT": {
+    "exchange": "spot",
+    "base": "gold-xstock",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/GLDX_USDT"
   },
   "GLMR_USDT": {
     "exchange": "spot",
@@ -2393,6 +2699,12 @@
     "quote": "tether",
     "url": "https://www.gate.com/trade/GNS_USDT"
   },
+  "GOATED_USDT": {
+    "exchange": "spot",
+    "base": "goat-network",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/GOATED_USDT"
+  },
   "GOAT_USDT": {
     "exchange": "spot",
     "base": "goatseus-maximus",
@@ -2429,6 +2741,12 @@
     "quote": "tether",
     "url": "https://www.gate.com/trade/GPS_USDT"
   },
+  "GRAM_USDT": {
+    "exchange": "spot",
+    "base": "toncoin",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/GRAM_USDT"
+  },
   "GRASS_USDT": {
     "exchange": "spot",
     "base": "grass",
@@ -2440,6 +2758,12 @@
     "base": "griffain",
     "quote": "tether",
     "url": "https://www.gate.com/trade/GRIFFAIN_USDT"
+  },
+  "GROK_USDT": {
+    "exchange": "spot",
+    "base": "grok-on-eth",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/GROK_USDT"
   },
   "GRT_USDT": {
     "exchange": "spot",
@@ -2501,6 +2825,12 @@
     "quote": "tether",
     "url": "https://www.gate.com/trade/HAEDAL_USDT"
   },
+  "HAI_USDT": {
+    "exchange": "spot",
+    "base": "hacken",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/HAI_USDT"
+  },
   "HANA_USDT": {
     "exchange": "spot",
     "base": "hana-network",
@@ -2536,6 +2866,12 @@
     "base": "highstreet",
     "quote": "tether",
     "url": "https://www.gate.com/trade/HIGH_USDT"
+  },
+  "HINT_USDT": {
+    "exchange": "spot",
+    "base": "hive-intelligence",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/HINT_USDT"
   },
   "HIPPO_USDT": {
     "exchange": "spot",
@@ -2639,6 +2975,12 @@
     "quote": "tether",
     "url": "https://www.gate.com/trade/HUMA_USDT"
   },
+  "HVLO_USDT": {
+    "exchange": "spot",
+    "base": "hivello",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/HVLO_USDT"
+  },
   "HYPER_USDT": {
     "exchange": "spot",
     "base": "hyperlane",
@@ -2717,6 +3059,12 @@
     "quote": "tether",
     "url": "https://www.gate.com/trade/ID_USDT"
   },
+  "IEFAON_USDT": {
+    "exchange": "spot",
+    "base": "ishares-core-msci-eafe-etf-ondo-tokenized-etf",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/IEFAON_USDT"
+  },
   "IKA_USD1": {
     "exchange": "spot",
     "base": "ika",
@@ -2764,6 +3112,12 @@
     "base": "injective",
     "quote": "tether",
     "url": "https://www.gate.com/trade/INJ_USDT"
+  },
+  "INTER_USDT": {
+    "exchange": "spot",
+    "base": "inter-milan-fan-token",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/INTER_USDT"
   },
   "INX_USDT": {
     "exchange": "spot",
@@ -3011,6 +3365,12 @@
     "quote": "tether",
     "url": "https://www.gate.com/trade/KSM_USDT"
   },
+  "KUB_USDT": {
+    "exchange": "spot",
+    "base": "bitkub-coin",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/KUB_USDT"
+  },
   "KYO_USDT": {
     "exchange": "spot",
     "base": "kyo",
@@ -3022,6 +3382,12 @@
     "base": "layer3",
     "quote": "tether",
     "url": "https://www.gate.com/trade/L3_USDT"
+  },
+  "LABUBU_USDT": {
+    "exchange": "spot",
+    "base": "labubu-sol",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/LABUBU_USDT"
   },
   "LAB_USDT": {
     "exchange": "spot",
@@ -3089,6 +3455,12 @@
     "quote": "tether",
     "url": "https://www.gate.com/trade/LEO_USDT"
   },
+  "LF_USDT": {
+    "exchange": "spot",
+    "base": "lf-labs",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/LF_USDT"
+  },
   "LIGHT_USDT": {
     "exchange": "spot",
     "base": "bitlight",
@@ -3129,7 +3501,7 @@
     "exchange": "spot",
     "base": "loaded-lions",
     "quote": "tether",
-    "url": "https://www.gate.com/trade/LION_USDT"
+    "delisted": true
   },
   "LISTA_USDT": {
     "exchange": "spot",
@@ -3148,6 +3520,12 @@
     "base": "eli-lilly-ondo-tokenized-stock",
     "quote": "tether",
     "url": "https://www.gate.com/trade/LLYON_USDT"
+  },
+  "LLYX_USDT": {
+    "exchange": "spot",
+    "base": "eli-lilly-xstock",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/LLYX_USDT"
   },
   "LL_USDT": {
     "exchange": "spot",
@@ -3197,6 +3575,12 @@
     "quote": "tether",
     "url": "https://www.gate.com/trade/LRC_USDT"
   },
+  "LRDS_USDT": {
+    "exchange": "spot",
+    "base": "blocklords",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/LRDS_USDT"
+  },
   "LSK_USDT": {
     "exchange": "spot",
     "base": "lisk",
@@ -3244,6 +3628,12 @@
     "base": "levva-protocol",
     "quote": "tether",
     "url": "https://www.gate.com/trade/LVVA_USDT"
+  },
+  "LWP_USDT": {
+    "exchange": "spot",
+    "base": "lumiwave-protocol",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/LWP_USDT"
   },
   "LYX_USDT": {
     "exchange": "spot",
@@ -3323,6 +3713,12 @@
     "quote": "tether",
     "url": "https://www.gate.com/trade/MASK_USDT"
   },
+  "MATH_USDT": {
+    "exchange": "spot",
+    "base": "math-token",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/MATH_USDT"
+  },
   "MAT_USDT": {
     "exchange": "spot",
     "base": "matchain",
@@ -3341,11 +3737,23 @@
     "quote": "tether",
     "url": "https://www.gate.com/trade/MAV_USDT"
   },
+  "MBG_USDT": {
+    "exchange": "spot",
+    "base": "mbg-by-multibank-group",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/MBG_USDT"
+  },
   "MBL_USDT": {
     "exchange": "spot",
     "base": "moviebloc",
     "quote": "tether",
     "url": "https://www.gate.com/trade/MBL_USDT"
+  },
+  "MBX_USDT": {
+    "exchange": "spot",
+    "base": "marblex",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/MBX_USDT"
   },
   "MCAT_USDT": {
     "exchange": "spot",
@@ -3443,6 +3851,12 @@
     "quote": "tether",
     "url": "https://www.gate.com/trade/MGO_USDT"
   },
+  "MILADYCULT_USDT": {
+    "exchange": "spot",
+    "base": "milady-cult-coin",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/MILADYCULT_USDT"
+  },
   "MINA_USDT": {
     "exchange": "spot",
     "base": "mina-protocol",
@@ -3461,6 +3875,12 @@
     "quote": "tether",
     "url": "https://www.gate.com/trade/MITO_USDT"
   },
+  "MLC_USDT": {
+    "exchange": "spot",
+    "base": "my-lovely-coin",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/MLC_USDT"
+  },
   "MLK_USDT": {
     "exchange": "spot",
     "base": "milk-alliance",
@@ -3472,6 +3892,12 @@
     "base": "enzyme",
     "quote": "tether",
     "url": "https://www.gate.com/trade/MLN_USDT"
+  },
+  "ML_USDT": {
+    "exchange": "spot",
+    "base": "mintlayer",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/ML_USDT"
   },
   "MMT_USDT": {
     "exchange": "spot",
@@ -3593,6 +4019,12 @@
     "quote": "tether",
     "url": "https://www.gate.com/trade/MUSEBOOK_USDT"
   },
+  "MVL_USDT": {
+    "exchange": "spot",
+    "base": "mvl",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/MVL_USDT"
+  },
   "MYRO_USDT": {
     "exchange": "spot",
     "base": "myro",
@@ -3670,6 +4102,12 @@
     "base": "near",
     "quote": "tether",
     "url": "https://www.gate.com/trade/NEAR_USDT"
+  },
+  "NEIRO_USDT": {
+    "exchange": "spot",
+    "base": "neiro",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/NEIRO_USDT"
   },
   "NEON_USDT": {
     "exchange": "spot",
@@ -3749,6 +4187,12 @@
     "quote": "tether",
     "url": "https://www.gate.com/trade/NIM_USDT"
   },
+  "NKN_USDT": {
+    "exchange": "spot",
+    "base": "nkn",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/NKN_USDT"
+  },
   "NMR_ETH": {
     "exchange": "spot",
     "base": "numeraire",
@@ -3765,7 +4209,13 @@
     "exchange": "spot",
     "base": "nodeops",
     "quote": "tether",
-    "url": "https://www.gate.com/trade/NODE_USDT"
+    "delisted": true
+  },
+  "NODL_USDT": {
+    "exchange": "spot",
+    "base": "nodle",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/NODL_USDT"
   },
   "NOM_USDT": {
     "exchange": "spot",
@@ -3941,6 +4391,12 @@
     "quote": "tether",
     "url": "https://www.gate.com/trade/ON_USDT"
   },
+  "OORT_USDT": {
+    "exchange": "spot",
+    "base": "oort",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/OORT_USDT"
+  },
   "OPEN_USDT": {
     "exchange": "spot",
     "base": "openledger",
@@ -4079,6 +4535,12 @@
     "quote": "tether",
     "url": "https://www.gate.com/trade/PEAQ_USDT"
   },
+  "PEARL_USDT": {
+    "exchange": "spot",
+    "base": "pearl",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/PEARL_USDT"
+  },
   "PENDLE_USDC": {
     "exchange": "spot",
     "base": "pendle",
@@ -4090,6 +4552,12 @@
     "base": "pendle",
     "quote": "tether",
     "url": "https://www.gate.com/trade/PENDLE_USDT"
+  },
+  "PENGUIN_USDT": {
+    "exchange": "spot",
+    "base": "nietzschean-penguin",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/PENGUIN_USDT"
   },
   "PENGU_USDT": {
     "exchange": "spot",
@@ -4283,6 +4751,12 @@
     "quote": "tether",
     "url": "https://www.gate.com/trade/PORTO_USDT"
   },
+  "POR_USDT": {
+    "exchange": "spot",
+    "base": "portugal-national-team-fan-token",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/POR_USDT"
+  },
   "POWER_USDT": {
     "exchange": "spot",
     "base": "power-protocol",
@@ -4306,6 +4780,12 @@
     "base": "parcl",
     "quote": "tether",
     "url": "https://www.gate.com/trade/PRCL_USDT"
+  },
+  "PREDICT_USDT": {
+    "exchange": "spot",
+    "base": "predict-fun",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/PREDICT_USDT"
   },
   "PRIME_USDT": {
     "exchange": "spot",
@@ -4541,6 +5021,12 @@
     "quote": "tether",
     "url": "https://www.gate.com/trade/RBC_USDT"
   },
+  "RBNT_USDT": {
+    "exchange": "spot",
+    "base": "redbelly-network",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/RBNT_USDT"
+  },
   "RDNT_USDT": {
     "exchange": "spot",
     "base": "radiant-capital",
@@ -4553,6 +5039,12 @@
     "quote": "tether",
     "url": "https://www.gate.com/trade/REACT_USDT"
   },
+  "READY_USDT": {
+    "exchange": "spot",
+    "base": "ready-cards",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/READY_USDT"
+  },
   "RECALL_USDT": {
     "exchange": "spot",
     "base": "recall",
@@ -4564,6 +5056,12 @@
     "base": "redstone",
     "quote": "tether",
     "url": "https://www.gate.com/trade/RED_USDT"
+  },
+  "REKTCOIN_USDT": {
+    "exchange": "spot",
+    "base": "rekt",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/REKTCOIN_USDT"
   },
   "RENDER_USDC": {
     "exchange": "spot",
@@ -4637,6 +5135,12 @@
     "quote": "tether",
     "url": "https://www.gate.com/trade/RION_USDT"
   },
+  "RITUAL_USDT": {
+    "exchange": "spot",
+    "base": "ritual",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/RITUAL_USDT"
+  },
   "RIZ_USDT": {
     "exchange": "spot",
     "base": "rivalz-network",
@@ -4695,7 +5199,7 @@
     "exchange": "spot",
     "base": "the-root-network",
     "quote": "tether",
-    "url": "https://www.gate.com/trade/ROOT_USDT"
+    "delisted": true
   },
   "ROSE_USDT": {
     "exchange": "spot",
@@ -4721,6 +5225,18 @@
     "quote": "tether",
     "url": "https://www.gate.com/trade/RSR_USDT"
   },
+  "RSS3_USDT": {
+    "exchange": "spot",
+    "base": "rss3",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/RSS3_USDT"
+  },
+  "RTF_USDT": {
+    "exchange": "spot",
+    "base": "ready-to-fight",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/RTF_USDT"
+  },
   "RUNE_USDC": {
     "exchange": "spot",
     "base": "thorchain",
@@ -4743,7 +5259,13 @@
     "exchange": "spot",
     "base": "astra-nova",
     "quote": "tether",
-    "url": "https://www.gate.com/trade/RVV_USDT"
+    "delisted": true
+  },
+  "RWAINC_USDT": {
+    "exchange": "spot",
+    "base": "rwa-inc",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/RWAINC_USDT"
   },
   "RWA_USDT": {
     "exchange": "spot",
@@ -4811,6 +5333,18 @@
     "quote": "tether",
     "url": "https://www.gate.com/trade/SAUCE_USDT"
   },
+  "SBETON_USDT": {
+    "exchange": "spot",
+    "base": "sharplink-gaming-ondo-tokenized-stock",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/SBETON_USDT"
+  },
+  "SCARCITY_USDT": {
+    "exchange": "spot",
+    "base": "scarcity",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/SCARCITY_USDT"
+  },
   "SCOR_USDT": {
     "exchange": "spot",
     "base": "scor",
@@ -4853,6 +5387,12 @@
     "quote": "tether",
     "url": "https://www.gate.com/trade/SEI_USDT"
   },
+  "SENSO_USDT": {
+    "exchange": "spot",
+    "base": "sensorium",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/SENSO_USDT"
+  },
   "SENT_USDT": {
     "exchange": "spot",
     "base": "sentient",
@@ -4889,6 +5429,12 @@
     "quote": "tether",
     "url": "https://www.gate.com/trade/SHM_USDT"
   },
+  "SHPING_USDT": {
+    "exchange": "spot",
+    "base": "shping",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/SHPING_USDT"
+  },
   "SHX_USDT": {
     "exchange": "spot",
     "base": "stronghold-token",
@@ -4901,11 +5447,23 @@
     "quote": "tether",
     "url": "https://www.gate.com/trade/SIGN_USDT"
   },
+  "SIMONSCAT_USDT": {
+    "exchange": "spot",
+    "base": "simon-s-cat",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/SIMONSCAT_USDT"
+  },
   "SIREN_USDT": {
     "exchange": "spot",
     "base": "siren-bsc",
     "quote": "tether",
     "url": "https://www.gate.com/trade/SIREN_USDT"
+  },
+  "SIS_USDT": {
+    "exchange": "spot",
+    "base": "symbiosis-finance",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/SIS_USDT"
   },
   "SI_USDT": {
     "exchange": "spot",
@@ -4918,6 +5476,12 @@
     "base": "skate",
     "quote": "tether",
     "url": "https://www.gate.com/trade/SKATE_USDT"
+  },
+  "SKHYON_USDT": {
+    "exchange": "spot",
+    "base": "sk-hynix-ondo-tokenized-stock",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/SKHYON_USDT"
   },
   "SKL_USDT": {
     "exchange": "spot",
@@ -4966,6 +5530,12 @@
     "base": "solstice",
     "quote": "tether",
     "url": "https://www.gate.com/trade/SLX_USDT"
+  },
+  "SMART_USDT": {
+    "exchange": "spot",
+    "base": "smart-blockchain",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/SMART_USDT"
   },
   "SNEK_USDT": {
     "exchange": "spot",
@@ -5045,6 +5615,18 @@
     "quote": "tether",
     "url": "https://www.gate.com/trade/SPA_USDT"
   },
+  "SPCXON_USDT": {
+    "exchange": "spot",
+    "base": "spacex-ondo-tokenized-stock",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/SPCXON_USDT"
+  },
+  "SPCXX_USDT": {
+    "exchange": "spot",
+    "base": "spacex-xstock",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/SPCXX_USDT"
+  },
   "SPELL_USDT": {
     "exchange": "spot",
     "base": "spell-token",
@@ -5056,6 +5638,12 @@
     "base": "spark",
     "quote": "tether",
     "url": "https://www.gate.com/trade/SPK_USDT"
+  },
+  "SPURS_USDT": {
+    "exchange": "spot",
+    "base": "tottenham-hotspur-fan-token",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/SPURS_USDT"
   },
   "SPX_USDT": {
     "exchange": "spot",
@@ -5099,6 +5687,12 @@
     "quote": "tether",
     "url": "https://www.gate.com/trade/STABLE_USDT"
   },
+  "STAR_USDT": {
+    "exchange": "spot",
+    "base": "starpower",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/STAR_USDT"
+  },
   "STBL_USDT": {
     "exchange": "spot",
     "base": "stbl",
@@ -5117,6 +5711,18 @@
     "quote": "tether",
     "url": "https://www.gate.com/trade/STETH_USDT"
   },
+  "STOC_USDT": {
+    "exchange": "spot",
+    "base": "sto-chain",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/STOC_USDT"
+  },
+  "STONKBROKER_USDT": {
+    "exchange": "spot",
+    "base": "stonkbroker",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/STONKBROKER_USDT"
+  },
   "STONK_USDT": {
     "exchange": "spot",
     "base": "stonk",
@@ -5128,6 +5734,12 @@
     "base": "storj",
     "quote": "tether",
     "url": "https://www.gate.com/trade/STORJ_USDT"
+  },
+  "STORM_USDT": {
+    "exchange": "spot",
+    "base": "storm-trade",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/STORM_USDT"
   },
   "STO_USDT": {
     "exchange": "spot",
@@ -5219,6 +5831,12 @@
     "quote": "tether",
     "url": "https://www.gate.com/trade/SUN_USDT"
   },
+  "SUPERFORM_USDT": {
+    "exchange": "spot",
+    "base": "superform",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/SUPERFORM_USDT"
+  },
   "SUPER_USDT": {
     "exchange": "spot",
     "base": "superfarm",
@@ -5235,7 +5853,7 @@
     "exchange": "spot",
     "base": "synth-susd",
     "quote": "tether",
-    "url": "https://www.gate.com/trade/SUSD_USDT"
+    "delisted": true
   },
   "SUSHI_USDT": {
     "exchange": "spot",
@@ -5248,6 +5866,12 @@
     "base": "super-trust",
     "quote": "tether",
     "url": "https://www.gate.com/trade/SUT_USDT"
+  },
+  "SWAP_USDT": {
+    "exchange": "spot",
+    "base": "trustswap",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/SWAP_USDT"
   },
   "SWARMS_USDT": {
     "exchange": "spot",
@@ -5327,11 +5951,41 @@
     "quote": "tether",
     "url": "https://www.gate.com/trade/TA_USDT"
   },
+  "TBC_USDT": {
+    "exchange": "spot",
+    "base": "turingbitchain",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/TBC_USDT"
+  },
+  "TBK_USDT": {
+    "exchange": "spot",
+    "base": "tronbank",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/TBK_USDT"
+  },
   "TCOM_USDT": {
     "exchange": "spot",
     "base": "tcom-global",
     "quote": "tether",
     "url": "https://www.gate.com/trade/TCOM_USDT"
+  },
+  "TEA_USDT": {
+    "exchange": "spot",
+    "base": "tea-protocol",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/TEA_USDT"
+  },
+  "TET_USDT": {
+    "exchange": "spot",
+    "base": "tectum",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/TET_USDT"
+  },
+  "TEVA_USDT": {
+    "exchange": "spot",
+    "base": "tevaera",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/TEVA_USDT"
   },
   "TFUEL_USDT": {
     "exchange": "spot",
@@ -5423,6 +6077,12 @@
     "quote": "tether",
     "url": "https://www.gate.com/trade/TOWNS_USDT"
   },
+  "TQQQX_USDT": {
+    "exchange": "spot",
+    "base": "tqqq-xstock",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/TQQQX_USDT"
+  },
   "TRAC_USDT": {
     "exchange": "spot",
     "base": "origintrail",
@@ -5440,6 +6100,12 @@
     "base": "tradoor",
     "quote": "tether",
     "url": "https://www.gate.com/trade/TRADOOR_USDT"
+  },
+  "TRA_USDT": {
+    "exchange": "spot",
+    "base": "trabzonspor-fan-token",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/TRA_USDT"
   },
   "TRB_USDC": {
     "exchange": "spot",
@@ -5518,6 +6184,12 @@
     "base": "tesla-xstock",
     "quote": "tether",
     "url": "https://www.gate.com/trade/TSLAX_USDT"
+  },
+  "TSTBSC_USDT": {
+    "exchange": "spot",
+    "base": "test-bsc",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/TSTBSC_USDT"
   },
   "TT_USDT": {
     "exchange": "spot",
@@ -5602,6 +6274,24 @@
     "base": "uma",
     "quote": "tether",
     "url": "https://www.gate.com/trade/UMA_USDT"
+  },
+  "UNHON_USDT": {
+    "exchange": "spot",
+    "base": "unitedhealth-ondo-tokenized-stock",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/UNHON_USDT"
+  },
+  "UNHX_USDT": {
+    "exchange": "spot",
+    "base": "unitedhealth-xstock",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/UNHX_USDT"
+  },
+  "UNION_USDT": {
+    "exchange": "spot",
+    "base": "union",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/UNION_USDT"
   },
   "UNI_USDC": {
     "exchange": "spot",
@@ -5729,6 +6419,12 @@
     "quote": "tether",
     "url": "https://www.gate.com/trade/VANA_USDT"
   },
+  "VARA_USDT": {
+    "exchange": "spot",
+    "base": "vara-network",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/VARA_USDT"
+  },
   "VELO_ETH": {
     "exchange": "spot",
     "base": "velo",
@@ -5746,6 +6442,18 @@
     "base": "velvet",
     "quote": "tether",
     "url": "https://www.gate.com/trade/VELVET_USDT"
+  },
+  "VERONA_USDT": {
+    "exchange": "spot",
+    "base": "xion",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/VERONA_USDT"
+  },
+  "VERT_USDT": {
+    "exchange": "spot",
+    "base": "vertus",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/VERT_USDT"
   },
   "VET_USDT": {
     "exchange": "spot",
@@ -5783,6 +6491,12 @@
     "quote": "tether",
     "url": "https://www.gate.com/trade/VOOI_USDT"
   },
+  "VOXEL_USDT": {
+    "exchange": "spot",
+    "base": "voxies",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/VOXEL_USDT"
+  },
   "VR_USDT": {
     "exchange": "spot",
     "base": "victoria-vr",
@@ -5807,6 +6521,12 @@
     "quote": "tether",
     "url": "https://www.gate.com/trade/VVV_USDT"
   },
+  "WAI_USDT": {
+    "exchange": "spot",
+    "base": "world3",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/WAI_USDT"
+  },
   "WAL_USDT": {
     "exchange": "spot",
     "base": "walrus",
@@ -5824,6 +6544,12 @@
     "base": "waves",
     "quote": "tether",
     "url": "https://www.gate.com/trade/WAVES_USDT"
+  },
+  "WAXL_USDT": {
+    "exchange": "spot",
+    "base": "axelar",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/WAXL_USDT"
   },
   "WAXP_USDT": {
     "exchange": "spot",
@@ -5861,6 +6587,12 @@
     "quote": "tether",
     "url": "https://www.gate.com/trade/WEMIX_USDT"
   },
+  "WENSOL_USDT": {
+    "exchange": "spot",
+    "base": "wen",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/WENSOL_USDT"
+  },
   "WET_USDT": {
     "exchange": "spot",
     "base": "humidifi",
@@ -5890,6 +6622,12 @@
     "base": "winklink",
     "quote": "tether",
     "url": "https://www.gate.com/trade/WIN_USDT"
+  },
+  "WKC_USDT": {
+    "exchange": "spot",
+    "base": "wiki-cat",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/WKC_USDT"
   },
   "WLD_USDC": {
     "exchange": "spot",
@@ -5926,6 +6664,12 @@
     "base": "world-of-dypians",
     "quote": "tether",
     "url": "https://www.gate.com/trade/WOD_USDT"
+  },
+  "WOJAK_USDT": {
+    "exchange": "spot",
+    "base": "wojak-cto",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/WOJAK_USDT"
   },
   "WOLF_USDT": {
     "exchange": "spot",
@@ -6053,6 +6797,12 @@
     "quote": "tether",
     "url": "https://www.gate.com/trade/XPR_USDT"
   },
+  "XRD_USDT": {
+    "exchange": "spot",
+    "base": "radix",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/XRD_USDT"
+  },
   "XRP_BTC": {
     "exchange": "spot",
     "base": "xrp",
@@ -6082,6 +6832,12 @@
     "base": "xraders",
     "quote": "tether",
     "url": "https://www.gate.com/trade/XR_USDT"
+  },
+  "XTEN_USDT": {
+    "exchange": "spot",
+    "base": "extended",
+    "quote": "tether",
+    "url": "https://www.gate.com/trade/XTEN_USDT"
   },
   "XTER_USDT": {
     "exchange": "spot",
@@ -6231,7 +6987,7 @@
     "exchange": "spot",
     "base": "zklink",
     "quote": "tether",
-    "url": "https://www.gate.com/trade/ZKL_USDT"
+    "delisted": true
   },
   "ZKP_USDT": {
     "exchange": "spot",
@@ -6298,11 +7054,5 @@
     "base": "lobster-bsc",
     "quote": "tether",
     "url": "https://www.gate.com/trade/龙虾_USDT"
-  },
-  "UNION_USDT": {
-    "exchange": "spot",
-    "base": "union",
-    "quote": "tether",
-    "url": "https://www.gate.com/trade/UNION_USDT"
   }
 }
