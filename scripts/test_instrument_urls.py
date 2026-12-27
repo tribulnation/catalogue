@@ -151,7 +151,7 @@ class TerminalCoverageDexUrlsTest(unittest.TestCase):
   """Routes read from each venue's own site links (2026-10-27)."""
 
   def test_routes(self):
-    """Backpack's pages drop the C of USDC; Aevo lowercases; Variational drops -PERP."""
+    """Backpack's pages drop the C of USDC; Aevo lowercases; Variational splits by type."""
     symbols = Symbols(Path(__file__).resolve().parents[1] / 'data')
     cases = [
       (PERPETUAL_RULES, 'aevo', 'ETH-PERP', 'https://app.aevo.xyz/perpetual/eth'),
@@ -163,6 +163,7 @@ class TerminalCoverageDexUrlsTest(unittest.TestCase):
       (PERPETUAL_RULES, 'edgex', 'BTCUSDC', 'https://pro.edgex.exchange/en-US/perpetuals/BTCUSDC'),
       (PERPETUAL_RULES, 'paradex', 'BTC-USD-PERP', 'https://app.paradex.trade/trade/BTC-USD-PERP'),
       (PERPETUAL_RULES, 'variational', 'OPENAI-PERP', 'https://omni.variational.io/perpetual/OPENAI'),
+      (PERPETUAL_RULES, 'variational', 'XAU-SWAP', 'https://omni.variational.io/swap/XAU'),
     ]
     for rules, platform, id, url in cases:
       with self.subTest(platform=platform, id=id):

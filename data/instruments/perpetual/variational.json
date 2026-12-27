@@ -45,6 +45,13 @@
     "settlement": "usd-coin",
     "url": "https://omni.variational.io/perpetual/1INCH"
   },
+  "1NEIRO-PERP": {
+    "exchange": "perp",
+    "base": "neiro",
+    "quote": "usd-coin",
+    "settlement": "usd-coin",
+    "url": "https://omni.variational.io/perpetual/1NEIRO"
+  },
   "2Z-PERP": {
     "exchange": "perp",
     "base": "doublezero",
@@ -134,7 +141,7 @@
     "base": "delysium",
     "quote": "usd-coin",
     "settlement": "usd-coin",
-    "url": "https://omni.variational.io/perpetual/AGI"
+    "delisted": true
   },
   "AGLD-PERP": {
     "exchange": "perp",
@@ -142,6 +149,13 @@
     "quote": "usd-coin",
     "settlement": "usd-coin",
     "url": "https://omni.variational.io/perpetual/AGLD"
+  },
+  "AGPU-PERP": {
+    "exchange": "perp",
+    "base": "axe-compute",
+    "quote": "usd-coin",
+    "settlement": "usd-coin",
+    "url": "https://omni.variational.io/perpetual/AGPU"
   },
   "AIOT-PERP": {
     "exchange": "perp",
@@ -155,7 +169,7 @@
     "base": "aioz-network",
     "quote": "usd-coin",
     "settlement": "usd-coin",
-    "url": "https://omni.variational.io/perpetual/AIOZ"
+    "delisted": true
   },
   "AIXBT-PERP": {
     "exchange": "perp",
@@ -234,6 +248,13 @@
     "settlement": "usd-coin",
     "url": "https://omni.variational.io/perpetual/AMAT"
   },
+  "AMC-PERP": {
+    "exchange": "perp",
+    "base": "amc-entertainment",
+    "quote": "usd-coin",
+    "settlement": "usd-coin",
+    "url": "https://omni.variational.io/perpetual/AMC"
+  },
   "AMD-PERP": {
     "exchange": "perp",
     "base": "advanced-micro-devices",
@@ -262,12 +283,19 @@
     "settlement": "usd-coin",
     "url": "https://omni.variational.io/perpetual/ANKR"
   },
+  "ANT-PERP": {
+    "exchange": "perp",
+    "base": "anthropic",
+    "quote": "usd-coin",
+    "settlement": "usd-coin",
+    "url": "https://omni.variational.io/perpetual/ANT"
+  },
   "ANTHROPIC-PERP": {
     "exchange": "perp",
     "base": "anthropic",
     "quote": "usd-coin",
     "settlement": "usd-coin",
-    "url": "https://omni.variational.io/perpetual/ANTHROPIC"
+    "delisted": true
   },
   "APE-PERP": {
     "exchange": "perp",
@@ -290,12 +318,26 @@
     "settlement": "usd-coin",
     "url": "https://omni.variational.io/perpetual/API3"
   },
+  "APLD-PERP": {
+    "exchange": "perp",
+    "base": "applied-digital",
+    "quote": "usd-coin",
+    "settlement": "usd-coin",
+    "url": "https://omni.variational.io/perpetual/APLD"
+  },
   "APP-PERP": {
     "exchange": "perp",
     "base": "applovin",
     "quote": "usd-coin",
     "settlement": "usd-coin",
     "url": "https://omni.variational.io/perpetual/APP"
+  },
+  "APRO-PERP": {
+    "exchange": "perp",
+    "base": "apro",
+    "quote": "usd-coin",
+    "settlement": "usd-coin",
+    "url": "https://omni.variational.io/perpetual/APRO"
   },
   "APT-PERP": {
     "exchange": "perp",
@@ -493,6 +535,13 @@
     "settlement": "usd-coin",
     "url": "https://omni.variational.io/perpetual/BABYL"
   },
+  "BAC-PERP": {
+    "exchange": "perp",
+    "base": "bank-of-america",
+    "quote": "usd-coin",
+    "settlement": "usd-coin",
+    "url": "https://omni.variational.io/perpetual/BAC"
+  },
   "BAN-PERP": {
     "exchange": "perp",
     "base": "comedian",
@@ -673,7 +722,7 @@
     "base": "boba-network",
     "quote": "usd-coin",
     "settlement": "usd-coin",
-    "url": "https://omni.variational.io/perpetual/BOBA"
+    "delisted": true
   },
   "BOME-PERP": {
     "exchange": "perp",
@@ -759,6 +808,13 @@
     "settlement": "usd-coin",
     "url": "https://omni.variational.io/perpetual/BX"
   },
+  "BYD-PERP": {
+    "exchange": "perp",
+    "base": "byd",
+    "quote": "usd-coin",
+    "settlement": "usd-coin",
+    "url": "https://omni.variational.io/perpetual/BYD"
+  },
   "BZ-PERP": {
     "exchange": "perp",
     "base": "brent",
@@ -835,6 +891,13 @@
     "quote": "usd-coin",
     "settlement": "usd-coin",
     "url": "https://omni.variational.io/perpetual/CC"
+  },
+  "CEG-PERP": {
+    "exchange": "perp",
+    "base": "constellation-energy",
+    "quote": "usd-coin",
+    "settlement": "usd-coin",
+    "url": "https://omni.variational.io/perpetual/CEG"
   },
   "CELO-PERP": {
     "exchange": "perp",
@@ -920,6 +983,21 @@
     "settlement": "usd-coin",
     "url": "https://omni.variational.io/perpetual/CLANKER"
   },
+  "CNA50-SWAP": {
+    "exchange": "perp",
+    "base": "ftse-china-a50-index",
+    "quote": "chinese-yuan",
+    "settlement": "usd-coin",
+    "quanto": true,
+    "url": "https://omni.variational.io/swap/CNA50"
+  },
+  "COCOA-SWAP": {
+    "exchange": "perp",
+    "base": "cocoa",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://omni.variational.io/swap/COCOA"
+  },
   "COIN-PERP": {
     "exchange": "perp",
     "base": "coinbase",
@@ -940,6 +1018,13 @@
     "quote": "usd-coin",
     "settlement": "usd-coin",
     "url": "https://omni.variational.io/perpetual/COOKIE"
+  },
+  "COPP-SWAP": {
+    "exchange": "perp",
+    "base": "copper",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://omni.variational.io/swap/COPP"
   },
   "COPPER-PERP": {
     "exchange": "perp",
@@ -1044,7 +1129,7 @@
     "base": "creditcoin",
     "quote": "usd-coin",
     "settlement": "usd-coin",
-    "url": "https://omni.variational.io/perpetual/CTC"
+    "delisted": true
   },
   "CVC-PERP": {
     "exchange": "perp",
@@ -1094,6 +1179,13 @@
     "quote": "usd-coin",
     "settlement": "usd-coin",
     "url": "https://omni.variational.io/perpetual/DBR"
+  },
+  "DDOG-PERP": {
+    "exchange": "perp",
+    "base": "datadog",
+    "quote": "usd-coin",
+    "settlement": "usd-coin",
+    "url": "https://omni.variational.io/perpetual/DDOG"
   },
   "DEEP-PERP": {
     "exchange": "perp",
@@ -1184,7 +1276,14 @@
     "base": "drift-protocol",
     "quote": "usd-coin",
     "settlement": "usd-coin",
-    "url": "https://omni.variational.io/perpetual/DRIFT"
+    "delisted": true
+  },
+  "DRV-PERP": {
+    "exchange": "perp",
+    "base": "derive",
+    "quote": "usd-coin",
+    "settlement": "usd-coin",
+    "url": "https://omni.variational.io/perpetual/DRV"
   },
   "DUSK-PERP": {
     "exchange": "perp",
@@ -1192,6 +1291,13 @@
     "quote": "usd-coin",
     "settlement": "usd-coin",
     "url": "https://omni.variational.io/perpetual/DUSK"
+  },
+  "DXI-SWAP": {
+    "exchange": "perp",
+    "base": "us-dollar-index",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://omni.variational.io/swap/DXI"
   },
   "DYM-PERP": {
     "exchange": "perp",
@@ -1227,6 +1333,13 @@
     "quote": "usd-coin",
     "settlement": "usd-coin",
     "url": "https://omni.variational.io/perpetual/EGLD"
+  },
+  "EIDO-PERP": {
+    "exchange": "perp",
+    "base": "ishares-msci-indonesia-etf",
+    "quote": "usd-coin",
+    "settlement": "usd-coin",
+    "url": "https://omni.variational.io/perpetual/EIDO"
   },
   "EIGEN-PERP": {
     "exchange": "perp",
@@ -1269,6 +1382,13 @@
     "quote": "usd-coin",
     "settlement": "usd-coin",
     "url": "https://omni.variational.io/perpetual/ENSO"
+  },
+  "EQT-PERP": {
+    "exchange": "perp",
+    "base": "eqt",
+    "quote": "usd-coin",
+    "settlement": "usd-coin",
+    "url": "https://omni.variational.io/perpetual/EQT"
   },
   "ERA-PERP": {
     "exchange": "perp",
@@ -1319,6 +1439,13 @@
     "settlement": "usd-coin",
     "url": "https://omni.variational.io/perpetual/EUL"
   },
+  "EURUSD-SWAP": {
+    "exchange": "perp",
+    "base": "euro",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://omni.variational.io/swap/EURUSD"
+  },
   "EWJ-PERP": {
     "exchange": "perp",
     "base": "ishares-msci-japan-etf",
@@ -1346,6 +1473,13 @@
     "quote": "usd-coin",
     "settlement": "usd-coin",
     "url": "https://omni.variational.io/perpetual/EWZ"
+  },
+  "EWZS-PERP": {
+    "exchange": "perp",
+    "base": "ishares-msci-brazil-small-cap-etf",
+    "quote": "usd-coin",
+    "settlement": "usd-coin",
+    "url": "https://omni.variational.io/perpetual/EWZS"
   },
   "F-PERP": {
     "exchange": "perp",
@@ -1445,6 +1579,13 @@
     "settlement": "usd-coin",
     "url": "https://omni.variational.io/perpetual/FOLKS"
   },
+  "FRHC-PERP": {
+    "exchange": "perp",
+    "base": "freedom-holding",
+    "quote": "usd-coin",
+    "settlement": "usd-coin",
+    "url": "https://omni.variational.io/perpetual/FRHC"
+  },
   "FWDI-PERP": {
     "exchange": "perp",
     "base": "forward-industries",
@@ -1466,12 +1607,33 @@
     "settlement": "usd-coin",
     "url": "https://omni.variational.io/perpetual/GAS"
   },
+  "GASOL-SWAP": {
+    "exchange": "perp",
+    "base": "rbob-gasoline",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://omni.variational.io/swap/GASOL"
+  },
+  "GBPUSD-SWAP": {
+    "exchange": "perp",
+    "base": "british-pound",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://omni.variational.io/swap/GBPUSD"
+  },
   "GENIUS-PERP": {
     "exchange": "perp",
     "base": "genius-terminal",
     "quote": "usd-coin",
     "settlement": "usd-coin",
     "url": "https://omni.variational.io/perpetual/GENIUS"
+  },
+  "GEV-PERP": {
+    "exchange": "perp",
+    "base": "ge-vernova",
+    "quote": "usd-coin",
+    "settlement": "usd-coin",
+    "url": "https://omni.variational.io/perpetual/GEV"
   },
   "GIGGLE-PERP": {
     "exchange": "perp",
@@ -1564,12 +1726,19 @@
     "settlement": "usd-coin",
     "url": "https://omni.variational.io/perpetual/GRVT"
   },
+  "GTLB-PERP": {
+    "exchange": "perp",
+    "base": "gitlab",
+    "quote": "usd-coin",
+    "settlement": "usd-coin",
+    "url": "https://omni.variational.io/perpetual/GTLB"
+  },
   "GUA-PERP": {
     "exchange": "perp",
     "base": "superfortune",
     "quote": "usd-coin",
     "settlement": "usd-coin",
-    "url": "https://omni.variational.io/perpetual/GUA"
+    "delisted": true
   },
   "GWEI-PERP": {
     "exchange": "perp",
@@ -1611,7 +1780,7 @@
     "base": "heima",
     "quote": "usd-coin",
     "settlement": "usd-coin",
-    "url": "https://omni.variational.io/perpetual/HEI"
+    "delisted": true
   },
   "HEMI-PERP": {
     "exchange": "perp",
@@ -1640,6 +1809,13 @@
     "quote": "usd-coin",
     "settlement": "usd-coin",
     "url": "https://omni.variational.io/perpetual/HNT"
+  },
+  "HOIL-SWAP": {
+    "exchange": "perp",
+    "base": "heating-oil",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://omni.variational.io/swap/HOIL"
   },
   "HOLO-PERP": {
     "exchange": "perp",
@@ -1683,6 +1859,13 @@
     "settlement": "usd-coin",
     "url": "https://omni.variational.io/perpetual/HUMIDIFI"
   },
+  "HUT-PERP": {
+    "exchange": "perp",
+    "base": "hut-8",
+    "quote": "usd-coin",
+    "settlement": "usd-coin",
+    "url": "https://omni.variational.io/perpetual/HUT"
+  },
   "HYPE-PERP": {
     "exchange": "perp",
     "base": "hyperliquid",
@@ -1696,6 +1879,13 @@
     "quote": "usd-coin",
     "settlement": "usd-coin",
     "url": "https://omni.variational.io/perpetual/HYPER"
+  },
+  "IBIT-PERP": {
+    "exchange": "perp",
+    "base": "ishares-bitcoin-trust",
+    "quote": "usd-coin",
+    "settlement": "usd-coin",
+    "url": "https://omni.variational.io/perpetual/IBIT"
   },
   "IBKR-PERP": {
     "exchange": "perp",
@@ -1843,6 +2033,13 @@
     "quote": "usd-coin",
     "settlement": "usd-coin",
     "url": "https://omni.variational.io/perpetual/JASMY"
+  },
+  "JNJ-PERP": {
+    "exchange": "perp",
+    "base": "johnson-and-johnson",
+    "quote": "usd-coin",
+    "settlement": "usd-coin",
+    "url": "https://omni.variational.io/perpetual/JNJ"
   },
   "JPM-PERP": {
     "exchange": "perp",
@@ -2047,6 +2244,13 @@
     "settlement": "usd-coin",
     "url": "https://omni.variational.io/perpetual/LRC"
   },
+  "LRCX-PERP": {
+    "exchange": "perp",
+    "base": "lam-research",
+    "quote": "usd-coin",
+    "settlement": "usd-coin",
+    "url": "https://omni.variational.io/perpetual/LRCX"
+  },
   "LSK-PERP": {
     "exchange": "perp",
     "base": "lisk",
@@ -2110,6 +2314,13 @@
     "settlement": "usd-coin",
     "url": "https://omni.variational.io/perpetual/MANTA"
   },
+  "MARA-PERP": {
+    "exchange": "perp",
+    "base": "mara-holdings",
+    "quote": "usd-coin",
+    "settlement": "usd-coin",
+    "url": "https://omni.variational.io/perpetual/MARA"
+  },
   "MARSCOIN-PERP": {
     "exchange": "perp",
     "base": "marscoin-bnb",
@@ -2136,7 +2347,14 @@
     "base": "heroes-of-mavia",
     "quote": "usd-coin",
     "settlement": "usd-coin",
-    "url": "https://omni.variational.io/perpetual/MAVIA"
+    "delisted": true
+  },
+  "MCD-PERP": {
+    "exchange": "perp",
+    "base": "mcdonalds",
+    "quote": "usd-coin",
+    "settlement": "usd-coin",
+    "url": "https://omni.variational.io/perpetual/MCD"
   },
   "MDB-PERP": {
     "exchange": "perp",
@@ -2213,7 +2431,7 @@
     "base": "mitosis",
     "quote": "usd-coin",
     "settlement": "usd-coin",
-    "url": "https://omni.variational.io/perpetual/MITO"
+    "delisted": true
   },
   "MMT-PERP": {
     "exchange": "perp",
@@ -2262,7 +2480,7 @@
     "base": "moonriver",
     "quote": "usd-coin",
     "settlement": "usd-coin",
-    "url": "https://omni.variational.io/perpetual/MOVR"
+    "delisted": true
   },
   "MRNA-PERP": {
     "exchange": "perp",
@@ -2348,6 +2566,13 @@
     "settlement": "usd-coin",
     "url": "https://omni.variational.io/perpetual/NEO"
   },
+  "NET-PERP": {
+    "exchange": "perp",
+    "base": "cloudflare",
+    "quote": "usd-coin",
+    "settlement": "usd-coin",
+    "url": "https://omni.variational.io/perpetual/NET"
+  },
   "NFLX-PERP": {
     "exchange": "perp",
     "base": "netflix",
@@ -2431,6 +2656,13 @@
     "quote": "usd-coin",
     "settlement": "usd-coin",
     "url": "https://omni.variational.io/perpetual/OKB"
+  },
+  "OKLO-PERP": {
+    "exchange": "perp",
+    "base": "oklo",
+    "quote": "usd-coin",
+    "settlement": "usd-coin",
+    "url": "https://omni.variational.io/perpetual/OKLO"
   },
   "ON-PERP": {
     "exchange": "perp",
@@ -2537,12 +2769,26 @@
     "settlement": "usd-coin",
     "url": "https://omni.variational.io/perpetual/OVERTAKE"
   },
+  "OXY-PERP": {
+    "exchange": "perp",
+    "base": "occidental-petroleum",
+    "quote": "usd-coin",
+    "settlement": "usd-coin",
+    "url": "https://omni.variational.io/perpetual/OXY"
+  },
   "PARTI-PERP": {
     "exchange": "perp",
     "base": "particle-network",
     "quote": "usd-coin",
     "settlement": "usd-coin",
     "url": "https://omni.variational.io/perpetual/PARTI"
+  },
+  "PATH-PERP": {
+    "exchange": "perp",
+    "base": "uipath",
+    "quote": "usd-coin",
+    "settlement": "usd-coin",
+    "url": "https://omni.variational.io/perpetual/PATH"
   },
   "PAXG-PERP": {
     "exchange": "perp",
@@ -2593,6 +2839,13 @@
     "settlement": "usd-coin",
     "url": "https://omni.variational.io/perpetual/PEOPLE"
   },
+  "PFE-PERP": {
+    "exchange": "perp",
+    "base": "pfizer",
+    "quote": "usd-coin",
+    "settlement": "usd-coin",
+    "url": "https://omni.variational.io/perpetual/PFE"
+  },
   "PHA-PERP": {
     "exchange": "perp",
     "base": "pha",
@@ -2633,7 +2886,7 @@
     "base": "peanut-the-squirrel",
     "quote": "usd-coin",
     "settlement": "usd-coin",
-    "url": "https://omni.variational.io/perpetual/PNUT"
+    "delisted": true
   },
   "POL-PERP": {
     "exchange": "perp",
@@ -2662,6 +2915,13 @@
     "quote": "usd-coin",
     "settlement": "usd-coin",
     "url": "https://omni.variational.io/perpetual/POPCAT"
+  },
+  "POPMART-PERP": {
+    "exchange": "perp",
+    "base": "pop-mart",
+    "quote": "usd-coin",
+    "settlement": "usd-coin",
+    "url": "https://omni.variational.io/perpetual/POPMART"
   },
   "PORTAL-PERP": {
     "exchange": "perp",
@@ -2696,14 +2956,14 @@
     "base": "portal-to-bitcoin",
     "quote": "usd-coin",
     "settlement": "usd-coin",
-    "url": "https://omni.variational.io/perpetual/PTB"
+    "delisted": true
   },
   "PUFFER-PERP": {
     "exchange": "perp",
     "base": "puffer",
     "quote": "usd-coin",
     "settlement": "usd-coin",
-    "url": "https://omni.variational.io/perpetual/PUFFER"
+    "delisted": true
   },
   "PUMPFUN-PERP": {
     "exchange": "perp",
@@ -3048,12 +3308,19 @@
     "settlement": "usd-coin",
     "url": "https://omni.variational.io/perpetual/SNOW"
   },
+  "SNPS-PERP": {
+    "exchange": "perp",
+    "base": "synopsys",
+    "quote": "usd-coin",
+    "settlement": "usd-coin",
+    "url": "https://omni.variational.io/perpetual/SNPS"
+  },
   "SNT-PERP": {
     "exchange": "perp",
     "base": "status",
     "quote": "usd-coin",
     "settlement": "usd-coin",
-    "url": "https://omni.variational.io/perpetual/SNT"
+    "delisted": true
   },
   "SNX-PERP": {
     "exchange": "perp",
@@ -3109,14 +3376,14 @@
     "base": "sophon",
     "quote": "usd-coin",
     "settlement": "usd-coin",
-    "url": "https://omni.variational.io/perpetual/SOPHON"
+    "delisted": true
   },
   "SOSO-PERP": {
     "exchange": "perp",
     "base": "sosovalue",
     "quote": "usd-coin",
     "settlement": "usd-coin",
-    "url": "https://omni.variational.io/perpetual/SOSO"
+    "delisted": true
   },
   "SOXL-PERP": {
     "exchange": "perp",
@@ -3131,6 +3398,13 @@
     "quote": "usd-coin",
     "settlement": "usd-coin",
     "url": "https://omni.variational.io/perpetual/SOXS"
+  },
+  "SPCX-PERP": {
+    "exchange": "perp",
+    "base": "spacex",
+    "quote": "usd-coin",
+    "settlement": "usd-coin",
+    "url": "https://omni.variational.io/perpetual/SPCX"
   },
   "SPELL-PERP": {
     "exchange": "perp",
@@ -3160,6 +3434,13 @@
     "settlement": "usd-coin",
     "url": "https://omni.variational.io/perpetual/SQD"
   },
+  "SQQQ-PERP": {
+    "exchange": "perp",
+    "base": "proshares-ultrapro-short-qqq",
+    "quote": "usd-coin",
+    "settlement": "usd-coin",
+    "url": "https://omni.variational.io/perpetual/SQQQ"
+  },
   "SSV-PERP": {
     "exchange": "perp",
     "base": "ssv-network",
@@ -3188,6 +3469,13 @@
     "settlement": "usd-coin",
     "url": "https://omni.variational.io/perpetual/STEEM"
   },
+  "STM-PERP": {
+    "exchange": "perp",
+    "base": "stmicroelectronics",
+    "quote": "usd-coin",
+    "settlement": "usd-coin",
+    "url": "https://omni.variational.io/perpetual/STM"
+  },
   "STO-PERP": {
     "exchange": "perp",
     "base": "stakestone",
@@ -3200,7 +3488,7 @@
     "base": "storj",
     "quote": "usd-coin",
     "settlement": "usd-coin",
-    "url": "https://omni.variational.io/perpetual/STORJ"
+    "delisted": true
   },
   "STRC-PERP": {
     "exchange": "perp",
@@ -3291,7 +3579,7 @@
     "base": "tac",
     "quote": "usd-coin",
     "settlement": "usd-coin",
-    "url": "https://omni.variational.io/perpetual/TAC"
+    "delisted": true
   },
   "TAG-PERP": {
     "exchange": "perp",
@@ -3313,6 +3601,34 @@
     "quote": "usd-coin",
     "settlement": "usd-coin",
     "url": "https://omni.variational.io/perpetual/TAO"
+  },
+  "TBT-PERP": {
+    "exchange": "perp",
+    "base": "proshares-ultrashort-20-year-treasury",
+    "quote": "usd-coin",
+    "settlement": "usd-coin",
+    "url": "https://omni.variational.io/perpetual/TBT"
+  },
+  "TEAM-PERP": {
+    "exchange": "perp",
+    "base": "atlassian",
+    "quote": "usd-coin",
+    "settlement": "usd-coin",
+    "url": "https://omni.variational.io/perpetual/TEAM"
+  },
+  "TEM-PERP": {
+    "exchange": "perp",
+    "base": "tempus-ai",
+    "quote": "usd-coin",
+    "settlement": "usd-coin",
+    "url": "https://omni.variational.io/perpetual/TEM"
+  },
+  "TENCENT-PERP": {
+    "exchange": "perp",
+    "base": "tencent-holdings",
+    "quote": "usd-coin",
+    "settlement": "usd-coin",
+    "url": "https://omni.variational.io/perpetual/TENCENT"
   },
   "TER-PERP": {
     "exchange": "perp",
@@ -3361,7 +3677,7 @@
     "base": "towns",
     "quote": "usd-coin",
     "settlement": "usd-coin",
-    "url": "https://omni.variational.io/perpetual/TOWNS"
+    "delisted": true
   },
   "TRADOOR-PERP": {
     "exchange": "perp",
@@ -3440,6 +3756,14 @@
     "settlement": "usd-coin",
     "url": "https://omni.variational.io/perpetual/TUTORIAL"
   },
+  "TWI-SWAP": {
+    "exchange": "perp",
+    "base": "ftse-taiwan-ric-capped-index",
+    "quote": "new-taiwan-dollar",
+    "settlement": "usd-coin",
+    "quanto": true,
+    "url": "https://omni.variational.io/swap/TWI"
+  },
   "TWT-PERP": {
     "exchange": "perp",
     "base": "trust-wallet-token",
@@ -3482,6 +3806,13 @@
     "settlement": "usd-coin",
     "url": "https://omni.variational.io/perpetual/UBER"
   },
+  "UKOIL-SWAP": {
+    "exchange": "perp",
+    "base": "brent",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://omni.variational.io/swap/UKOIL"
+  },
   "UMA-PERP": {
     "exchange": "perp",
     "base": "uma",
@@ -3510,6 +3841,48 @@
     "settlement": "usd-coin",
     "url": "https://omni.variational.io/perpetual/US"
   },
+  "US100-SWAP": {
+    "exchange": "perp",
+    "base": "nasdaq-100-index",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://omni.variational.io/swap/US100"
+  },
+  "US2K-SWAP": {
+    "exchange": "perp",
+    "base": "russell-2000-index",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://omni.variational.io/swap/US2K"
+  },
+  "US30-SWAP": {
+    "exchange": "perp",
+    "base": "dow-jones-industrial-average-index",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://omni.variational.io/swap/US30"
+  },
+  "US400-SWAP": {
+    "exchange": "perp",
+    "base": "sp-midcap-400-index",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://omni.variational.io/swap/US400"
+  },
+  "US500-PERP": {
+    "exchange": "perp",
+    "base": "spdr-sp500-etf-trust",
+    "quote": "usd-coin",
+    "settlement": "usd-coin",
+    "url": "https://omni.variational.io/perpetual/US500"
+  },
+  "US500-SWAP": {
+    "exchange": "perp",
+    "base": "sp-500-index",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://omni.variational.io/swap/US500"
+  },
   "USAR-PERP": {
     "exchange": "perp",
     "base": "usa-rare-earth",
@@ -3523,6 +3896,20 @@
     "quote": "usd-coin",
     "settlement": "usd-coin",
     "url": "https://omni.variational.io/perpetual/USELESS"
+  },
+  "USFNG-SWAP": {
+    "exchange": "perp",
+    "base": "nyse-fang-plus-index",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://omni.variational.io/swap/USFNG"
+  },
+  "USOIL-SWAP": {
+    "exchange": "perp",
+    "base": "west-texas-intermediate",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://omni.variational.io/swap/USOIL"
   },
   "USTC-PERP": {
     "exchange": "perp",
@@ -3587,12 +3974,33 @@
     "settlement": "usd-coin",
     "url": "https://omni.variational.io/perpetual/VISA"
   },
+  "VKTX-PERP": {
+    "exchange": "perp",
+    "base": "viking-therapeutics",
+    "quote": "usd-coin",
+    "settlement": "usd-coin",
+    "url": "https://omni.variational.io/perpetual/VKTX"
+  },
+  "VRT-PERP": {
+    "exchange": "perp",
+    "base": "vertiv",
+    "quote": "usd-coin",
+    "settlement": "usd-coin",
+    "url": "https://omni.variational.io/perpetual/VRT"
+  },
   "VVV-PERP": {
     "exchange": "perp",
     "base": "venice-token",
     "quote": "usd-coin",
     "settlement": "usd-coin",
     "url": "https://omni.variational.io/perpetual/VVV"
+  },
+  "VXI-SWAP": {
+    "exchange": "perp",
+    "base": "vix-futures",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://omni.variational.io/swap/VXI"
   },
   "W-PERP": {
     "exchange": "perp",
@@ -3671,6 +4079,13 @@
     "settlement": "usd-coin",
     "url": "https://omni.variational.io/perpetual/XAG"
   },
+  "XAG-SWAP": {
+    "exchange": "perp",
+    "base": "silver",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://omni.variational.io/swap/XAG"
+  },
   "XAN-PERP": {
     "exchange": "perp",
     "base": "anoma",
@@ -3684,6 +4099,13 @@
     "quote": "usd-coin",
     "settlement": "usd-coin",
     "url": "https://omni.variational.io/perpetual/XAU"
+  },
+  "XAU-SWAP": {
+    "exchange": "perp",
+    "base": "gold",
+    "quote": "usd",
+    "settlement": "usd-coin",
+    "url": "https://omni.variational.io/swap/XAU"
   },
   "XAUT-PERP": {
     "exchange": "perp",
@@ -3740,6 +4162,13 @@
     "quote": "usd-coin",
     "settlement": "usd-coin",
     "url": "https://omni.variational.io/perpetual/XNY"
+  },
+  "XOM-PERP": {
+    "exchange": "perp",
+    "base": "exxon-mobil",
+    "quote": "usd-coin",
+    "settlement": "usd-coin",
+    "url": "https://omni.variational.io/perpetual/XOM"
   },
   "XPD-PERP": {
     "exchange": "perp",

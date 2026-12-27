@@ -301,6 +301,12 @@ SPOT_RULES: dict[str, Rule] = {
   'xt': lambda id, inst, sym: f'https://www.xt.com/en/trade/{id}',
 }
 
+def variational_url(id: str, instrument: Instrument, symbols: Symbols) -> str:
+  """Variational's page for a perpetual (`BTC-PERP`) or a swap (`XAU-SWAP`)."""
+  symbol, kind = id.rsplit('-', 1)
+  return f'https://omni.variational.io/{"swap" if kind == "SWAP" else "perpetual"}/{symbol}'
+
+
 PERPETUAL_RULES: dict[str, Rule] = {
   'aevo': lambda id, inst, sym: 'https://app.aevo.xyz/perpetual/' + id.removesuffix('-PERP').lower(),
   'apex': lambda id, inst, sym: f'https://omni.apex.exchange/trade/{id}',
@@ -343,7 +349,7 @@ PERPETUAL_RULES: dict[str, Rule] = {
   'nado': lambda id, inst, sym: 'https://app.nado.xyz/perpetuals?market=' + id.removesuffix('-PERP'),
   'okx': okx_perpetual_url,
   'paradex': lambda id, inst, sym: f'https://app.paradex.trade/trade/{id}',
-  'variational': lambda id, inst, sym: 'https://omni.variational.io/perpetual/' + id.removesuffix('-PERP'),
+  'variational': variational_url,
   'phemex': lambda id, inst, sym: f'https://phemex.com/futures/trade/{id}',
   'risex': risex_perpetual_url,
   'whitebit': lambda id, inst, sym: f'https://whitebit.com/trade/{id}',
