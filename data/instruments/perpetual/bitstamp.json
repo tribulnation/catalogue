@@ -41,6 +41,13 @@
     "settlement": "usd",
     "url": "https://www.bitstamp.net/trade/dogeusd-perp/"
   },
+  "ENA/USD-PERP": {
+    "exchange": "perp",
+    "base": "ethena",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.bitstamp.net/trade/enausd-perp/"
+  },
   "ETH/USD-PERP": {
     "exchange": "perp",
     "base": "ethereum",
@@ -82,6 +89,20 @@
     "quote": "usd",
     "settlement": "usd",
     "url": "https://www.bitstamp.net/trade/linkusd-perp/"
+  },
+  "LIT/USD-PERP": {
+    "exchange": "perp",
+    "base": "lighter",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.bitstamp.net/trade/litusd-perp/"
+  },
+  "NEAR/USD-PERP": {
+    "exchange": "perp",
+    "base": "near",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.bitstamp.net/trade/nearusd-perp/"
   },
   "PAXG/USD-PERP": {
     "exchange": "perp",
@@ -138,5 +159,12 @@
     "quote": "usd",
     "settlement": "usd",
     "url": "https://www.bitstamp.net/trade/xrpusd-perp/"
+  },
+  "ZEC/USD-PERP": {
+    "exchange": "perp",
+    "base": "zcash",
+    "quote": "usd",
+    "settlement": "usd",
+    "url": "https://www.bitstamp.net/trade/zecusd-perp/"
   }
 }
