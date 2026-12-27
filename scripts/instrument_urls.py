@@ -236,6 +236,16 @@ def gtrade_url(id: str, instrument: Instrument, symbols: Symbols) -> str:
   return f'https://gains.trade/trading#{base.split("_")[0]}-{quote}'
 
 
+def gmx_url(id: str, instrument: Instrument, symbols: Symbols) -> str | None:
+  """`arbitrum-usdc:SOL/USD [BTC-USDC]` trades at `?market=SOL&pool=BTC-USDC`. The app knows
+  `kPEPE` as `PEPE`, and opens BTC/USD for a name it doesn't know. None for the ids that
+  name no pool (`SOL/USD`)."""
+  if '[' not in id:
+    return None
+  base, pool = id.split(':', 1)[1].removesuffix(']').split('/USD [')
+  return f'https://app.gmx.io/trade/long?market={base.removeprefix("k")}&pool={pool}&chainId=42161'
+
+
 def pionex_perpetual_url(id: str, instrument: Instrument, symbols: Symbols) -> str:
   """`BTC_USDT_PERP` trades at `/futures/BTC.PERP_USDT/Manual`."""
   base, quote, _ = id.split('_')
@@ -289,6 +299,7 @@ SPOT_RULES: dict[str, Rule] = {
   'mexc': lambda id, inst, sym: 'https://www.mexc.com/exchange/{}_{}'.format(*sym.split('mexc', id, inst)),
   'nado': nado_spot_url,
   'okx': lambda id, inst, sym: f'https://www.okx.com/trade-spot/{id.lower()}',
+  'ondo-perps': lambda id, inst, sym: f'https://app.ondoperps.xyz/trade/spot/{id}',
   'pionex': lambda id, inst, sym: f'https://www.pionex.com/en/trade/{id}/Bot',
   'phemex': lambda id, inst, sym: f'https://phemex.com/spot/trade/{id.removeprefix("s")}',
   'whitebit': lambda id, inst, sym: f'https://whitebit.com/trade/{id}',
@@ -299,6 +310,12 @@ SPOT_RULES: dict[str, Rule] = {
   'weex': lambda id, inst, sym: 'https://www.weex.com/spot/{}-{}'.format(*sym.split('weex', id, inst)),
   'xt': lambda id, inst, sym: f'https://www.xt.com/en/trade/{id}',
 }
+
+def variational_url(id: str, instrument: Instrument, symbols: Symbols) -> str:
+  """Variational's page for a perpetual (`BTC-PERP`) or a swap (`XAU-SWAP`)."""
+  symbol, kind = id.rsplit('-', 1)
+  return f'https://omni.variational.io/{"swap" if kind == "SWAP" else "perpetual"}/{symbol}'
+
 
 PERPETUAL_RULES: dict[str, Rule] = {
   'aevo': lambda id, inst, sym: 'https://app.aevo.xyz/perpetual/' + id.removesuffix('-PERP').lower(),
@@ -316,6 +333,7 @@ PERPETUAL_RULES: dict[str, Rule] = {
   'derive': lambda id, inst, sym: f'https://app.derive.xyz/trade/perps?symbol={id}',
   'evedex': lambda id, inst, sym: f'https://exchange.evedex.com/en/trade/{id}',
   'helix': lambda id, inst, sym: 'https://helixapp.com/futures/' + id.lower().replace('/', '-').replace(' ', '-'),
+  'ondo-perps': lambda id, inst, sym: f'https://app.ondoperps.xyz/trade/perps/{id}',
   'ostium': ostium_url,
   'pacifica': lambda id, inst, sym: f'https://app.pacifica.fi/trade/{id}',
   'phoenix': lambda id, inst, sym: f'https://www.phoenix.trade/{id}',
@@ -330,6 +348,7 @@ PERPETUAL_RULES: dict[str, Rule] = {
   'edgex': lambda id, inst, sym: f'https://pro.edgex.exchange/en-US/perpetuals/{id}',
   'extended': lambda id, inst, sym: f'https://app.extended.exchange/trade/{id}',
   'gate': lambda id, inst, sym: f'https://www.gate.com/futures/USDT/{id}',
+  'gmx': gmx_url,
   'gtrade': gtrade_url,
   'grvt': lambda id, inst, sym: 'https://grvt.io/exchange/perpetual/' + id.removesuffix('_Perp').replace('_', '-'),
   'htx': lambda id, inst, sym: f'https://www.htx.com/en-us/futures/linear_swap/exchange#contract_code={id}&contract_type=swap',
@@ -342,7 +361,7 @@ PERPETUAL_RULES: dict[str, Rule] = {
   'nado': lambda id, inst, sym: 'https://app.nado.xyz/perpetuals?market=' + id.removesuffix('-PERP'),
   'okx': okx_perpetual_url,
   'paradex': lambda id, inst, sym: f'https://app.paradex.trade/trade/{id}',
-  'variational': lambda id, inst, sym: 'https://omni.variational.io/perpetual/' + id.removesuffix('-PERP'),
+  'variational': variational_url,
   'phemex': lambda id, inst, sym: f'https://phemex.com/futures/trade/{id}',
   'risex': risex_perpetual_url,
   'whitebit': lambda id, inst, sym: f'https://whitebit.com/trade/{id}',

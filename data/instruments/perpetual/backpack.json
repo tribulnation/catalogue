@@ -4,7 +4,7 @@
     "base": "zero-gravity",
     "quote": "usd-coin",
     "settlement": "usd-coin",
-    "url": "https://backpack.exchange/trade/0G_USD_PERP"
+    "delisted": true
   },
   "2Z_USDC_PERP": {
     "exchange": "perp",
@@ -55,6 +55,13 @@
     "settlement": "usd-coin",
     "url": "https://backpack.exchange/trade/AMZN.US_USD_PERP"
   },
+  "ANT.US_USDC_PERP": {
+    "exchange": "perp",
+    "base": "anthropic",
+    "quote": "usd-coin",
+    "settlement": "usd-coin",
+    "url": "https://backpack.exchange/trade/ANT.US_USD_PERP"
+  },
   "APT_USDC_PERP": {
     "exchange": "perp",
     "base": "aptos",
@@ -102,7 +109,7 @@
     "base": "billions-network",
     "quote": "usd-coin",
     "settlement": "usd-coin",
-    "url": "https://backpack.exchange/trade/BILL_USD_PERP"
+    "delisted": true
   },
   "BNB_USDC_PERP": {
     "exchange": "perp",
@@ -202,6 +209,13 @@
     "settlement": "usd-coin",
     "url": "https://backpack.exchange/trade/GOOGL.US_USD_PERP"
   },
+  "GRAM_USDC_PERP": {
+    "exchange": "perp",
+    "base": "toncoin",
+    "quote": "usd-coin",
+    "settlement": "usd-coin",
+    "url": "https://backpack.exchange/trade/GRAM_USD_PERP"
+  },
   "HBAR_USDC_PERP": {
     "exchange": "perp",
     "base": "hedera",
@@ -270,7 +284,7 @@
     "base": "linea",
     "quote": "usd-coin",
     "settlement": "usd-coin",
-    "url": "https://backpack.exchange/trade/LINEA_USD_PERP"
+    "delisted": true
   },
   "LINK_USDC_PERP": {
     "exchange": "perp",
@@ -480,7 +494,7 @@
     "base": "sonic",
     "quote": "usd-coin",
     "settlement": "usd-coin",
-    "url": "https://backpack.exchange/trade/S_USD_PERP"
+    "delisted": true
   },
   "TAO_USDC_PERP": {
     "exchange": "perp",

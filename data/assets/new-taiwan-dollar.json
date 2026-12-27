@@ -1,0 +1,17 @@
+{
+  "id": "new-taiwan-dollar",
+  "display_name": "New Taiwan Dollar",
+  "symbol": "TWD",
+  "category": "fiat",
+  "about": {
+    "en": "The New Taiwan dollar is the official currency of Taiwan. In trading contexts, TWD is used as a fiat reference asset for prices, balances and index points in Taiwan dollars."
+  },
+  "urls": {
+    "Website": "https://www.cbc.gov.tw/en/mp-2.html"
+  },
+  "external": {
+    "coingecko": "currency:twd",
+    "yahoo": "TWDUSD=X",
+    "iso4217": "TWD"
+  }
+}

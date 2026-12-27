@@ -1,0 +1,20 @@
+{
+  "id": "roundhill-memory-etf-ondo-tokenized-etf",
+  "display_name": "Roundhill Memory ETF (Ondo Tokenized)",
+  "symbol": "DRAMon",
+  "category": "rwa",
+  "about": {
+    "en": "DRAMon is the Ondo tokenized version of the Roundhill Memory ETF (DRAM), issued by Ondo Global Markets (BVI) Limited through the Ondo Stocks platform and offered to eligible non-US investors. It is fully backed by the underlying shares and is a total-return tracker: dividends are reinvested net of withholding tax, so one token can come to represent more than one share and its price can drift above the underlying's. It is an ERC-20 on Ethereum at 0xdb5a8f5b4c17f2ee2e7192a150687e48eb3c415d, with deployments on BNB Chain and Solana. Holders have a claim on the issuer, not registered ownership or shareholder rights."
+  },
+  "tags": [
+    "ETF"
+  ],
+  "urls": {
+    "Website": "https://app.ondo.finance/assets/dramon",
+    "Documentation": "https://docs.ondo.finance/ondo-stocks/overview"
+  },
+  "external": {
+    "coingecko": "roundhill-memory-etf-ondo-tokenized",
+    "coinmarketcap": "40421"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "vix-futures",
+  "display_name": "Cboe VIX Futures",
+  "symbol": "VX",
+  "tags": [
+    "Index"
+  ],
+  "about": {
+    "en": "VIX futures are the Cboe Futures Exchange contracts on the Cboe Volatility Index (VIX), quoted in volatility points; VX is their code. This record is the price of the nearest contracts, the reference of venues that list a rolling volatility market. It is not the spot VIX, which cannot be held and often differs from its futures by several points."
+  },
+  "urls": {
+    "Website": "https://www.cboe.com/tradable_products/vix/vix_futures/"
+  },
+  "external": {
+    "yahoo": "^VFTW1"
+  }
+}

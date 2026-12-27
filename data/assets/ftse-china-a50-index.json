@@ -1,0 +1,18 @@
+{
+  "id": "ftse-china-a50-index",
+  "display_name": "FTSE China A50 Index",
+  "symbol": "XIN9",
+  "tags": [
+    "Index"
+  ],
+  "about": {
+    "en": "The FTSE China A50 Index is a market-capitalization-weighted index of the 50 largest A-share companies listed in Shanghai and Shenzhen, published by FTSE Russell in Chinese yuan index points. Venues list derivatives on it under tickers such as CNA50, often paying a fixed amount of another currency per point, as the SGX futures do. It is an index reference, not a token, fund share or redeemable basket."
+  },
+  "urls": {
+    "Website": "https://www.lseg.com/en/ftse-russell/indices/china",
+    "SGX futures": "https://www.sgx.com/derivatives/products/chinaa50"
+  },
+  "external": {
+    "yahoo": "XIN9.FGI"
+  }
+}

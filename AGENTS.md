@@ -289,6 +289,28 @@ trades; a new entry also needs its close-only block per chain in that script's
 request (branch `gtrade-refresh`) when the instruments change, and the close-only
 check, which fails the run when it disagrees.
 
+### GMX
+
+`data/instruments/perpetual/gmx.json` holds two sets:
+
+- `arbitrum-usdc:SOL/USD [SOL-USDC]`: one instrument per pool, as the SDK names it, for the
+  perpetuals on Arbitrum whose short token is native USDC. `scripts/gmx.py` generates them
+  from GMX's API (`https://arbitrum.gmxapi.io/v1/markets`), recorded in
+  `scripts/gmx_fixture.json`; do not edit them by hand. `lib/tests/test_gmx.py` fails when
+  the file differs from what the fixture gives.
+- `SOL/USD`, with exchange `perp`: one per index, whatever the pool. The script leaves them alone.
+
+```sh
+# re-record the API and rebuild the file
+PYTHONPATH=lib/src .venv/bin/python scripts/gmx.py --refresh
+```
+
+A new index token fails the run until its address is in `ASSETS` in the script; identify it
+by GMX's name for it (`/v1/tokens`) and its price, never by ticker alone.
+`data/asset_translations/gmx.json` only has the assets the SDK names (`USDC`, `WETH`): GMX's
+token list also has a `BTC`, which is wrapped Bitcoin. The `k` names are priced per 1 token,
+so they take no `multiplier`. A market is never removed, only marked `delisted`.
+
 ### Hyperliquid
 
 Perpetual instrument IDs use Hyperliquid's `coin` name from the `meta` response. Enumerate perpetual markets with:

@@ -381,3 +381,9 @@ USD-or-USDC reading keeps the existing `usd-coin`.
   398 crypto marks read a median −19.9 bps against Binance USDT-M indexes and
   −5.9 bps against Kraken USD spot; mark premiums make individual markets
   unreadable.
+  Its swaps (`XAU-SWAP`) are quoted in `usd` instead: [its docs](https://docs.variational.io/omni/trading/swaps)
+  name a US dollar reference for each but `GBPUSD-SWAP`, which they do not list and which
+  marks at the GBP/USD spot rate. Two swaps pay USDC per index point of
+  another currency (`quanto`): `CNA50-SWAP` in yuan and `TWI-SWAP` in Taiwan dollars. On
+  2026-12-27 TWI marked 3,188.5, against 3,200.6 for the index in Taiwan dollars and
+  2,986.8 for the one in US dollars.

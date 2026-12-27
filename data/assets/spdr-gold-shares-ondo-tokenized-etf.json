@@ -1,0 +1,21 @@
+{
+  "id": "spdr-gold-shares-ondo-tokenized-etf",
+  "display_name": "SPDR Gold Shares (Ondo Tokenized)",
+  "symbol": "GLDon",
+  "category": "rwa",
+  "about": {
+    "en": "GLDon is the Ondo tokenized version of SPDR Gold Shares (GLD), a fund that holds physical gold, issued by Ondo Global Markets (BVI) Limited through the Ondo Stocks platform and offered to eligible non-US investors. It is fully backed by the underlying shares and is a total-return tracker: dividends are reinvested net of withholding tax, so one token can come to represent more than one share and its price can drift above the underlying's. It is an ERC-20 on Ethereum at 0x423d42e505e64f99b6e277eb7ed324cc5606f139, with deployments on BNB Chain, Solana and HyperEVM. Holders have a claim on the issuer, not registered ownership or shareholder rights."
+  },
+  "tags": [
+    "ETF",
+    "Commodity"
+  ],
+  "urls": {
+    "Website": "https://app.ondo.finance/assets/gldon",
+    "Documentation": "https://docs.ondo.finance/ondo-stocks/overview"
+  },
+  "external": {
+    "coingecko": "spdr-gold-shares-ondo-tokenized",
+    "coinmarketcap": "39276"
+  }
+}
