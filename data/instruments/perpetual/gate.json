@@ -25,7 +25,7 @@
     "base": "4stock",
     "quote": "tether",
     "settlement": "tether",
-    "url": "https://www.gate.com/futures/USDT/4STOCK_USDT"
+    "delisted": true
   },
   "4_USDT": {
     "exchange": "perp",
@@ -54,6 +54,13 @@
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.gate.com/futures/USDT/AAPL_USDT"
+  },
+  "AAPU_USDT": {
+    "exchange": "perp",
+    "base": "direxion-daily-aapl-bull-2x",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/AAPU_USDT"
   },
   "AAVE_USDT": {
     "exchange": "perp",
@@ -109,7 +116,7 @@
     "base": "acurast",
     "quote": "tether",
     "settlement": "tether",
-    "url": "https://www.gate.com/futures/USDT/ACU_USDT"
+    "delisted": true
   },
   "ADA_USDT": {
     "exchange": "perp",
@@ -131,6 +138,13 @@
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.gate.com/futures/USDT/ADI_USDT"
+  },
+  "ADSK_USDT": {
+    "exchange": "perp",
+    "base": "autodesk",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/ADSK_USDT"
   },
   "AEON_USDT": {
     "exchange": "perp",
@@ -158,14 +172,14 @@
     "base": "agency",
     "quote": "tether",
     "settlement": "tether",
-    "url": "https://www.gate.com/futures/USDT/AGENCY_USDT"
+    "delisted": true
   },
   "AGLD_USDT": {
     "exchange": "perp",
     "base": "adventure-gold",
     "quote": "tether",
     "settlement": "tether",
-    "url": "https://www.gate.com/futures/USDT/AGLD_USDT"
+    "delisted": true
   },
   "AGPU_USDT": {
     "exchange": "perp",
@@ -187,6 +201,13 @@
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.gate.com/futures/USDT/AIA_USDT"
+  },
+  "AIGENSYN_USDT": {
+    "exchange": "perp",
+    "base": "gensyn",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/AIGENSYN_USDT"
   },
   "AIN_USDT": {
     "exchange": "perp",
@@ -222,6 +243,13 @@
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.gate.com/futures/USDT/AKAM_USDT"
+  },
+  "AKESO_USDT": {
+    "exchange": "perp",
+    "base": "akeso",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/AKESO_USDT"
   },
   "AKE_USDT": {
     "exchange": "perp",
@@ -293,6 +321,13 @@
     "settlement": "tether",
     "url": "https://www.gate.com/futures/USDT/AMAT_USDT"
   },
+  "AMDL_USDT": {
+    "exchange": "perp",
+    "base": "graniteshares-2x-long-amd-daily-etf",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/AMDL_USDT"
+  },
   "AMD_USDT": {
     "exchange": "perp",
     "base": "advanced-micro-devices",
@@ -307,6 +342,13 @@
     "settlement": "tether",
     "url": "https://www.gate.com/futures/USDT/AMGN_USDT"
   },
+  "AMKR_USDT": {
+    "exchange": "perp",
+    "base": "amkor-technology",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/AMKR_USDT"
+  },
   "AMZN_USDT": {
     "exchange": "perp",
     "base": "amazon",
@@ -320,6 +362,13 @@
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.gate.com/futures/USDT/AMZU_USDT"
+  },
+  "ANDD_USDT": {
+    "exchange": "perp",
+    "base": "leverage-shares-2x-short-anthropic-daily-etf",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/ANDD_USDT"
   },
   "ANET_USDT": {
     "exchange": "perp",
@@ -347,7 +396,35 @@
     "base": "the-black-bull",
     "quote": "tether",
     "settlement": "tether",
-    "url": "https://www.gate.com/futures/USDT/ANSEM_USDT"
+    "delisted": true
+  },
+  "ANTA_USDT": {
+    "exchange": "perp",
+    "base": "anta-sports",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/ANTA_USDT"
+  },
+  "ANT_USDT": {
+    "exchange": "perp",
+    "base": "anthropic",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/ANT_USDT"
+  },
+  "ANUU_USDT": {
+    "exchange": "perp",
+    "base": "leverage-shares-2x-long-anthropic-daily-etf",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/ANUU_USDT"
+  },
+  "APD_USDT": {
+    "exchange": "perp",
+    "base": "air-products-and-chemicals",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/APD_USDT"
   },
   "APE_USDT": {
     "exchange": "perp",
@@ -355,6 +432,13 @@
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.gate.com/futures/USDT/APE_USDT"
+  },
+  "APH_USDT": {
+    "exchange": "perp",
+    "base": "amphenol",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/APH_USDT"
   },
   "API3_USDT": {
     "exchange": "perp",
@@ -410,7 +494,7 @@
     "base": "argus",
     "quote": "tether",
     "settlement": "tether",
-    "url": "https://www.gate.com/futures/USDT/ARGUS_USDT"
+    "delisted": true
   },
   "ARIA_USDT": {
     "exchange": "perp",
@@ -496,6 +580,13 @@
     "settlement": "tether",
     "url": "https://www.gate.com/futures/USDT/ASTS_USDT"
   },
+  "ASX_USDT": {
+    "exchange": "perp",
+    "base": "ase-technology-holding-adr",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/ASX_USDT"
+  },
   "ATH_USDT": {
     "exchange": "perp",
     "base": "aethir",
@@ -572,6 +663,13 @@
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.gate.com/futures/USDT/AXIS_USDT"
+  },
+  "AXP_USDT": {
+    "exchange": "perp",
+    "base": "american-express",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/AXP_USDT"
   },
   "AXS_USDT": {
     "exchange": "perp",
@@ -676,7 +774,7 @@
     "base": "basecat",
     "quote": "tether",
     "settlement": "tether",
-    "url": "https://www.gate.com/futures/USDT/BASECAT_USDT"
+    "delisted": true
   },
   "BASED_USDT": {
     "exchange": "perp",
@@ -690,14 +788,14 @@
     "base": "bas",
     "quote": "tether",
     "settlement": "tether",
-    "url": "https://www.gate.com/futures/USDT/BAS_USDT"
+    "delisted": true
   },
   "BATON_USDT": {
     "exchange": "perp",
     "base": "baton",
     "quote": "tether",
     "settlement": "tether",
-    "url": "https://www.gate.com/futures/USDT/BATON_USDT"
+    "delisted": true
   },
   "BAT_USDT": {
     "exchange": "perp",
@@ -727,6 +825,13 @@
     "settlement": "tether",
     "url": "https://www.gate.com/futures/USDT/BCH_USDT"
   },
+  "BEAMX_USDT": {
+    "exchange": "perp",
+    "base": "onbeam",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/BEAMX_USDT"
+  },
   "BEAT_USDT": {
     "exchange": "perp",
     "base": "audiera",
@@ -746,7 +851,7 @@
     "base": "ben",
     "quote": "tether",
     "settlement": "tether",
-    "url": "https://www.gate.com/futures/USDT/BEN_USDT"
+    "delisted": true
   },
   "BERA_USDT": {
     "exchange": "perp",
@@ -762,6 +867,13 @@
     "settlement": "tether",
     "url": "https://www.gate.com/futures/USDT/BE_USDT"
   },
+  "BHP_USDT": {
+    "exchange": "perp",
+    "base": "bhp-group-adr",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/BHP_USDT"
+  },
   "BICO_USDT": {
     "exchange": "perp",
     "base": "biconomy",
@@ -769,12 +881,33 @@
     "settlement": "tether",
     "url": "https://www.gate.com/futures/USDT/BICO_USDT"
   },
+  "BIDU_USDT": {
+    "exchange": "perp",
+    "base": "baidu-adr",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/BIDU_USDT"
+  },
   "BIGTIME_USDT": {
     "exchange": "perp",
     "base": "big-time",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.gate.com/futures/USDT/BIGTIME_USDT"
+  },
+  "BIIB_USDT": {
+    "exchange": "perp",
+    "base": "biogen",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/BIIB_USDT"
+  },
+  "BILI_USDT": {
+    "exchange": "perp",
+    "base": "bilibili-adr",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/BILI_USDT"
   },
   "BILL_USDT": {
     "exchange": "perp",
@@ -872,7 +1005,7 @@
     "base": "bancor",
     "quote": "tether",
     "settlement": "tether",
-    "url": "https://www.gate.com/futures/USDT/BNT_USDT"
+    "delisted": true
   },
   "BOME_USDT": {
     "exchange": "perp",
@@ -886,7 +1019,7 @@
     "base": "boner-coin",
     "quote": "tether",
     "settlement": "tether",
-    "url": "https://www.gate.com/futures/USDT/BONER_USDT"
+    "delisted": true
   },
   "BONK_USDT": {
     "exchange": "perp",
@@ -894,6 +1027,13 @@
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.gate.com/futures/USDT/BONK_USDT"
+  },
+  "BOTZ_USDT": {
+    "exchange": "perp",
+    "base": "global-x-robotics-artificial-intelligence-etf",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/BOTZ_USDT"
   },
   "BOT_USDT": {
     "exchange": "perp",
@@ -928,7 +1068,21 @@
     "base": "brew",
     "quote": "tether",
     "settlement": "tether",
-    "url": "https://www.gate.com/futures/USDT/BREW_USDT"
+    "delisted": true
+  },
+  "BRKB_USDT": {
+    "exchange": "perp",
+    "base": "berkshire-hathaway-class-b",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/BRKB_USDT"
+  },
+  "BROCCOLIF3B_USDT": {
+    "exchange": "perp",
+    "base": "broccoli-f3b",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/BROCCOLIF3B_USDT"
   },
   "BROCCOLI_USDT": {
     "exchange": "perp",
@@ -993,6 +1147,13 @@
     "settlement": "tether",
     "url": "https://www.gate.com/futures/USDT/BTW_USDT"
   },
+  "BUD_USDT": {
+    "exchange": "perp",
+    "base": "anheuser-busch-inbev-adr",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/BUD_USDT"
+  },
   "BULLA_USDT": {
     "exchange": "perp",
     "base": "bulla",
@@ -1007,12 +1168,26 @@
     "settlement": "tether",
     "url": "https://www.gate.com/futures/USDT/BWET_USDT"
   },
+  "BWXT_USDT": {
+    "exchange": "perp",
+    "base": "bwx-technologies",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/BWXT_USDT"
+  },
   "BX_USDT": {
     "exchange": "perp",
     "base": "blackstone",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.gate.com/futures/USDT/BX_USDT"
+  },
+  "BYD_USDT": {
+    "exchange": "perp",
+    "base": "byd",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/BYD_USDT"
   },
   "BZ_USDT": {
     "exchange": "perp",
@@ -1042,6 +1217,13 @@
     "settlement": "tether",
     "url": "https://www.gate.com/futures/USDT/CAKE_USDT"
   },
+  "CAMBRICON_USDT": {
+    "exchange": "perp",
+    "base": "cambricon",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/CAMBRICON_USDT"
+  },
   "CAP_USDT": {
     "exchange": "perp",
     "base": "cap",
@@ -1054,7 +1236,7 @@
     "base": "collector-crypt",
     "quote": "tether",
     "settlement": "tether",
-    "url": "https://www.gate.com/futures/USDT/CARDS_USDT"
+    "delisted": true
   },
   "CARV_USDT": {
     "exchange": "perp",
@@ -1075,7 +1257,7 @@
     "base": "catecoin-cate-meme",
     "quote": "tether",
     "settlement": "tether",
-    "url": "https://www.gate.com/futures/USDT/CATE_USDT"
+    "delisted": true
   },
   "CATI_USDT": {
     "exchange": "perp",
@@ -1097,6 +1279,20 @@
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.gate.com/futures/USDT/CBRS_USDT"
+  },
+  "CCJ_USDT": {
+    "exchange": "perp",
+    "base": "cameco",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/CCJ_USDT"
+  },
+  "CCL_USDT": {
+    "exchange": "perp",
+    "base": "carnival",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/CCL_USDT"
   },
   "CC_USDT": {
     "exchange": "perp",
@@ -1187,7 +1383,7 @@
     "base": "chromaway",
     "quote": "tether",
     "settlement": "tether",
-    "url": "https://www.gate.com/futures/USDT/CHR_USDT"
+    "delisted": true
   },
   "CHZ_USDT": {
     "exchange": "perp",
@@ -1229,7 +1425,7 @@
     "base": "claudia",
     "quote": "tether",
     "settlement": "tether",
-    "url": "https://www.gate.com/futures/USDT/CLAUDIA_USDT"
+    "delisted": true
   },
   "CLO_USDT": {
     "exchange": "perp",
@@ -1245,12 +1441,26 @@
     "settlement": "tether",
     "url": "https://www.gate.com/futures/USDT/CLSK_USDT"
   },
+  "CLS_USDT": {
+    "exchange": "perp",
+    "base": "celestica",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/CLS_USDT"
+  },
   "CL_USDT": {
     "exchange": "perp",
     "base": "west-texas-intermediate",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.gate.com/futures/USDT/CL_USDT"
+  },
+  "CMCSA_USDT": {
+    "exchange": "perp",
+    "base": "comcast",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/CMCSA_USDT"
   },
   "CNPY_USDT": {
     "exchange": "perp",
@@ -1265,6 +1475,13 @@
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.gate.com/futures/USDT/COAI_USDT"
+  },
+  "COF_USDT": {
+    "exchange": "perp",
+    "base": "capital-one",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/COF_USDT"
   },
   "COHR_USDT": {
     "exchange": "perp",
@@ -1308,12 +1525,19 @@
     "settlement": "tether",
     "url": "https://www.gate.com/futures/USDT/COOKIE_USDT"
   },
+  "COP_USDT": {
+    "exchange": "perp",
+    "base": "conocophillips",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/COP_USDT"
+  },
   "CORE_USDT": {
     "exchange": "perp",
     "base": "core",
     "quote": "tether",
     "settlement": "tether",
-    "url": "https://www.gate.com/futures/USDT/CORE_USDT"
+    "delisted": true
   },
   "CORZ_USDT": {
     "exchange": "perp",
@@ -1342,6 +1566,13 @@
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.gate.com/futures/USDT/COW_USDT"
+  },
+  "CPNG_USDT": {
+    "exchange": "perp",
+    "base": "coupang",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/CPNG_USDT"
   },
   "CP_USDT": {
     "exchange": "perp",
@@ -1413,12 +1644,33 @@
     "settlement": "tether",
     "url": "https://www.gate.com/futures/USDT/CSCO_USDT"
   },
+  "CSOPSAMSUNG2L_USDT": {
+    "exchange": "perp",
+    "base": "csop-samsung-electronics-daily-2x",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/CSOPSAMSUNG2L_USDT"
+  },
+  "CSOPSKHYNIX2L_USDT": {
+    "exchange": "perp",
+    "base": "csop-sk-hynix-daily-2x",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/CSOPSKHYNIX2L_USDT"
+  },
+  "CSX_USDT": {
+    "exchange": "perp",
+    "base": "csx",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/CSX_USDT"
+  },
   "CTK_USDT": {
     "exchange": "perp",
     "base": "shentu",
     "quote": "tether",
     "settlement": "tether",
-    "url": "https://www.gate.com/futures/USDT/CTK_USDT"
+    "delisted": true
   },
   "CTR_USDT": {
     "exchange": "perp",
@@ -1469,6 +1721,13 @@
     "settlement": "tether",
     "url": "https://www.gate.com/futures/USDT/CVX_USDT"
   },
+  "CXMT_USDT": {
+    "exchange": "perp",
+    "base": "cxmt",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/CXMT_USDT"
+  },
   "CYBER_USDT": {
     "exchange": "perp",
     "base": "cyberconnect",
@@ -1497,12 +1756,26 @@
     "settlement": "tether",
     "url": "https://www.gate.com/futures/USDT/C_USDT"
   },
+  "DAMD_USDT": {
+    "exchange": "perp",
+    "base": "defiance-daily-target-2x-short-amd-etf",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/DAMD_USDT"
+  },
   "DASH_USDT": {
     "exchange": "perp",
     "base": "dash",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.gate.com/futures/USDT/DASH_USDT"
+  },
+  "DATA_USDT": {
+    "exchange": "perp",
+    "base": "story",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/DATA_USDT"
   },
   "DDOG_USDT": {
     "exchange": "perp",
@@ -1530,7 +1803,7 @@
     "base": "delta",
     "quote": "tether",
     "settlement": "tether",
-    "url": "https://www.gate.com/futures/USDT/DELTA_USDT"
+    "delisted": true
   },
   "DEXE_USDT": {
     "exchange": "perp",
@@ -1670,7 +1943,7 @@
     "base": "effective-accelerationism",
     "quote": "tether",
     "settlement": "tether",
-    "url": "https://www.gate.com/futures/USDT/EACC_USDT"
+    "delisted": true
   },
   "EBAY_USDT": {
     "exchange": "perp",
@@ -1691,7 +1964,7 @@
     "base": "definitive",
     "quote": "tether",
     "settlement": "tether",
-    "url": "https://www.gate.com/futures/USDT/EDGE_USDT"
+    "delisted": true
   },
   "EDU_USDT": {
     "exchange": "perp",
@@ -1768,7 +2041,7 @@
     "base": "epic-chain",
     "quote": "tether",
     "settlement": "tether",
-    "url": "https://www.gate.com/futures/USDT/EPIC_USDT"
+    "delisted": true
   },
   "EQT_USDT": {
     "exchange": "perp",
@@ -1868,6 +2141,13 @@
     "settlement": "tether",
     "url": "https://www.gate.com/futures/USDT/EWY_USDT"
   },
+  "EWZS_USDT": {
+    "exchange": "perp",
+    "base": "ishares-msci-brazil-small-cap-etf",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/EWZS_USDT"
+  },
   "EWZ_USDT": {
     "exchange": "perp",
     "base": "ishares-msci-brazil-etf",
@@ -1882,12 +2162,26 @@
     "settlement": "tether",
     "url": "https://www.gate.com/futures/USDT/FARTCOIN_USDT"
   },
+  "FASTRETAILING_USDT": {
+    "exchange": "perp",
+    "base": "fast-retailing",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/FASTRETAILING_USDT"
+  },
   "FATCOIN_USDT": {
     "exchange": "perp",
     "base": "fatcoin-robinhood",
     "quote": "tether",
     "settlement": "tether",
-    "url": "https://www.gate.com/futures/USDT/FATCOIN_USDT"
+    "delisted": true
+  },
+  "FCX_USDT": {
+    "exchange": "perp",
+    "base": "freeport-mcmoran",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/FCX_USDT"
   },
   "FET_USDT": {
     "exchange": "perp",
@@ -1971,7 +2265,7 @@
     "base": "flork-meme",
     "quote": "tether",
     "settlement": "tether",
-    "url": "https://www.gate.com/futures/USDT/FLORK_USDT"
+    "delisted": true
   },
   "FLOW_USDT": {
     "exchange": "perp",
@@ -2006,7 +2300,7 @@
     "base": "flybrain",
     "quote": "tether",
     "settlement": "tether",
-    "url": "https://www.gate.com/futures/USDT/FLYBRAIN_USDT"
+    "delisted": true
   },
   "FOGO_USDT": {
     "exchange": "perp",
@@ -2027,7 +2321,7 @@
     "base": "apeonfone",
     "quote": "tether",
     "settlement": "tether",
-    "url": "https://www.gate.com/futures/USDT/FONE_USDT"
+    "delisted": true
   },
   "FORM_USDT": {
     "exchange": "perp",
@@ -2035,6 +2329,13 @@
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.gate.com/futures/USDT/FORM_USDT"
+  },
+  "FOXA_USDT": {
+    "exchange": "perp",
+    "base": "fox-corporation",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/FOXA_USDT"
   },
   "FRAX_USDT": {
     "exchange": "perp",
@@ -2048,7 +2349,28 @@
     "base": "frong",
     "quote": "tether",
     "settlement": "tether",
-    "url": "https://www.gate.com/futures/USDT/FRONG_USDT"
+    "delisted": true
+  },
+  "FSLR_USDT": {
+    "exchange": "perp",
+    "base": "first-solar",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/FSLR_USDT"
+  },
+  "FTNT_USDT": {
+    "exchange": "perp",
+    "base": "fortinet",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/FTNT_USDT"
+  },
+  "FUTUON_USDT": {
+    "exchange": "perp",
+    "base": "futu-holdings-adr",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/FUTUON_USDT"
   },
   "F_USDT": {
     "exchange": "perp",
@@ -2062,7 +2384,7 @@
     "base": "gaib",
     "quote": "tether",
     "settlement": "tether",
-    "url": "https://www.gate.com/futures/USDT/GAIB_USDT"
+    "delisted": true
   },
   "GALA_USDT": {
     "exchange": "perp",
@@ -2092,12 +2414,26 @@
     "settlement": "tether",
     "url": "https://www.gate.com/futures/USDT/GDX_USDT"
   },
+  "GD_USDT": {
+    "exchange": "perp",
+    "base": "general-dynamics",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/GD_USDT"
+  },
   "GENIUS_USDT": {
     "exchange": "perp",
     "base": "genius-terminal",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.gate.com/futures/USDT/GENIUS_USDT"
+  },
+  "GER40_USDT": {
+    "exchange": "perp",
+    "base": "dax-index",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/GER40_USDT"
   },
   "GEV_USDT": {
     "exchange": "perp",
@@ -2119,6 +2455,20 @@
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.gate.com/futures/USDT/GFS_USDT"
+  },
+  "GGLL_USDT": {
+    "exchange": "perp",
+    "base": "direxion-daily-googl-bull-2x",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/GGLL_USDT"
+  },
+  "GIGADEV_USDT": {
+    "exchange": "perp",
+    "base": "gigadevice-semiconductor",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/GIGADEV_USDT"
   },
   "GIGGLE_USDT": {
     "exchange": "perp",
@@ -2218,6 +2568,13 @@
     "settlement": "tether",
     "url": "https://www.gate.com/futures/USDT/GRAL_USDT"
   },
+  "GRAM_USDT": {
+    "exchange": "perp",
+    "base": "toncoin",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/GRAM_USDT"
+  },
   "GRASS_USDT": {
     "exchange": "perp",
     "base": "grass",
@@ -2272,7 +2629,7 @@
     "base": "superfortune",
     "quote": "tether",
     "settlement": "tether",
-    "url": "https://www.gate.com/futures/USDT/GUA_USDT"
+    "delisted": true
   },
   "GUN_USDT": {
     "exchange": "perp",
@@ -2309,6 +2666,13 @@
     "settlement": "tether",
     "url": "https://www.gate.com/futures/USDT/HANA_USDT"
   },
+  "HANMI_USDT": {
+    "exchange": "perp",
+    "base": "hanmi-semiconductor",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/HANMI_USDT"
+  },
   "HBAR_USDT": {
     "exchange": "perp",
     "base": "hedera",
@@ -2328,7 +2692,7 @@
     "base": "heima",
     "quote": "tether",
     "settlement": "tether",
-    "url": "https://www.gate.com/futures/USDT/HEI_USDT"
+    "delisted": true
   },
   "HEMI_USDT": {
     "exchange": "perp",
@@ -2351,6 +2715,13 @@
     "settlement": "tether",
     "url": "https://www.gate.com/futures/USDT/HIVE_USDT"
   },
+  "HLT_USDT": {
+    "exchange": "perp",
+    "base": "hilton-worldwide",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/HLT_USDT"
+  },
   "HMSTR_USDT": {
     "exchange": "perp",
     "base": "hamster-kombat",
@@ -2363,7 +2734,7 @@
     "base": "helium",
     "quote": "tether",
     "settlement": "tether",
-    "url": "https://www.gate.com/futures/USDT/HNT_USDT"
+    "delisted": true
   },
   "HOLO_USDT": {
     "exchange": "perp",
@@ -2391,14 +2762,14 @@
     "base": "hooked",
     "quote": "tether",
     "settlement": "tether",
-    "url": "https://www.gate.com/futures/USDT/HOOKED_USDT"
+    "delisted": true
   },
   "HOOKR_USDT": {
     "exchange": "perp",
     "base": "hookr-fun",
     "quote": "tether",
     "settlement": "tether",
-    "url": "https://www.gate.com/futures/USDT/HOOKR_USDT"
+    "delisted": true
   },
   "HPE_USDT": {
     "exchange": "perp",
@@ -2406,6 +2777,13 @@
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.gate.com/futures/USDT/HPE_USDT"
+  },
+  "HSBC_USDT": {
+    "exchange": "perp",
+    "base": "hsbc-holdings-adr",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/HSBC_USDT"
   },
   "HUMA_USDT": {
     "exchange": "perp",
@@ -2435,12 +2813,26 @@
     "settlement": "tether",
     "url": "https://www.gate.com/futures/USDT/HYPE_USDT"
   },
+  "HYUNDAI_USDT": {
+    "exchange": "perp",
+    "base": "hyundai-motor",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/HYUNDAI_USDT"
+  },
   "H_USDT": {
     "exchange": "perp",
     "base": "humanity",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.gate.com/futures/USDT/H_USDT"
+  },
+  "IBB_USDT": {
+    "exchange": "perp",
+    "base": "ishares-biotechnology-etf",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/IBB_USDT"
   },
   "IBIT_USDT": {
     "exchange": "perp",
@@ -2490,6 +2882,20 @@
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.gate.com/futures/USDT/ID_USDT"
+  },
+  "IEFA_USDT": {
+    "exchange": "perp",
+    "base": "ishares-core-msci-eafe-etf",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/IEFA_USDT"
+  },
+  "ILMN_USDT": {
+    "exchange": "perp",
+    "base": "illumina",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/ILMN_USDT"
   },
   "ILV_USDT": {
     "exchange": "perp",
@@ -2617,6 +3023,13 @@
     "settlement": "tether",
     "url": "https://www.gate.com/futures/USDT/ISRG_USDT"
   },
+  "ITUB_USDT": {
+    "exchange": "perp",
+    "base": "itau-unibanco",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/ITUB_USDT"
+  },
   "IVV_USDT": {
     "exchange": "perp",
     "base": "ishares-core-sp-500-etf",
@@ -2637,6 +3050,13 @@
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.gate.com/futures/USDT/JASMY_USDT"
+  },
+  "JCI_USDT": {
+    "exchange": "perp",
+    "base": "johnson-controls-international",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/JCI_USDT"
   },
   "JCT_USDT": {
     "exchange": "perp",
@@ -2673,6 +3093,13 @@
     "settlement": "tether",
     "url": "https://www.gate.com/futures/USDT/JIO_USDT"
   },
+  "JMKE_USDT": {
+    "exchange": "perp",
+    "base": "jersey-mikes-subs",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/JMKE_USDT"
+  },
   "JNJ_USDT": {
     "exchange": "perp",
     "base": "johnson-and-johnson",
@@ -2693,6 +3120,13 @@
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.gate.com/futures/USDT/JPM_USDT"
+  },
+  "JPN225_USDT": {
+    "exchange": "perp",
+    "base": "nikkei-225-index",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/JPN225_USDT"
   },
   "JST_USDT": {
     "exchange": "perp",
@@ -2750,6 +3184,13 @@
     "settlement": "tether",
     "url": "https://www.gate.com/futures/USDT/KAVA_USDT"
   },
+  "KBLAM_USDT": {
+    "exchange": "perp",
+    "base": "kingboard-laminates",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/KBLAM_USDT"
+  },
   "KERNEL_USDT": {
     "exchange": "perp",
     "base": "kernel",
@@ -2776,7 +3217,14 @@
     "base": "aura-final-boss",
     "quote": "tether",
     "settlement": "tether",
-    "url": "https://www.gate.com/futures/USDT/KIMCHI_USDT"
+    "delisted": true
+  },
+  "KIOXIA_USDT": {
+    "exchange": "perp",
+    "base": "kioxia",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/KIOXIA_USDT"
   },
   "KITE_USDT": {
     "exchange": "perp",
@@ -2792,6 +3240,13 @@
     "settlement": "tether",
     "url": "https://www.gate.com/futures/USDT/KLAC_USDT"
   },
+  "KMB_USDT": {
+    "exchange": "perp",
+    "base": "kimberly-clark",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/KMB_USDT"
+  },
   "KMNO_USDT": {
     "exchange": "perp",
     "base": "kamino",
@@ -2805,6 +3260,13 @@
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.gate.com/futures/USDT/KNC_USDT"
+  },
+  "KODEX200_USDT": {
+    "exchange": "perp",
+    "base": "kodex-200",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/KODEX200_USDT"
   },
   "KOMA_USDT": {
     "exchange": "perp",
@@ -2827,6 +3289,13 @@
     "settlement": "tether",
     "url": "https://www.gate.com/futures/USDT/KO_USDT"
   },
+  "KR200_USDT": {
+    "exchange": "perp",
+    "base": "kospi-200-index",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/KR200_USDT"
+  },
   "KSM_USDT": {
     "exchange": "perp",
     "base": "kusama",
@@ -2840,6 +3309,13 @@
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.gate.com/futures/USDT/KSTR_USDT"
+  },
+  "KUAISHOU_USDT": {
+    "exchange": "perp",
+    "base": "kuaishou",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/KUAISHOU_USDT"
   },
   "KWEB_USDT": {
     "exchange": "perp",
@@ -2860,7 +3336,7 @@
     "base": "hunter-bidens-laptop",
     "quote": "tether",
     "settlement": "tether",
-    "url": "https://www.gate.com/futures/USDT/LAPTOP_USDT"
+    "delisted": true
   },
   "LAYER_USDT": {
     "exchange": "perp",
@@ -2883,12 +3359,26 @@
     "settlement": "tether",
     "url": "https://www.gate.com/futures/USDT/LDO_USDT"
   },
+  "LENOVO_USDT": {
+    "exchange": "perp",
+    "base": "lenovo-group",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/LENOVO_USDT"
+  },
   "LEN_USDT": {
     "exchange": "perp",
     "base": "lennar",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.gate.com/futures/USDT/LEN_USDT"
+  },
+  "LGELECTRONICS_USDT": {
+    "exchange": "perp",
+    "base": "lg-electronics",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/LGELECTRONICS_USDT"
   },
   "LIGHT_USDT": {
     "exchange": "perp",
@@ -2939,6 +3429,13 @@
     "settlement": "tether",
     "url": "https://www.gate.com/futures/USDT/LIT_USDT"
   },
+  "LI_USDT": {
+    "exchange": "perp",
+    "base": "li-auto-adr",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/LI_USDT"
+  },
   "LLY_USDT": {
     "exchange": "perp",
     "base": "eli-lilly",
@@ -2952,6 +3449,13 @@
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.gate.com/futures/USDT/LMT_USDT"
+  },
+  "LNG_USDT": {
+    "exchange": "perp",
+    "base": "cheniere-energy",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/LNG_USDT"
   },
   "LPT_USDT": {
     "exchange": "perp",
@@ -2979,7 +3483,7 @@
     "base": "loopring",
     "quote": "tether",
     "settlement": "tether",
-    "url": "https://www.gate.com/futures/USDT/LRC_USDT"
+    "delisted": true
   },
   "LSK_USDT": {
     "exchange": "perp",
@@ -3035,7 +3539,7 @@
     "base": "everlyn",
     "quote": "tether",
     "settlement": "tether",
-    "url": "https://www.gate.com/futures/USDT/LYN_USDT"
+    "delisted": true
   },
   "MAGIC_USDT": {
     "exchange": "perp",
@@ -3086,6 +3590,13 @@
     "settlement": "tether",
     "url": "https://www.gate.com/futures/USDT/MARSCOIN_USDT"
   },
+  "MAR_USDT": {
+    "exchange": "perp",
+    "base": "marriott-international",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/MAR_USDT"
+  },
   "MASK_USDT": {
     "exchange": "perp",
     "base": "mask-network",
@@ -3107,12 +3618,27 @@
     "settlement": "tether",
     "url": "https://www.gate.com/futures/USDT/MAV_USDT"
   },
+  "MBABYDOGE_USDT": {
+    "exchange": "perp",
+    "base": "baby-doge-coin",
+    "quote": "tether",
+    "settlement": "tether",
+    "multiplier": 1000000,
+    "url": "https://www.gate.com/futures/USDT/MBABYDOGE_USDT"
+  },
   "MCD_USDT": {
     "exchange": "perp",
     "base": "mcdonalds",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.gate.com/futures/USDT/MCD_USDT"
+  },
+  "MCHP_USDT": {
+    "exchange": "perp",
+    "base": "microchip-technology",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/MCHP_USDT"
   },
   "MDB_USDT": {
     "exchange": "perp",
@@ -3134,6 +3660,13 @@
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.gate.com/futures/USDT/MEGA_USDT"
+  },
+  "MEITUAN_USDT": {
+    "exchange": "perp",
+    "base": "meituan",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/MEITUAN_USDT"
   },
   "MELANIA_USDT": {
     "exchange": "perp",
@@ -3177,6 +3710,13 @@
     "settlement": "tether",
     "url": "https://www.gate.com/futures/USDT/METIS_USDT"
   },
+  "METU_USDT": {
+    "exchange": "perp",
+    "base": "direxion-daily-meta-bull-2x",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/METU_USDT"
+  },
   "MET_USDT": {
     "exchange": "perp",
     "base": "meteora",
@@ -3203,7 +3743,7 @@
     "base": "microduck",
     "quote": "tether",
     "settlement": "tether",
-    "url": "https://www.gate.com/futures/USDT/MICRODUCK_USDT"
+    "delisted": true
   },
   "MINA_USDT": {
     "exchange": "perp",
@@ -3211,6 +3751,21 @@
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.gate.com/futures/USDT/MINA_USDT"
+  },
+  "MINIMAXHKD_USDT": {
+    "exchange": "perp",
+    "base": "minimax",
+    "quote": "hong-kong-dollar",
+    "settlement": "tether",
+    "quanto": true,
+    "url": "https://www.gate.com/futures/USDT/MINIMAXHKD_USDT"
+  },
+  "MINIMAX_USDT": {
+    "exchange": "perp",
+    "base": "minimax",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/MINIMAX_USDT"
   },
   "MIRA_USDT": {
     "exchange": "perp",
@@ -3224,7 +3779,7 @@
     "base": "mitosis",
     "quote": "tether",
     "settlement": "tether",
-    "url": "https://www.gate.com/futures/USDT/MITO_USDT"
+    "delisted": true
   },
   "MMT_USDT": {
     "exchange": "perp",
@@ -3280,7 +3835,7 @@
     "base": "memory-cow-moo",
     "quote": "tether",
     "settlement": "tether",
-    "url": "https://www.gate.com/futures/USDT/MOO_USDT"
+    "delisted": true
   },
   "MORPHO_USDT": {
     "exchange": "perp",
@@ -3315,7 +3870,7 @@
     "base": "metaplex",
     "quote": "tether",
     "settlement": "tether",
-    "url": "https://www.gate.com/futures/USDT/MPLX_USDT"
+    "delisted": true
   },
   "MPWR_USDT": {
     "exchange": "perp",
@@ -3351,6 +3906,13 @@
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.gate.com/futures/USDT/MRVL_USDT"
+  },
+  "MSCI_USDT": {
+    "exchange": "perp",
+    "base": "msci-inc",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/MSCI_USDT"
   },
   "MSFT_USDT": {
     "exchange": "perp",
@@ -3394,12 +3956,19 @@
     "settlement": "tether",
     "url": "https://www.gate.com/futures/USDT/MUBARAK_USDT"
   },
+  "MUFG_USDT": {
+    "exchange": "perp",
+    "base": "mitsubishi-ufj-financial-group-adr",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/MUFG_USDT"
+  },
   "MUSEBOOK_USDT": {
     "exchange": "perp",
     "base": "musebook",
     "quote": "tether",
     "settlement": "tether",
-    "url": "https://www.gate.com/futures/USDT/MUSEBOOK_USDT"
+    "delisted": true
   },
   "MUU_USDT": {
     "exchange": "perp",
@@ -3422,6 +3991,13 @@
     "settlement": "tether",
     "url": "https://www.gate.com/futures/USDT/MVLL_USDT"
   },
+  "MXL_USDT": {
+    "exchange": "perp",
+    "base": "maxlinear",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/MXL_USDT"
+  },
   "MYX_USDT": {
     "exchange": "perp",
     "base": "myx-finance",
@@ -3436,12 +4012,33 @@
     "settlement": "tether",
     "url": "https://www.gate.com/futures/USDT/M_USDT"
   },
+  "NANYA_USDT": {
+    "exchange": "perp",
+    "base": "nanya-technology",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/NANYA_USDT"
+  },
   "NAORIS_USDT": {
     "exchange": "perp",
     "base": "naoris-protocol",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.gate.com/futures/USDT/NAORIS_USDT"
+  },
+  "NAS100_USDT": {
+    "exchange": "perp",
+    "base": "nasdaq-100-index",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/NAS100_USDT"
+  },
+  "NAVER_USDT": {
+    "exchange": "perp",
+    "base": "naver",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/NAVER_USDT"
   },
   "NBIS_USDT": {
     "exchange": "perp",
@@ -3513,6 +4110,13 @@
     "settlement": "tether",
     "url": "https://www.gate.com/futures/USDT/NIL_USDT"
   },
+  "NIO_USDT": {
+    "exchange": "perp",
+    "base": "nio-adr",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/NIO_USDT"
+  },
   "NKE_USDT": {
     "exchange": "perp",
     "base": "nike",
@@ -3526,6 +4130,13 @@
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.gate.com/futures/USDT/NMR_USDT"
+  },
+  "NOC_USDT": {
+    "exchange": "perp",
+    "base": "northrop-grumman",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/NOC_USDT"
   },
   "NOK_USDT": {
     "exchange": "perp",
@@ -3576,6 +4187,13 @@
     "settlement": "tether",
     "url": "https://www.gate.com/futures/USDT/NVDL_USDT"
   },
+  "NVD_USDT": {
+    "exchange": "perp",
+    "base": "graniteshares-2x-short-nvda-daily-etf",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/NVD_USDT"
+  },
   "NVO_USDT": {
     "exchange": "perp",
     "base": "novo-nordisk-adr",
@@ -3589,6 +4207,20 @@
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.gate.com/futures/USDT/NXPC_USDT"
+  },
+  "NXPI_USDT": {
+    "exchange": "perp",
+    "base": "nxp-semiconductors",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/NXPI_USDT"
+  },
+  "NXT_USDT": {
+    "exchange": "perp",
+    "base": "nextpower",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/NXT_USDT"
   },
   "OGN_USDT": {
     "exchange": "perp",
@@ -3667,6 +4299,13 @@
     "settlement": "tether",
     "url": "https://www.gate.com/futures/USDT/ON_USDT"
   },
+  "OPENAI_USDT": {
+    "exchange": "perp",
+    "base": "openai",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/OPENAI_USDT"
+  },
   "OPEN_USDT": {
     "exchange": "perp",
     "base": "openledger",
@@ -3700,7 +4339,7 @@
     "base": "orbio-so",
     "quote": "tether",
     "settlement": "tether",
-    "url": "https://www.gate.com/futures/USDT/ORBIO_USDT"
+    "delisted": true
   },
   "ORCA_USDT": {
     "exchange": "perp",
@@ -3744,6 +4383,13 @@
     "settlement": "tether",
     "url": "https://www.gate.com/futures/USDT/OUST_USDT"
   },
+  "OXY_USDT": {
+    "exchange": "perp",
+    "base": "occidental-petroleum",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/OXY_USDT"
+  },
   "O_USDT": {
     "exchange": "perp",
     "base": "o1-exchange",
@@ -3756,14 +4402,14 @@
     "base": "usepaid",
     "quote": "tether",
     "settlement": "tether",
-    "url": "https://www.gate.com/futures/USDT/PAID_USDT"
+    "delisted": true
   },
   "PAIR_USDT": {
     "exchange": "perp",
     "base": "pair-fund",
     "quote": "tether",
     "settlement": "tether",
-    "url": "https://www.gate.com/futures/USDT/PAIR_USDT"
+    "delisted": true
   },
   "PANW_USDT": {
     "exchange": "perp",
@@ -3931,14 +4577,14 @@
     "base": "peanut-the-squirrel",
     "quote": "tether",
     "settlement": "tether",
-    "url": "https://www.gate.com/futures/USDT/PNUT_USDT"
+    "delisted": true
   },
   "POD_USDT": {
     "exchange": "perp",
     "base": "dolphin",
     "quote": "tether",
     "settlement": "tether",
-    "url": "https://www.gate.com/futures/USDT/POD_USDT"
+    "delisted": true
   },
   "POLYX_USDT": {
     "exchange": "perp",
@@ -3967,6 +4613,13 @@
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.gate.com/futures/USDT/POPCAT_USDT"
+  },
+  "POPMART_USDT": {
+    "exchange": "perp",
+    "base": "pop-mart",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/POPMART_USDT"
   },
   "POWER_USDT": {
     "exchange": "perp",
@@ -4029,7 +4682,7 @@
     "base": "portal-to-bitcoin",
     "quote": "tether",
     "settlement": "tether",
-    "url": "https://www.gate.com/futures/USDT/PTB_USDT"
+    "delisted": true
   },
   "PUMP_USDT": {
     "exchange": "perp",
@@ -4043,7 +4696,7 @@
     "base": "pundi-x",
     "quote": "tether",
     "settlement": "tether",
-    "url": "https://www.gate.com/futures/USDT/PUNDIX_USDT"
+    "delisted": true
   },
   "PURR_USDT": {
     "exchange": "perp",
@@ -4079,6 +4732,13 @@
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.gate.com/futures/USDT/QLD_USDT"
+  },
+  "QNTX_USDT": {
+    "exchange": "perp",
+    "base": "quantinuum",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/QNTX_USDT"
   },
   "QNT_USDT": {
     "exchange": "perp",
@@ -4213,6 +4873,20 @@
     "settlement": "tether",
     "url": "https://www.gate.com/futures/USDT/RIF_USDT"
   },
+  "RIO_USDT": {
+    "exchange": "perp",
+    "base": "rio-tinto-adr",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/RIO_USDT"
+  },
+  "RITUAL_USDT": {
+    "exchange": "perp",
+    "base": "ritual",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/RITUAL_USDT"
+  },
   "RIVER_USDT": {
     "exchange": "perp",
     "base": "river",
@@ -4332,6 +5006,20 @@
     "settlement": "tether",
     "url": "https://www.gate.com/futures/USDT/SAHARA_USDT"
   },
+  "SAMSUNGEM_USDT": {
+    "exchange": "perp",
+    "base": "samsung-electro-mechanics",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/SAMSUNGEM_USDT"
+  },
+  "SAMSUNG_USDT": {
+    "exchange": "perp",
+    "base": "samsung-electronics",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/SAMSUNG_USDT"
+  },
   "SAND_USDT": {
     "exchange": "perp",
     "base": "the-sandbox",
@@ -4353,6 +5041,13 @@
     "settlement": "tether",
     "url": "https://www.gate.com/futures/USDT/SATS_USDT"
   },
+  "SBP_USDT": {
+    "exchange": "perp",
+    "base": "sino-biopharmaceutical",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/SBP_USDT"
+  },
   "SBUX_USDT": {
     "exchange": "perp",
     "base": "starbucks",
@@ -4365,7 +5060,7 @@
     "base": "secret-network",
     "quote": "tether",
     "settlement": "tether",
-    "url": "https://www.gate.com/futures/USDT/SCRT_USDT"
+    "delisted": true
   },
   "SCR_USDT": {
     "exchange": "perp",
@@ -4416,6 +5111,13 @@
     "settlement": "tether",
     "url": "https://www.gate.com/futures/USDT/SHAZ_USDT"
   },
+  "SHEIN_USDT": {
+    "exchange": "perp",
+    "base": "shein",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/SHEIN_USDT"
+  },
   "SHELL_USDT": {
     "exchange": "perp",
     "base": "myshell",
@@ -4449,7 +5151,7 @@
     "base": "mushroom-shroom-network",
     "quote": "tether",
     "settlement": "tether",
-    "url": "https://www.gate.com/futures/USDT/SHROOM_USDT"
+    "delisted": true
   },
   "SIGN_USDT": {
     "exchange": "perp",
@@ -4470,7 +5172,7 @@
     "base": "super-inu",
     "quote": "tether",
     "settlement": "tether",
-    "url": "https://www.gate.com/futures/USDT/SI_USDT"
+    "delisted": true
   },
   "SKDD_USDT": {
     "exchange": "perp",
@@ -4478,6 +5180,13 @@
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.gate.com/futures/USDT/SKDD_USDT"
+  },
+  "SKHYNIX_USDT": {
+    "exchange": "perp",
+    "base": "sk-hynix",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/SKHYNIX_USDT"
   },
   "SKHY_USDT": {
     "exchange": "perp",
@@ -4499,6 +5208,13 @@
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.gate.com/futures/USDT/SKR_USDT"
+  },
+  "SKSQUARE_USDT": {
+    "exchange": "perp",
+    "base": "sk-square",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/SKSQUARE_USDT"
   },
   "SKUU_USDT": {
     "exchange": "perp",
@@ -4528,6 +5244,13 @@
     "settlement": "tether",
     "url": "https://www.gate.com/futures/USDT/SLP_USDT"
   },
+  "SLV_USDT": {
+    "exchange": "perp",
+    "base": "ishares-silver-trust",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/SLV_USDT"
+  },
   "SLX_USDT": {
     "exchange": "perp",
     "base": "solstice",
@@ -4548,6 +5271,20 @@
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.gate.com/futures/USDT/SMH_USDT"
+  },
+  "SMIC_USDT": {
+    "exchange": "perp",
+    "base": "semiconductor-manufacturing-international",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/SMIC_USDT"
+  },
+  "SMR_USDT": {
+    "exchange": "perp",
+    "base": "nuscale-power",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/SMR_USDT"
   },
   "SNDK_USDT": {
     "exchange": "perp",
@@ -4590,6 +5327,13 @@
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.gate.com/futures/USDT/SOFI_USDT"
+  },
+  "SOFTBANK_USDT": {
+    "exchange": "perp",
+    "base": "softbank-group",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/SOFTBANK_USDT"
   },
   "SOLV_USDT": {
     "exchange": "perp",
@@ -4703,6 +5447,13 @@
     "settlement": "tether",
     "url": "https://www.gate.com/futures/USDT/SPOT_USDT"
   },
+  "SPX500_USDT": {
+    "exchange": "perp",
+    "base": "sp-500-index",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/SPX500_USDT"
+  },
   "SPX_USDT": {
     "exchange": "perp",
     "base": "spx6900",
@@ -4731,6 +5482,13 @@
     "settlement": "tether",
     "url": "https://www.gate.com/futures/USDT/SQQQ_USDT"
   },
+  "SSPC_USDT": {
+    "exchange": "perp",
+    "base": "leverage-shares-2x-short-spcx-daily-etf",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/SSPC_USDT"
+  },
   "SSV_USDT": {
     "exchange": "perp",
     "base": "ssv-network",
@@ -4750,21 +5508,21 @@
     "base": "zcash-shielded-assets",
     "quote": "tether",
     "settlement": "tether",
-    "url": "https://www.gate.com/futures/USDT/STAMP_USDT"
+    "delisted": true
   },
   "STANDARD_USDT": {
     "exchange": "perp",
     "base": "standard-reserve",
     "quote": "tether",
     "settlement": "tether",
-    "url": "https://www.gate.com/futures/USDT/STANDARD_USDT"
+    "delisted": true
   },
   "STAR_USDT": {
     "exchange": "perp",
     "base": "starpower",
     "quote": "tether",
     "settlement": "tether",
-    "url": "https://www.gate.com/futures/USDT/STAR_USDT"
+    "delisted": true
   },
   "STBL_USDT": {
     "exchange": "perp",
@@ -4792,7 +5550,7 @@
     "base": "stonks-bnb",
     "quote": "tether",
     "settlement": "tether",
-    "url": "https://www.gate.com/futures/USDT/STONKS_USDT"
+    "delisted": true
   },
   "STONK_USDT": {
     "exchange": "perp",
@@ -4806,7 +5564,7 @@
     "base": "storj",
     "quote": "tether",
     "settlement": "tether",
-    "url": "https://www.gate.com/futures/USDT/STORJ_USDT"
+    "delisted": true
   },
   "STO_USDT": {
     "exchange": "perp",
@@ -4829,6 +5587,13 @@
     "settlement": "tether",
     "url": "https://www.gate.com/futures/USDT/STRK_USDT"
   },
+  "STRN_USDT": {
+    "exchange": "perp",
+    "base": "saturn",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/STRN_USDT"
+  },
   "STX_USDT": {
     "exchange": "perp",
     "base": "stacks",
@@ -4842,6 +5607,13 @@
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.gate.com/futures/USDT/SUI_USDT"
+  },
+  "SUNAC_USDT": {
+    "exchange": "perp",
+    "base": "sunac-china-holdings",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/SUNAC_USDT"
   },
   "SUN_USDT": {
     "exchange": "perp",
@@ -4870,6 +5642,13 @@
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.gate.com/futures/USDT/SWARMS_USDT"
+  },
+  "SYK_USDT": {
+    "exchange": "perp",
+    "base": "stryker",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/SYK_USDT"
   },
   "SYRUP_USDT": {
     "exchange": "perp",
@@ -4905,6 +5684,13 @@
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.gate.com/futures/USDT/TAIKO_USDT"
+  },
+  "TAIYOYUDEN_USDT": {
+    "exchange": "perp",
+    "base": "taiyo-yuden",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/TAIYOYUDEN_USDT"
   },
   "TAKE_USDT": {
     "exchange": "perp",
@@ -4947,6 +5733,21 @@
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.gate.com/futures/USDT/TEM_USDT"
+  },
+  "TENCENTHKD_USDT": {
+    "exchange": "perp",
+    "base": "tencent-holdings",
+    "quote": "hong-kong-dollar",
+    "settlement": "tether",
+    "quanto": true,
+    "url": "https://www.gate.com/futures/USDT/TENCENTHKD_USDT"
+  },
+  "TENCENT_USDT": {
+    "exchange": "perp",
+    "base": "tencent-holdings",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/TENCENT_USDT"
   },
   "TER_USDT": {
     "exchange": "perp",
@@ -5018,6 +5819,13 @@
     "settlement": "tether",
     "url": "https://www.gate.com/futures/USDT/TMUS_USDT"
   },
+  "TM_USDT": {
+    "exchange": "perp",
+    "base": "toyota-motor-adr",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/TM_USDT"
+  },
   "TNSR_USDT": {
     "exchange": "perp",
     "base": "tensor",
@@ -5030,7 +5838,7 @@
     "base": "tolly",
     "quote": "tether",
     "settlement": "tether",
-    "url": "https://www.gate.com/futures/USDT/TOLLY_USDT"
+    "delisted": true
   },
   "TOSHI_USDT": {
     "exchange": "perp",
@@ -5123,12 +5931,33 @@
     "settlement": "tether",
     "url": "https://www.gate.com/futures/USDT/TSLL_USDT"
   },
+  "TSMC_USDT": {
+    "exchange": "perp",
+    "base": "taiwan-semiconductor",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/TSMC_USDT"
+  },
   "TSM_USDT": {
     "exchange": "perp",
     "base": "taiwan-semiconductor-adr",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.gate.com/futures/USDT/TSM_USDT"
+  },
+  "TSTBSC_USDT": {
+    "exchange": "perp",
+    "base": "test-bsc",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/TSTBSC_USDT"
+  },
+  "TTMI_USDT": {
+    "exchange": "perp",
+    "base": "ttm-technologies",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/TTMI_USDT"
   },
   "TTWO_USDT": {
     "exchange": "perp",
@@ -5158,6 +5987,20 @@
     "settlement": "tether",
     "url": "https://www.gate.com/futures/USDT/TUT_USDT"
   },
+  "TWASX_USDT": {
+    "exchange": "perp",
+    "base": "ase-technology-holding",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/TWASX_USDT"
+  },
+  "TWDELTA_USDT": {
+    "exchange": "perp",
+    "base": "delta-electronics",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/TWDELTA_USDT"
+  },
   "TWLO_USDT": {
     "exchange": "perp",
     "base": "twilio",
@@ -5178,6 +6021,13 @@
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.gate.com/futures/USDT/TWT_USDT"
+  },
+  "TWUMC_USDT": {
+    "exchange": "perp",
+    "base": "united-microelectronics",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/TWUMC_USDT"
   },
   "TXN_USDT": {
     "exchange": "perp",
@@ -5242,6 +6092,13 @@
     "settlement": "tether",
     "url": "https://www.gate.com/futures/USDT/UNH_USDT"
   },
+  "UNITREE_USDT": {
+    "exchange": "perp",
+    "base": "unitree-robotics",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/UNITREE_USDT"
+  },
   "UNI_USDT": {
     "exchange": "perp",
     "base": "uniswap",
@@ -5262,6 +6119,13 @@
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.gate.com/futures/USDT/URNM_USDT"
+  },
+  "US30_USDT": {
+    "exchange": "perp",
+    "base": "dow-jones-industrial-average-index",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/US30_USDT"
   },
   "USAR_USDT": {
     "exchange": "perp",
@@ -5291,6 +6155,13 @@
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.gate.com/futures/USDT/USDC_USDT"
+  },
+  "USDEX_USDT": {
+    "exchange": "perp",
+    "base": "stablecoinx",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/USDEX_USDT"
   },
   "USELESS_USDT": {
     "exchange": "perp",
@@ -5327,12 +6198,26 @@
     "settlement": "tether",
     "url": "https://www.gate.com/futures/USDT/UVXY_USDT"
   },
+  "VALE_USDT": {
+    "exchange": "perp",
+    "base": "vale-adr",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/VALE_USDT"
+  },
   "VANA_USDT": {
     "exchange": "perp",
     "base": "vana",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.gate.com/futures/USDT/VANA_USDT"
+  },
+  "VCX_USDT": {
+    "exchange": "perp",
+    "base": "fundrise-innovation-fund",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/VCX_USDT"
   },
   "VELO_USDT": {
     "exchange": "perp",
@@ -5396,6 +6281,13 @@
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.gate.com/futures/USDT/VOO_USDT"
+  },
+  "VRTX_USDT": {
+    "exchange": "perp",
+    "base": "vertex-pharmaceuticals",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/VRTX_USDT"
   },
   "VRT_USDT": {
     "exchange": "perp",
@@ -5495,6 +6387,13 @@
     "settlement": "tether",
     "url": "https://www.gate.com/futures/USDT/WIF_USDT"
   },
+  "WINBOND_USDT": {
+    "exchange": "perp",
+    "base": "winbond-electronics",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/WINBOND_USDT"
+  },
   "WLD_USDT": {
     "exchange": "perp",
     "base": "worldcoin",
@@ -5523,6 +6422,13 @@
     "settlement": "tether",
     "url": "https://www.gate.com/futures/USDT/WOO_USDT"
   },
+  "WUXIBIO_USDT": {
+    "exchange": "perp",
+    "base": "wuxi-biologics",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/WUXIBIO_USDT"
+  },
   "W_USDT": {
     "exchange": "perp",
     "base": "wormhole",
@@ -5543,6 +6449,13 @@
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.gate.com/futures/USDT/XAI_USDT"
+  },
+  "XAL_USDT": {
+    "exchange": "perp",
+    "base": "aluminum",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/XAL_USDT"
   },
   "XAN_USDT": {
     "exchange": "perp",
@@ -5600,12 +6513,34 @@
     "settlement": "tether",
     "url": "https://www.gate.com/futures/USDT/XDP_USDT"
   },
+  "XIAOMIHKD_USDT": {
+    "exchange": "perp",
+    "base": "xiaomi",
+    "quote": "hong-kong-dollar",
+    "settlement": "tether",
+    "quanto": true,
+    "url": "https://www.gate.com/futures/USDT/XIAOMIHKD_USDT"
+  },
+  "XIAOMI_USDT": {
+    "exchange": "perp",
+    "base": "xiaomi",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/XIAOMI_USDT"
+  },
   "XLE_USDT": {
     "exchange": "perp",
     "base": "energy-select-sector-spdr-fund",
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.gate.com/futures/USDT/XLE_USDT"
+  },
+  "XLF_USDT": {
+    "exchange": "perp",
+    "base": "financial-select-sector-spdr-fund",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/XLF_USDT"
   },
   "XLK_USDT": {
     "exchange": "perp",
@@ -5642,12 +6577,19 @@
     "settlement": "tether",
     "url": "https://www.gate.com/futures/USDT/XMR_USDT"
   },
+  "XNI_USDT": {
+    "exchange": "perp",
+    "base": "nickel",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/XNI_USDT"
+  },
   "XNY_USDT": {
     "exchange": "perp",
     "base": "codatta",
     "quote": "tether",
     "settlement": "tether",
-    "url": "https://www.gate.com/futures/USDT/XNY_USDT"
+    "delisted": true
   },
   "XOM_USDT": {
     "exchange": "perp",
@@ -5684,6 +6626,13 @@
     "settlement": "tether",
     "url": "https://www.gate.com/futures/USDT/XPT_USDT"
   },
+  "XP_USDT": {
+    "exchange": "perp",
+    "base": "xp-inc",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/XP_USDT"
+  },
   "XRP_USDT": {
     "exchange": "perp",
     "base": "xrp",
@@ -5704,6 +6653,13 @@
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.gate.com/futures/USDT/XVS_USDT"
+  },
+  "YAGEO_USDT": {
+    "exchange": "perp",
+    "base": "yageo",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/YAGEO_USDT"
   },
   "YB_USDT": {
     "exchange": "perp",
@@ -5745,7 +6701,7 @@
     "base": "zebec-network",
     "quote": "tether",
     "settlement": "tether",
-    "url": "https://www.gate.com/futures/USDT/ZBCN_USDT"
+    "delisted": true
   },
   "ZBT_USDT": {
     "exchange": "perp",
@@ -5759,7 +6715,7 @@
     "base": "anonymous-cat",
     "quote": "tether",
     "settlement": "tether",
-    "url": "https://www.gate.com/futures/USDT/ZCAT_USDT"
+    "delisted": true
   },
   "ZCSH_USDT": {
     "exchange": "perp",
@@ -5796,12 +6752,34 @@
     "settlement": "tether",
     "url": "https://www.gate.com/futures/USDT/ZETA_USDT"
   },
+  "ZHIPUHKD_USDT": {
+    "exchange": "perp",
+    "base": "zhipu-ai",
+    "quote": "hong-kong-dollar",
+    "settlement": "tether",
+    "quanto": true,
+    "url": "https://www.gate.com/futures/USDT/ZHIPUHKD_USDT"
+  },
+  "ZHIPU_USDT": {
+    "exchange": "perp",
+    "base": "zhipu-ai",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/ZHIPU_USDT"
+  },
+  "ZHONGJI_USDT": {
+    "exchange": "perp",
+    "base": "zhongji-innolight-h-shares",
+    "quote": "tether",
+    "settlement": "tether",
+    "url": "https://www.gate.com/futures/USDT/ZHONGJI_USDT"
+  },
   "ZIL_USDT": {
     "exchange": "perp",
     "base": "zilliqa",
     "quote": "tether",
     "settlement": "tether",
-    "url": "https://www.gate.com/futures/USDT/ZIL_USDT"
+    "delisted": true
   },
   "ZKC_USDT": {
     "exchange": "perp",
@@ -5864,14 +6842,14 @@
     "base": "zzz",
     "quote": "tether",
     "settlement": "tether",
-    "url": "https://www.gate.com/futures/USDT/ZZZ_USDT"
+    "delisted": true
   },
   "哈基米_USDT": {
     "exchange": "perp",
     "base": "hajimi",
     "quote": "tether",
     "settlement": "tether",
-    "url": "https://www.gate.com/futures/USDT/哈基米_USDT"
+    "delisted": true
   },
   "币安人生_USDT": {
     "exchange": "perp",
