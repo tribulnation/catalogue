@@ -3,7 +3,7 @@
     "exchange": "spot",
     "base": "zero-gravity",
     "quote": "usd-coin",
-    "url": "https://backpack.exchange/trade/0G_USD"
+    "delisted": true
   },
   "2Z_USDC": {
     "exchange": "spot",
@@ -65,6 +65,12 @@
     "quote": "usd-coin",
     "url": "https://backpack.exchange/trade/ETH_USD"
   },
+  "GEOD_USDC": {
+    "exchange": "spot",
+    "base": "geodnet",
+    "quote": "usd-coin",
+    "url": "https://backpack.exchange/trade/GEOD_USD"
+  },
   "HYPE_USDC": {
     "exchange": "spot",
     "base": "hyperliquid",
@@ -112,6 +118,12 @@
     "base": "monad",
     "quote": "usd-coin",
     "url": "https://backpack.exchange/trade/MON_USD"
+  },
+  "MU.US_USDC": {
+    "exchange": "spot",
+    "base": "micron-technology",
+    "quote": "usd-coin",
+    "url": "https://backpack.exchange/trade/MU.US_USD"
   },
   "NEAR_USDC": {
     "exchange": "spot",
@@ -185,17 +197,35 @@
     "quote": "usd-coin",
     "url": "https://backpack.exchange/trade/SHIB_USD"
   },
+  "SKHY.US_USDC": {
+    "exchange": "spot",
+    "base": "sk-hynix-adr",
+    "quote": "usd-coin",
+    "url": "https://backpack.exchange/trade/SKHY.US_USD"
+  },
   "SKR_USDC": {
     "exchange": "spot",
     "base": "seeker",
     "quote": "usd-coin",
     "url": "https://backpack.exchange/trade/SKR_USD"
   },
+  "SNDK.US_USDC": {
+    "exchange": "spot",
+    "base": "sandisk",
+    "quote": "usd-coin",
+    "url": "https://backpack.exchange/trade/SNDK.US_USD"
+  },
   "SOL_USDC": {
     "exchange": "spot",
     "base": "solana",
     "quote": "usd-coin",
     "url": "https://backpack.exchange/trade/SOL_USD"
+  },
+  "SPCX.US_USDC": {
+    "exchange": "spot",
+    "base": "spacex",
+    "quote": "usd-coin",
+    "url": "https://backpack.exchange/trade/SPCX.US_USD"
   },
   "STRK_USDC": {
     "exchange": "spot",
