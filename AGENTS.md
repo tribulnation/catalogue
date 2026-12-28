@@ -290,6 +290,11 @@ list of missing tickers; map it (matched by price and identity, never by ticker
 alone) or add it to `EXCLUDED` in the script with a reason. `lib/tests/test_gtrade.py`
 fails CI when the committed file differs from what the fixture gives.
 
+DEGEN and 1000x pairs (`BTCDEGEN/USD`, `BTC1000/USD`) track the same index as the plain pair;
+where the vault also lists the plain pair they carry a `label` by their leverage group
+(`LABELS` in the script: `Degen`, `1000x`; see "Instrument labels"). A twin in another group
+fails the run.
+
 `quanto` is `true` on every gTrade instrument whose quote differs from the
 collateral's peg (WETH and GNS vaults, and FX pairs on any vault), and absent
 otherwise; see "Quanto perpetuals" above.

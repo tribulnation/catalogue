@@ -61,9 +61,12 @@ exchange rate applied (docs: "Spotlight: WETH", a position has a fixed size in E
 terms and its liquidation price does not move with ETH). See AGENTS.md, "Quanto
 perpetuals".
 
-DEGEN pairs (`BTCDEGEN/USD`, ...) track the same index as the plain pair but trade in
-gTrade's `crypto-degen` group (500x leverage, different fees). The schema has no field
-for that, so they stay separate instruments told apart by their own id.
+DEGEN pairs (`BTCDEGEN/USD`, ...) and the 1000x pairs (`BTC1000/USD`, `ETH1000/USD`) track
+the same index as the plain pair in the same vault but trade in their own leverage group
+(`crypto-degen` and `crypto-degen-ladder` up to 700x, `crypto-top-ladder` 700x to 1000x, with
+their own fees). They are separate instruments, and where a vault also has the plain pair they
+carry a `label` from `LABELS` by that group (`Degen`, `1000x`), so that the two read apart. A
+twin in a group `LABELS` lacks fails the run.
 """
 
 import argparse
@@ -106,6 +109,9 @@ CLOSE_ONLY = {
 }
 """Collateral symbols whose vaults take no new trades although the backend reports them
 active, with the source. Their instruments are kept, marked `delisted`."""
+
+LABELS = {'crypto-degen': 'Degen', 'crypto-degen-ladder': 'Degen', 'crypto-top-ladder': '1000x'}
+"""Pair group -> the label of its pairs where the vault also lists the plain pair on that index."""
 
 _SECOND_LISTING = re.compile(r'_\d+$')
 """`TSLA_1` is a second listing of TSLA: same asset, its own pair index."""
@@ -209,13 +215,15 @@ def instruments(
   """The perpetuals the fixture lists, and as `delisted` those in the `committed` file it no
   longer does, keyed and ordered as in that file.
 
-  Raises `ValueError` naming every listed ticker or collateral with no mapping, or every
-  trading-page URL the app would open on another pair.
+  Raises `ValueError` naming every listed ticker or collateral with no mapping, every
+  trading-page URL the app would open on another pair, or every set of pairs in one vault on one
+  index that `LABELS` cannot tell apart.
   """
   tickers = _translations('gtrade') if tickers is None else tickers
   out: dict[str, dict[str, Any]] = {}
   unknown: dict[str, set[str]] = {}
   misrouted: list[str] = []
+  groups: dict[str, str] = {}
   for chain_id in sorted(fixture):
     chain = fixture[chain_id]
     addresses = {k.lower(): v for k, v in _translations(chain_id).items()}
@@ -227,7 +235,7 @@ def instruments(
         unknown.setdefault(f'collateral {vault["address"]} ({vault["symbol"]})', set()).add(chain_id)
         continue
       peg = _pegged_to(settlement)
-      for i, (base_ticker, quote_ticker, _, max_leverage) in enumerate(chain['pairs']):
+      for i, (base_ticker, quote_ticker, group, max_leverage) in enumerate(chain['pairs']):
         if int(vault['pairs'][i]) == 0:
           continue
         delisted = max_leverage == 1
@@ -253,6 +261,7 @@ def instruments(
           if app_pair(chain['pairs'], inst['url'].split('#', 1)[1]) != i:
             misrouted.append(f'  {id}: {inst["url"]}')
         out[id] = inst
+        groups[id] = chain['groups'][group]
   if unknown:
     lines = [f'  {t}: {", ".join(sorted(where)[:4])}{" ..." if len(where) > 4 else ""}' for t, where in sorted(unknown.items())]
     raise ValueError(
@@ -268,7 +277,35 @@ def instruments(
   for id, inst in committed.items():
     if id not in out:
       out[id] = {k: v for k, v in inst.items() if k != 'url'} | {'delisted': True}
+  _label(out, groups)
   return dict(sorted(out.items(), key=lambda kv: kv[0].split(':', 1)))
+
+
+def _label(out: dict[str, dict[str, Any]], groups: Mapping[str, str]) -> None:
+  """Label the pairs of one vault on one index (twins) by their group, in place; see `LABELS`.
+
+  As validation does, only listed twins must read apart: a stock's delisted first listing
+  (`TSLA/USD`) may sit beside its second (`TSLA_1/USD`)."""
+  twins: dict[tuple, list[str]] = {}
+  for id, inst in out.items():
+    twins.setdefault((inst['exchange'], inst['base'], inst['quote'], inst['settlement']), []).append(id)
+  unlabelled = []
+  for ids in twins.values():
+    if len(ids) == 1:
+      continue
+    for id in ids:
+      if (label := LABELS.get(groups.get(id, ''))) is not None:
+        inst = dict(out[id])
+        tail = {k: inst.pop(k) for k in ('delisted', 'url') if k in inst}
+        out[id] = inst | {'label': label} | tail
+    labels = [out[id].get('label') for id in ids if not out[id].get('delisted')]
+    if labels.count(None) > 1 or len(set(labels)) < len(labels):
+      unlabelled.append('  ' + ', '.join(f'{id} ({groups.get(id, "carried over")})' for id in ids))
+  if unlabelled:
+    raise ValueError(
+      'gTrade lists pairs on one index in one vault that read the same; add their group to LABELS '
+      'in scripts/gtrade.py:\n' + '\n'.join(sorted(unlabelled))
+    )
 
 
 def render(items: Mapping[str, Any]) -> str:
