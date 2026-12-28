@@ -14,7 +14,8 @@ sys.path.insert(0, str(ROOT / 'scripts'))
 
 import veranta  # noqa: E402  # pyright: ignore[reportMissingImports]
 
-TICKERS = {'BTC': 'bitcoin', 'USD': 'usd', 'JPY': 'japanese-yen', 'KRW': 'south-korean-won', '005930': 'samsung-electronics'}
+TICKERS = {'BTC': 'bitcoin', 'USD': 'usd', 'JPY': 'japanese-yen', 'KRW': 'south-korean-won', 'TRY': 'turkish-lira',
+           '005930': 'samsung-electronics'}
 
 
 class VerantaTest(unittest.TestCase):
@@ -33,20 +34,20 @@ class VerantaTest(unittest.TestCase):
 
   def test_listing_upside_and_quanto(self):
     """One instrument per pair; the Upside twin shares its base; a close-only or unlisted
-    pair is kept as `delisted` without a URL, or skipped when its ticker is not mapped;
-    quanto wherever the quote is not USD."""
+    pair is kept as `delisted` without a URL, or skipped when its ticker is not mapped or
+    the pair is excluded (USD/KRW never had a feed); quanto wherever the quote is not USD."""
     pairs = [[0, 'BTC', 'USD', True, False], [1, 'BTC_UPSIDE', 'USD', True, False], [2, 'USD', 'JPY', True, False],
-             [3, '005930', 'KRW', True, False], [4, 'USD', 'KRW', False, False], [5, 'SHIB', 'USD', False, True],
-             [6, '', '', False, False]]
+             [3, '005930', 'KRW', True, False], [4, 'USD', 'TRY', False, True], [5, 'SHIB', 'USD', False, True],
+             [6, '', '', False, False], [7, 'USD', 'KRW', False, False]]
     out = veranta.instruments(pairs, {}, TICKERS)
-    self.assertEqual(list(out), ['005930/KRW', 'BTC/USD', 'BTC_UPSIDE/USD', 'USD/JPY', 'USD/KRW'])
+    self.assertEqual(list(out), ['005930/KRW', 'BTC/USD', 'BTC_UPSIDE/USD', 'USD/JPY', 'USD/TRY'])
     self.assertEqual(out['BTC_UPSIDE/USD']['base'], 'bitcoin')
     self.assertEqual(out['BTC_UPSIDE/USD']['url'], 'https://www.veranta.xyz/trade?asset=BTC_UPSIDE-USD')
     self.assertNotIn('quanto', out['BTC/USD'])
     self.assertIs(out['USD/JPY']['quanto'], True)
     self.assertIs(out['005930/KRW']['quanto'], True)
-    self.assertIs(out['USD/KRW']['delisted'], True)
-    self.assertNotIn('url', out['USD/KRW'])
+    self.assertIs(out['USD/TRY']['delisted'], True)
+    self.assertNotIn('url', out['USD/TRY'])
     self.assertEqual(out['BTC/USD']['settlement'], 'usd-coin')
 
   def test_unmapped_listed_ticker_fails(self):

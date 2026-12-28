@@ -39,8 +39,8 @@ is marked `delisted`.
 
 Settlement is Base USDC (`usd-coin`). `quote` is the price currency (`usd`, the FX pair's
 quote, `south-korean-won` for the Korea Exchange stocks). `quanto` is `true` where the
-quote is not USD: Veranta sizes a position in USDC and pays P&L at the exchange rate locked
-when the position opened (docs, "Execution & Pricing"), never at the live rate. See
+quote is not USD: Veranta sizes a position in USDC and pays P&L as size x price move in
+USDC (docs, "Execution & Pricing"), never converted at the live exchange rate. See
 AGENTS.md, "Quanto perpetuals".
 
 The "Upside" pairs (`ETH_UPSIDE/USD`, ...) track the same oracle as the plain pair but
@@ -73,6 +73,12 @@ EXCLUDED = {
   'DELISTED': 'placeholder name of a retired pair slot',
 }
 """Tickers deliberately left out, with the reason."""
+
+EXCLUDED_PAIRS = {
+  'USD/KRW': 'never tradable: no oracle feed, never listed, no open interest or fees',
+}
+"""Pairs deliberately left out, with the reason: an instrument is never removed once
+added, so a slot the venue never opened is not added as `delisted`."""
 
 
 # --- recording ---------------------------------------------------------------
@@ -121,6 +127,8 @@ def instruments(
       continue
     delisted = not listed or close_only
     id = f'{base_ticker}/{quote_ticker}'
+    if id in EXCLUDED_PAIRS:
+      continue
     missing = [t for t in (ticker, quote_ticker) if t not in tickers]
     if missing:
       if not delisted:
@@ -129,7 +137,7 @@ def instruments(
       continue
     inst: dict[str, Any] = {'exchange': 'perp', 'base': tickers[ticker], 'quote': tickers[quote_ticker], 'settlement': SETTLEMENT}
     if inst['quote'] != 'usd':
-      # P&L converts at the rate locked at open: no live exchange rate applied.
+      # Sized and paid in USDC: P&L is size x price move, no live exchange rate applied.
       inst['quanto'] = True
     if delisted:
       inst['delisted'] = True

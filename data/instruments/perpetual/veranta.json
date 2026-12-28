@@ -1374,6 +1374,14 @@
     "settlement": "usd-coin",
     "url": "https://www.veranta.xyz/trade?asset=US500-USD"
   },
+  "USD/BRL": {
+    "exchange": "perp",
+    "base": "usd",
+    "quote": "brazilian-real",
+    "settlement": "usd-coin",
+    "quanto": true,
+    "delisted": true
+  },
   "USD/CAD": {
     "exchange": "perp",
     "base": "usd",
@@ -1398,6 +1406,22 @@
     "quanto": true,
     "url": "https://www.veranta.xyz/trade?asset=USD-CNH"
   },
+  "USD/IDR": {
+    "exchange": "perp",
+    "base": "usd",
+    "quote": "indonesian-rupiah",
+    "settlement": "usd-coin",
+    "quanto": true,
+    "delisted": true
+  },
+  "USD/INR": {
+    "exchange": "perp",
+    "base": "usd",
+    "quote": "indian-rupee",
+    "settlement": "usd-coin",
+    "quanto": true,
+    "delisted": true
+  },
   "USD/JPY": {
     "exchange": "perp",
     "base": "usd",
@@ -1406,10 +1430,10 @@
     "quanto": true,
     "url": "https://www.veranta.xyz/trade?asset=USD-JPY"
   },
-  "USD/KRW": {
+  "USD/MXN": {
     "exchange": "perp",
     "base": "usd",
-    "quote": "south-korean-won",
+    "quote": "mexican-peso",
     "settlement": "usd-coin",
     "quanto": true,
     "delisted": true
@@ -1429,6 +1453,30 @@
     "settlement": "usd-coin",
     "quanto": true,
     "url": "https://www.veranta.xyz/trade?asset=USD-SGD"
+  },
+  "USD/TRY": {
+    "exchange": "perp",
+    "base": "usd",
+    "quote": "turkish-lira",
+    "settlement": "usd-coin",
+    "quanto": true,
+    "delisted": true
+  },
+  "USD/TWD": {
+    "exchange": "perp",
+    "base": "usd",
+    "quote": "new-taiwan-dollar",
+    "settlement": "usd-coin",
+    "quanto": true,
+    "delisted": true
+  },
+  "USD/ZAR": {
+    "exchange": "perp",
+    "base": "usd",
+    "quote": "south-african-rand",
+    "settlement": "usd-coin",
+    "quanto": true,
+    "delisted": true
   },
   "USELESS/USD": {
     "exchange": "perp",

@@ -352,7 +352,7 @@ Base and quote assets come from `data/asset_translations/veranta.json` (ticker w
 ticker alone: `DASH` and `STX` are DoorDash and Seagate there, not the coins. The
 `_UPSIDE` pairs are zero-fee twins of the plain pair on the same oracle and stay their
 own instruments. Pairs quoted in something other than USD (`USD/JPY`, the Korea Exchange
-stocks in KRW) are `quanto: true`: P&L converts at the rate locked at open. A pair the
+stocks in KRW) are `quanto: true`: P&L is size x price move, paid in USDC. A pair the
 API stops listing, or puts in close-only mode, stays marked `delisted` (no `url`).
 `lib/tests/test_veranta.py` fails CI when the committed file differs from what the
 fixture gives.
