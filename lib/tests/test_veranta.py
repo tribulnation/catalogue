@@ -50,6 +50,20 @@ class VerantaTest(unittest.TestCase):
     self.assertNotIn('url', out['USD/TRY'])
     self.assertEqual(out['BTC/USD']['settlement'], 'usd-coin')
 
+  def test_upside_twin_is_labelled(self):
+    """An Upside pair is labelled where the plain pair is there too, and only there."""
+    out = veranta.instruments([[0, 'BTC', 'USD', True, False], [1, 'BTC_UPSIDE', 'USD', True, False]], {}, TICKERS)
+    self.assertEqual(list(out['BTC_UPSIDE/USD']), ['exchange', 'base', 'quote', 'settlement', 'label', 'url'])
+    self.assertEqual(out['BTC_UPSIDE/USD']['label'], 'Upside')
+    self.assertNotIn('label', out['BTC/USD'])
+    alone = veranta.instruments([[1, 'BTC_UPSIDE', 'USD', True, False]], {}, TICKERS)
+    self.assertNotIn('label', alone['BTC_UPSIDE/USD'])
+
+  def test_other_twins_fail(self):
+    with self.assertRaisesRegex(ValueError, 'read the same'):
+      veranta.instruments([[0, 'BTC', 'USD', True, False], [1, 'BTCDEGEN', 'USD', True, False]], {},
+                          TICKERS | {'BTCDEGEN': 'bitcoin'})
+
   def test_unmapped_listed_ticker_fails(self):
     with self.assertRaisesRegex(ValueError, 'NEWCOIN'):
       veranta.instruments([[0, 'NEWCOIN', 'USD', True, False]], {}, TICKERS)

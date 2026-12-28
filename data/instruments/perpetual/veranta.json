@@ -420,6 +420,7 @@
     "base": "bitcoin",
     "quote": "usd",
     "settlement": "usd-coin",
+    "label": "Upside",
     "url": "https://www.veranta.xyz/trade?asset=BTC_UPSIDE-USD"
   },
   "CASHCAT/USD": {
@@ -588,6 +589,7 @@
     "base": "ethereum",
     "quote": "usd",
     "settlement": "usd-coin",
+    "label": "Upside",
     "url": "https://www.veranta.xyz/trade?asset=ETH_UPSIDE-USD"
   },
   "EUR/USD": {
@@ -714,6 +716,7 @@
     "base": "hyperliquid",
     "quote": "usd",
     "settlement": "usd-coin",
+    "label": "Upside",
     "url": "https://www.veranta.xyz/trade?asset=HYPE_UPSIDE-USD"
   },
   "INJ/USD": {
@@ -1253,6 +1256,7 @@
     "base": "solana",
     "quote": "usd",
     "settlement": "usd-coin",
+    "label": "Upside",
     "url": "https://www.veranta.xyz/trade?asset=SOL_UPSIDE-USD"
   },
   "SPCX/USD": {
@@ -1616,6 +1620,7 @@
     "base": "xrp",
     "quote": "usd",
     "settlement": "usd-coin",
+    "label": "Upside",
     "url": "https://www.veranta.xyz/trade?asset=XRP_UPSIDE-USD"
   },
   "ZEC/USD": {

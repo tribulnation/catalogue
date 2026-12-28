@@ -44,8 +44,9 @@ USDC (docs, "Execution & Pricing"), never converted at the live exchange rate. S
 AGENTS.md, "Quanto perpetuals".
 
 The "Upside" pairs (`ETH_UPSIDE/USD`, ...) track the same oracle as the plain pair but
-charge no opening or closing fee and take a share of the profit instead. The schema has
-no field for that, so they stay separate instruments told apart by their own id.
+charge no opening or closing fee and take a share of the profit instead. They stay separate
+instruments; where the plain pair is in the file too they carry `label: "Upside"`, so that
+the two read apart. Any other two pairs that would read the same fail the run.
 """
 
 import argparse
@@ -116,7 +117,8 @@ def instruments(
   """The perpetuals the fixture lists, and as `delisted` those in the `committed` file it no
   longer does, ordered by id.
 
-  Raises `ValueError` naming every listed ticker with no mapping.
+  Raises `ValueError` naming every listed ticker with no mapping, or every set of listed pairs
+  that read the same (same base and quote) without an Upside label to tell them apart.
   """
   tickers = _translations() if tickers is None else tickers
   out: dict[str, dict[str, Any]] = {}
@@ -153,7 +155,24 @@ def instruments(
   for id, inst in committed.items():
     if id not in out:
       out[id] = {k: v for k, v in inst.items() if k != 'url'} | {'delisted': True}
+  _label(out)
   return dict(sorted(out.items()))
+
+
+def _label(out: dict[str, dict[str, Any]]) -> None:
+  """Label each Upside pair whose plain pair is in `out` too, in place; fail on other twins."""
+  for id, inst in list(out.items()):
+    base, _, quote = id.partition('/')
+    if base.endswith(UPSIDE) and f'{base.removesuffix(UPSIDE)}/{quote}' in out:
+      tail = {k: inst[k] for k in ('delisted', 'url') if k in inst}
+      out[id] = {k: v for k, v in inst.items() if k not in tail and k != 'label'} | {'label': 'Upside'} | tail
+  twins: dict[tuple, list[str]] = {}
+  for id, inst in out.items():
+    if not inst.get('delisted'):
+      twins.setdefault((inst['base'], inst['quote']), []).append(id)
+  same = [ids for ids in twins.values() if len(ids) - len({out[id].get('label') for id in ids}) > 0]
+  if same:
+    raise ValueError('Veranta lists pairs that read the same (same base and quote):\n' + '\n'.join(f'  {", ".join(ids)}' for ids in same))
 
 
 def render(items: Mapping[str, Any]) -> str:

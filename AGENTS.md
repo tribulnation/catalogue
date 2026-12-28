@@ -351,7 +351,8 @@ Base and quote assets come from `data/asset_translations/veranta.json` (ticker w
 `Equity.US.SPY` is `US500`, `Equity.US.SKHY` is `SK HYNIX`) and its price, never by
 ticker alone: `DASH` and `STX` are DoorDash and Seagate there, not the coins. The
 `_UPSIDE` pairs are zero-fee twins of the plain pair on the same oracle and stay their
-own instruments. Pairs quoted in something other than USD (`USD/JPY`, the Korea Exchange
+own instruments, with `label: "Upside"` where the plain pair is listed too (see
+"Instrument labels"). Pairs quoted in something other than USD (`USD/JPY`, the Korea Exchange
 stocks in KRW) are `quanto: true`: P&L is size x price move, paid in USDC. A pair the
 API stops listing, or puts in close-only mode, stays marked `delisted` (no `url`).
 `lib/tests/test_veranta.py` fails CI when the committed file differs from what the
