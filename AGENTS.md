@@ -314,16 +314,25 @@ check, which fails the run when it disagrees.
 
 `data/instruments/perpetual/gmx.json` holds two sets:
 
-- `<chain>-<short>:<symbol>`, e.g. `arbitrum-usdc:SOL/USD [SOL-USDC]`: one instrument per
-  perpetual pool, as the SDK names it, on every chain where GMX v2 serves its API publicly
-  (Arbitrum, Avalanche, MegaETH). The exchange is the chain and the pool's short token (the
-  last symbol in the brackets, lower-cased: `arbitrum-usdg`, `avalanche-xaut0`,
-  `megaeth-usdm`), as gTrade's is the chain and the collateral vault. Swap-only pools are
-  left out. `scripts/gmx.py` generates them from GMX's API
+- `<chain>-<short>:<market token address>`, e.g.
+  `arbitrum-usdc:0x09400D9DB990D5ed3f35D7be61DfAEB900Af03C9` (GMX's `SOL/USD [SOL-USDC]`): one
+  instrument per perpetual pool, on every chain where GMX v2 serves its API publicly
+  (Arbitrum, Avalanche, MegaETH). The address is GMX's own id for the pool, EIP-55
+  checksummed; GMX's display name is not used, since it differs between GMX's APIs
+  (`[BTC-USDC]` on gmxapi.io, `[WBTC.b-USDC]` on gmxinfra). The exchange is the chain and the
+  pool's short token (the last symbol in the brackets, lower-cased: `arbitrum-usdg`,
+  `avalanche-xaut0`, `megaeth-usdm`), as gTrade's is the chain and the collateral vault.
+  Swap-only pools are left out. `scripts/gmx.py` generates them from GMX's API
   (`https://<chain>.gmxapi.io/v1/markets`), recorded in `scripts/gmx_fixture.json`; do not
-  edit them by hand. `lib/tests/test_gmx.py` fails when the file differs from what the
-  fixture gives.
+  edit them by hand, `url` included (the script writes it from GMX's names, which the id no
+  longer holds). `lib/tests/test_gmx.py` fails when the file differs from what the fixture
+  gives. The earlier ids by symbol (`arbitrum-usdc:SOL/USD [SOL-USDC]`) stay, delisted.
 - `SOL/USD`, with exchange `perp`: one per index, whatever the pool. The script leaves them alone.
+
+GMX's synthetic pools put a second pool on an index, backed by another asset's token
+(`SOL/USD [BTC-USDC]` beside `SOL/USD [SOL-USDC]`). The script labels the backed one by its
+long token's asset (`BACKED`: `BTC-backed`, `ETH-backed`; see "Instrument labels") and fails
+on any twin it cannot label.
 
 ```sh
 # re-record the API and rebuild the file

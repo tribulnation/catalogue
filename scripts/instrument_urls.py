@@ -236,22 +236,6 @@ def gtrade_url(id: str, instrument: Instrument, symbols: Symbols) -> str:
   return f'https://gains.trade/trading#{base.split("_")[0]}-{quote}'
 
 
-GMX_CHAIN_IDS = {'arbitrum': 42161, 'avalanche': 43114, 'megaeth': 4326}
-
-
-def gmx_url(id: str, instrument: Instrument, symbols: Symbols) -> str | None:
-  """`arbitrum-usdc:SOL/USD [BTC-USDC]` trades at `?market=SOL&pool=BTC-USDC&chainId=42161`,
-  the chain id from the exchange's chain (`avalanche-usdc:...` is 43114). The app knows
-  `kPEPE` as `PEPE`, and opens BTC/USD for a name it doesn't know. None for the ids that
-  name no pool (`SOL/USD`)."""
-  if '[' not in id:
-    return None
-  exchange, symbol = id.split(':', 1)
-  base, pool = symbol.removesuffix(']').split('/USD [')
-  chain = GMX_CHAIN_IDS[exchange.partition('-')[0]]
-  return f'https://app.gmx.io/trade/long?market={base.removeprefix("k")}&pool={pool}&chainId={chain}'
-
-
 def pionex_perpetual_url(id: str, instrument: Instrument, symbols: Symbols) -> str:
   """`BTC_USDT_PERP` trades at `/futures/BTC.PERP_USDT/Manual`."""
   base, quote, _ = id.split('_')
@@ -354,7 +338,6 @@ PERPETUAL_RULES: dict[str, Rule] = {
   'edgex': lambda id, inst, sym: f'https://pro.edgex.exchange/en-US/perpetuals/{id}',
   'extended': lambda id, inst, sym: f'https://app.extended.exchange/trade/{id}',
   'gate': lambda id, inst, sym: f'https://www.gate.com/futures/USDT/{id}',
-  'gmx': gmx_url,
   'gtrade': gtrade_url,
   'grvt': lambda id, inst, sym: 'https://grvt.io/exchange/perpetual/' + id.removesuffix('_Perp').replace('_', '-'),
   'htx': lambda id, inst, sym: f'https://www.htx.com/en-us/futures/linear_swap/exchange#contract_code={id}&contract_type=swap',

@@ -2,10 +2,21 @@
 """Generate GMX's per-pool markets in `data/instruments/perpetual/gmx.json`.
 
 A GMX market is one pool, and one asset can have several, each with its own open interest,
-liquidity and rates. So each pool is its own instrument, `<chain>-<short>:<symbol>` with GMX's
-own symbol, e.g. `arbitrum-usdc:SOL/USD [SOL-USDC]`, `arbitrum-usdc:SOL/USD [BTC-USDC]` and
-`arbitrum-sol:SOL/USD [SOL-SOL]`. Covered are the perpetual pools on every chain where GMX v2
-serves its API publicly: Arbitrum, Avalanche and MegaETH. Swap-only pools are left out.
+liquidity and rates. So each pool is its own instrument, `<exchange>:<market token address>`,
+e.g. `arbitrum-usdc:0x09400D9DB990D5ed3f35D7be61DfAEB900Af03C9` (GMX's `SOL/USD [SOL-USDC]`).
+The market token address is GMX's own id for the pool: the same on chain, on both of GMX's
+APIs and on its subgraph, while GMX's display name differs between its APIs
+(`BTC/USD [BTC-USDC]` on gmxapi.io, `[WBTC.b-USDC]` on gmxinfra). It is written EIP-55
+checksummed, as GMX's API returns it. Covered are the perpetual pools on every chain where
+GMX v2 serves its API publicly: Arbitrum, Avalanche and MegaETH. Swap-only pools are left out.
+
+The ids up to 2026-12-28 were `<exchange>:<symbol>` (`arbitrum-usdc:SOL/USD [SOL-USDC]`); they
+stay, delisted, since a published id is never removed.
+
+Where one exchange has two pools on one index (GMX's synthetic pools: `SOL/USD [BTC-USDC]`
+beside `SOL/USD [SOL-USDC]`), the pool backed by another asset's token gets a `label` from
+`BACKED` (`BTC-backed`, `ETH-backed`), by its long token's asset; the run fails on a twin it
+cannot label.
 
 The exchange is the chain and the pool's short token (the last symbol in the brackets,
 lower-cased), as gTrade's is the chain and the collateral vault: `arbitrum-usdc`,
@@ -53,8 +64,8 @@ import sys
 from typing_extensions import Any, Mapping
 import urllib.request
 
-from instrument_urls import gmx_url
 from maintenance import generators
+from tribulnation.catalogue.data.eip55 import is_checksummed
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / 'data'
@@ -66,6 +77,13 @@ CHAINS = ('arbitrum', 'avalanche', 'megaeth')
 """The chains GMX v2 serves publicly; each has `https://<chain>.gmxapi.io/v1`."""
 OWNED = re.compile(rf'^({"|".join(CHAINS)})-')
 """The exchanges this script writes; anything else in the file (`perp`) is left alone."""
+CHAIN_IDS = {'arbitrum': 42161, 'avalanche': 43114, 'megaeth': 4326}
+"""EVM chain id per chain, for the app's trade page."""
+
+BACKED = {'wrapped-bitcoin': ('BTC-backed', 'bitcoin'), 'wrapped-ether': ('ETH-backed', 'ethereum')}
+"""Long token asset -> (label, the index it is the plain pool of). A pool whose long token is one of
+these on another index is a synthetic pool backed by that token, labelled to tell it from the plain
+pool on the same exchange."""
 
 ASSETS = {
   'arbitrum': {
@@ -221,7 +239,9 @@ def record(chain: str, markets: list[dict[str, Any]], config: list[dict[str, Any
     {
       'chain': chain,
       'symbol': row['symbol'],
+      'market': row['marketTokenAddress'],
       'index': row['indexTokenAddress'],
+      'long': row['longTokenAddress'],
       'short': row['shortTokenAddress'],
       'listed': row['isListed'] and row['marketTokenAddress'] not in disabled,
     }
@@ -241,6 +261,17 @@ def short_symbol(symbol: str) -> str:
 
 def exchange(row: Mapping[str, Any]) -> str:
   return f'{row["chain"]}-{short_symbol(row["symbol"]).lower()}'
+
+
+def instrument_id(row: Mapping[str, Any]) -> str:
+  return f'{exchange(row)}:{row["market"]}'
+
+
+def url(row: Mapping[str, Any]) -> str:
+  """`SOL/USD [BTC-USDC]` on Arbitrum trades at `?market=SOL&pool=BTC-USDC&chainId=42161`. The app
+  knows `kPEPE` as `PEPE`, and opens BTC/USD for a name it doesn't know."""
+  base, pool = row['symbol'].removesuffix(']').split('/USD [')
+  return f'https://app.gmx.io/trade/long?market={base.removeprefix("k")}&pool={pool}&chainId={CHAIN_IDS[row["chain"]]}'
 
 
 def _translations(chain: str) -> dict[str, str]:
@@ -271,8 +302,9 @@ def instruments(
 
   Raises `ValueError` for a market whose index token is not in `ASSETS` or whose short token
   has no asset translation, a short symbol that stands for two tokens on one chain (the
-  exchange would then mix two settlements), a symbol GMX gives to two pools of a chain, and
-  a symbol that now stands for another asset: ids are permanent.
+  exchange would then mix two settlements), a market address that is not EIP-55 checksummed
+  or that GMX gives to two pools of a chain, an id that now stands for another asset (ids are
+  permanent), and two pools of one exchange on one index that `BACKED` cannot tell apart.
   """
   if translations is None:
     translations = {chain: _translations(chain) for chain in {row['chain'] for row in fixture}}
@@ -300,12 +332,16 @@ def instruments(
   mixed = [f'  {name}: {", ".join(sorted(tokens))}' for name, tokens in sorted(shorts.items()) if len(tokens) > 1]
   if mixed:
     raise ValueError('GMX gives one short symbol to several tokens, so the exchange would mix settlements:\n' + '\n'.join(mixed))
+  unchecksummed = [f'  {row["chain"]} {row["symbol"]}: {row["market"]}' for row in fixture if not is_checksummed(row['market'])]
+  if unchecksummed:
+    raise ValueError('GMX market addresses that are not EIP-55 checksummed:\n' + '\n'.join(unchecksummed))
+  ids = [instrument_id(row) for row in fixture]
+  if repeated := sorted({f'{row["chain"]} at {row["market"]}' for row, id in zip(fixture, ids) if ids.count(id) > 1}):
+    raise ValueError(f'GMX lists two pools on {", ".join(repeated)}')
+  labels = _labels(fixture, translations)
   out: dict[str, dict[str, Any]] = {}
-  for row in fixture:
+  for row, id in zip(fixture, ids):
     name = exchange(row)
-    id = f'{name}:{row["symbol"]}'
-    if id in out:
-      raise ValueError(f'GMX lists two pools on {row["chain"]} as {row["symbol"]}')
     settlement = translations[row['chain']][row['short'].lower()]
     instrument: dict[str, Any] = {
       'exchange': name, 'base': ASSETS[row['chain']][row['index']], 'quote': 'usd', 'settlement': settlement,
@@ -313,15 +349,40 @@ def instruments(
     if _peg_root(settlement) != 'usd':
       # P&L is kept in USD and paid in the short token at the oracle price.
       instrument['quanto'] = False
+    if id in labels:
+      instrument['label'] = labels[id]
     if id in committed and committed[id]['base'] != instrument['base']:
       raise ValueError(f'{id} is {committed[id]["base"]} in {FILE}, but GMX\'s index token is now {instrument["base"]}')
-    out[id] = instrument | ({'url': gmx_url(id, instrument, {})} if row['listed'] else {'delisted': True})
+    out[id] = instrument | ({'url': url(row)} if row['listed'] else {'delisted': True})
   for id, instrument in committed.items():
     if not OWNED.match(instrument['exchange']):
       out[id] = instrument
     elif id not in out:
       out[id] = {k: v for k, v in instrument.items() if k != 'url'} | {'delisted': True}
   return dict(sorted(out.items()))
+
+
+def _labels(fixture: list[dict[str, Any]], translations: Mapping[str, Mapping[str, str]]) -> dict[str, str]:
+  """Id -> label, for the pools of one exchange that share an index (twins): `BACKED` by the long token."""
+  twins: dict[tuple[str, str], list[dict[str, Any]]] = {}
+  for row in fixture:
+    twins.setdefault((exchange(row), ASSETS[row['chain']][row['index']]), []).append(row)
+  out: dict[str, str] = {}
+  unlabelled = []
+  for (name, base), rows in sorted(twins.items()):
+    if len(rows) == 1:
+      continue
+    group = {}
+    for row in rows:
+      label, plain = BACKED.get(translations[row['chain']].get(row['long'].lower(), ''), (None, None))
+      if label is not None and plain != base:
+        group[instrument_id(row)] = label
+    if len(rows) - len(group) > 1 or len(set(group.values())) < len(group):
+      unlabelled.append(f'  {name} {base}: {", ".join(row["symbol"] for row in rows)}')
+    out |= group
+  if unlabelled:
+    raise ValueError('GMX has pools on one exchange and index that read the same; label them in BACKED in scripts/gmx.py:\n' + '\n'.join(unlabelled))
+  return out
 
 
 def render(items: Mapping[str, Any]) -> str:
@@ -334,7 +395,7 @@ CHECKS = ('stale-listing', 'delisted-live', 'untranslated-market')
 
 def findings(fixture: list[dict[str, Any]], old: Mapping[str, Any], new: Mapping[str, Any]) -> list[dict]:
   """The markets added, and those whose `delisted` flag changed, as maintenance findings."""
-  returned = {f'{exchange(row)}:{row["symbol"]}' for row in fixture}
+  returned = {instrument_id(row) for row in fixture}
   out = []
   for id, instrument in new.items():
     name = instrument['exchange']
