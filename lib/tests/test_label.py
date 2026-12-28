@@ -42,8 +42,12 @@ class LabelValidationTest(unittest.TestCase):
     """Twins without any label are not (yet) an error."""
     self.assertEqual(errors({'a': SOL, 'b': SOL}), [])
 
-  def test_delisted_twin_counts(self):
-    self.assertEqual(errors({'a': {**SOL, 'delisted': True}, 'b': {**SOL, 'label': 'X'}}), [])
+  def test_delisted_twin_does_not_count_for_a_listed_label(self):
+    """A re-keyed venue leaves every old id delisted beside its new one: that is no twin."""
+    self.assertEqual(len(errors({'a': {**SOL, 'delisted': True}, 'b': {**SOL, 'label': 'X'}})), 1)
+
+  def test_delisted_label_beside_any_twin(self):
+    self.assertEqual(errors({'a': SOL, 'b': {**SOL, 'label': 'X', 'delisted': True}}), [])
 
   def test_delisted_twins_need_no_label(self):
     """A re-keyed venue leaves its old ids delisted beside the new ones; only listed twins must differ."""

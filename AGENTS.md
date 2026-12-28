@@ -77,8 +77,10 @@ short tag (1 to 16 characters) shown beside the pair, e.g. GMX's `SOL/USD` pool 
 BTC (`BTC-backed`) beside the SOL-backed one, gTrade's `Degen` pairs, Veranta's `Upside`
 pairs. It is not a name and never replaces the pair.
 
-Validation allows a label only on an instrument that has a twin (a delisted twin counts:
-history still shows it), and requires the labels of a twin group's listed members to be
+Validation allows a label on a listed instrument only beside a listed twin (a delisted twin
+does not count: a venue that re-keys its markets leaves every old id delisted beside its new
+one, which would let a label sit on any re-keyed market; a delisted instrument keeps its label
+beside any twin), and requires the labels of a twin group's listed members to be
 distinct, with at most one of them left without (the plain one). Delisted members are not
 held to that, since a venue whose ids changed leaves the old ones delisted beside the new.
 It does not yet require every twin group to be labelled. Generated files set labels in
