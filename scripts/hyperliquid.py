@@ -195,6 +195,9 @@ def resolve(
   if gap > TOLERANCE:
     return None, f'{evidence}, beyond {TOLERANCE:.0%}'
   quote = QUOTE_BY_DEX.get(market.dex, QUOTE)
+  if base == quote:
+    # A USD-based FX market (xyz:JPY is USD/JPY) quotes in the other currency: a person maps it.
+    return None, f'{evidence}, base is the dex quote {quote}: map by hand'
   instrument = {'exchange': market.dex, 'base': base, 'quote': quote, 'settlement': settlement}
   if market.delisted:
     instrument['delisted'] = True
