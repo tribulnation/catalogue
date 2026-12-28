@@ -43,6 +43,11 @@ class GatesTest(unittest.TestCase):
       'exchange': 'para', 'base': 'ciena', 'quote': 'tether', 'settlement': 'usd-coin',
     }})
 
+  def test_xyz_candidate_is_quoted_in_usd(self):
+    """trade[XYZ]'s oracle is denominated in USD, not USDT."""
+    candidate = report({}, {'xyz:CIEN': market('xyz:CIEN', 243.94)}).candidates['xyz:CIEN']
+    self.assertEqual((candidate['quote'], candidate['settlement']), ('usd', 'usd-coin'))
+
   def test_unopened_candidate_is_delisted(self):
     venue = {'km:CIEN': market('km:CIEN', 240.0, delisted=True, collateral=360)}
     candidate = report({}, venue).candidates['km:CIEN']
