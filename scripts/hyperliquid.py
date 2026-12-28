@@ -49,7 +49,8 @@ person to resolve under AGENTS.md:
 4. The dex's collateral token is in `data/asset_translations/hyperliquid.json`.
 
 Candidates get `quote: tether` (AGENTS.md: Hyperliquid perpetuals are quoted in USDT,
-with HYPE and PURR the documented exceptions), `settlement` from the dex collateral,
+with HYPE and PURR the documented exceptions), or the dex's own index currency where
+`QUOTE_BY_DEX` names one (`xyz`: USD), `settlement` from the dex collateral,
 `exchange` the dex prefix (`""` on the main dex) and `delisted: true` when the venue
 says so.
 """
@@ -70,6 +71,10 @@ ROOT = Path(__file__).resolve().parent.parent
 TOLERANCE = 0.03
 """Largest relative gap between the venue mark and the reference price for a candidate."""
 QUOTE = 'tether'
+QUOTE_BY_DEX = {'xyz': 'usd'}
+"""HIP-3 dexes whose oracle is in another currency than USDT. trade[XYZ] (`xyz`): "the
+oracle is denominated in USD and no USDC/USD conversion is applied"
+(https://docs.trade.xyz/perpetuals); its Asian stocks are converted to USD."""
 YAHOO = 'https://query1.finance.yahoo.com/v8/finance/chart/{}?range=1d&interval=1d'
 HYPEREVM = 'https://rpc.hyperliquid.xyz/evm'
 WATCH = ROOT / 'scripts/hyperliquid_watch.json'
@@ -189,7 +194,11 @@ def resolve(
   evidence = f'{base}: mark {market.mark:g} vs {source} {reference:g} ({gap:.1%})'
   if gap > TOLERANCE:
     return None, f'{evidence}, beyond {TOLERANCE:.0%}'
-  instrument = {'exchange': market.dex, 'base': base, 'quote': QUOTE, 'settlement': settlement}
+  quote = QUOTE_BY_DEX.get(market.dex, QUOTE)
+  if base == quote:
+    # A USD-based FX market (xyz:JPY is USD/JPY) quotes in the other currency: a person maps it.
+    return None, f'{evidence}, base is the dex quote {quote}: map by hand'
+  instrument = {'exchange': market.dex, 'base': base, 'quote': quote, 'settlement': settlement}
   if market.delisted:
     instrument['delisted'] = True
   return instrument, evidence

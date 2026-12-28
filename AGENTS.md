@@ -126,7 +126,9 @@ HIP-3 dex's own collateral) while the index is not USDC:
   `south-korean-won` with `quanto`). Check `priceOracleInfo` (docs/sdk-native-market-ids.md, "Lighter index sources") and the
   [market specifications](https://docs.lighter.xyz/trading/real-world-assets-rwas/market-specifications).
 - Hyperliquid: `quote: tether` (HYPE and PURR are the documented USDC
-  exceptions).
+  exceptions). The HIP-3 dex `xyz` (trade[XYZ]) prices in USD: `quote: usd`
+  (`xyz:JPY`, USD/JPY, is `japanese-yen` with `quanto`). See
+  docs/sdk-native-market-ids.md, "Hyperliquid quote exceptions".
 
 `scripts/check_perp_quotes.py` (run in CI through `lib/tests/test_perp_quotes.py`) fails on any Lighter or Hyperliquid
 perpetual with `quote: usd-coin` that `scripts/perp_quote_exceptions.json` does

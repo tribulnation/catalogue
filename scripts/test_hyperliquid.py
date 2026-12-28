@@ -1,7 +1,9 @@
 """The Hyperliquid generator's gates and flag sync, on small offline data."""
 
 import unittest
+from unittest import mock
 
+import hyperliquid
 from hyperliquid import Market, build_report, sync_flags, watch
 
 
@@ -42,6 +44,17 @@ class GatesTest(unittest.TestCase):
     self.assertEqual(result.candidates, {'para:CIEN': {
       'exchange': 'para', 'base': 'ciena', 'quote': 'tether', 'settlement': 'usd-coin',
     }})
+
+  def test_xyz_candidate_is_quoted_in_usd(self):
+    """trade[XYZ]'s oracle is denominated in USD, not USDT."""
+    candidate = report({}, {'xyz:CIEN': market('xyz:CIEN', 243.94)}).candidates['xyz:CIEN']
+    self.assertEqual((candidate['quote'], candidate['settlement']), ('usd', 'usd-coin'))
+
+  def test_xyz_usd_based_market_is_left_to_a_person(self):
+    """A base equal to the dex quote (USD/JPY on xyz) is never emitted as usd/usd."""
+    with mock.patch.dict(hyperliquid.QUOTE_BY_DEX, {'xyz': 'ciena'}):
+      result = report({}, {'xyz:CIEN': market('xyz:CIEN', 243.94)})
+    self.assertNotIn('xyz:CIEN', result.candidates)
 
   def test_unopened_candidate_is_delisted(self):
     venue = {'km:CIEN': market('km:CIEN', 240.0, delisted=True, collateral=360)}

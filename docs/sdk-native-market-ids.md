@@ -56,8 +56,21 @@ USDC, while retaining native `*-USD` market names; its perpetual `quote` is USD
 
 The standard HYPE and PURR perpetuals now use `quote: usd-coin`, as specified by
 [Hyperliquid](https://hyperliquid.gitbook.io/hyperliquid-docs/trading/contract-specifications).
-Their settlement remains USDC. Other native perpetuals retain their USDT quote;
-builder-deployed markets are unchanged pending independent denomination checks.
+Their settlement remains USDC. Other native perpetuals retain their USDT quote.
+
+The HIP-3 dex `xyz` (trade[XYZ]) carries `quote: usd`, `settlement: usd-coin`. Its
+documentation states the denomination: the perpetuals "are linear contracts margined
+and settled in USDC. Because the oracle is denominated in USD and no USDC/USD
+conversion is applied, economic exposure is quanto"
+([Perpetuals](https://docs.trade.xyz/perpetuals)), and its Korean, Japanese, Hong
+Kong and Chinese stocks are converted "into USD pricing" (e.g.
+[Korea](https://docs.trade.xyz/perpetuals/markets/stocks/korea)): `xyz:SMSN` marks
+about 130, not Samsung's KRW share price. The recorded index agrees: on 2026-12-28,
+08:50 to 09:30 UTC, `xyz:EUR` read a median +2.6 bps against Kraken `EURUSD` and
+-7.5 bps against Binance `EURUSDT`. USDC is held at par, as on dYdX, so `quanto` is
+not set. `xyz:JPY` prints USD/JPY and stays `base: usd`, `quote: japanese-yen` with
+`quanto`. The other builder-deployed dexes keep `quote: tether` pending their own
+denomination checks.
 
 ## Perpetual quote is the index currency
 

@@ -83,6 +83,14 @@ class PerpetualForTest(unittest.TestCase):
     assert silver is not None
     self.assertEqual(silver.base, 'silver')
 
+  def test_hyperliquid_xyz_quotes_usd(self):
+    """trade[XYZ]'s oracle is in USD (its FX pairs too), settled in USDC; USD/JPY stays yen."""
+    eur = CATALOGUE.perpetual_for('hyperliquid', 'xyz:EUR')
+    jpy = CATALOGUE.perpetual_for('hyperliquid', 'xyz:JPY')
+    assert eur is not None and jpy is not None
+    self.assertEqual((eur.base, eur.quote, eur.settlement), ('euro', 'usd', 'usd-coin'))
+    self.assertEqual((jpy.base, jpy.quote), ('usd', 'japanese-yen'))
+
   def test_dydx(self):
     """dYdX perps are keyed by ticker."""
     btc = CATALOGUE.perpetual_for('dydx', 'BTC-USD')
