@@ -12,6 +12,7 @@ export type Instrument = {
 	quote?: string;
 	settlement?: string;
 	multiplier?: string | number;
+	label?: string;
 	name?: string;
 	asset?: string;
 	assets?: string[];

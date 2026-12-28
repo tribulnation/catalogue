@@ -43,6 +43,12 @@ class Perpetual(TypedDict):
   `false` means the venue converts `quote` P&L at the exchange rate. Only meaningful when `quote` and
   `settlement` are different currencies; required on stock perpetuals priced in a currency other than
   the settlement's."""
+  label: NotRequired[str]
+  """Short tag shown beside the pair, e.g. `BTC-backed`, `Degen`, `Upside`.
+
+  Set only where two instruments of one platform have the same exchange, base, quote, settlement and
+  multiplier and would otherwise read the same (GMX's SOL pool backed by BTC beside the SOL-backed one).
+  Not a name: the pair comes from base and quote."""
   delisted: NotRequired[bool]
   """Whether the instrument has been delisted"""
   url: NotRequired[str]

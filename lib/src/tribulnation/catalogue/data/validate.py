@@ -303,6 +303,47 @@ def perpetual_instruments(perpetual_instruments: Mapping[str, Mapping[str, Perpe
         errors.append(f'[PERPETUAL INSTRUMENT ERROR] Perpetual instrument "{id}" on "{platform}" has inexistent settlement asset "{settlement}"')
       errors.extend(_instrument_url_errors('PERPETUAL', platform, id, instrument))
       errors.extend(_quanto_errors(platform, id, instrument, assets))
+    errors.extend(_label_errors(platform, instruments))
+  return errors
+
+_LABEL_MAX = 16
+_label_pattern = _re.compile(r'^\S(?:[^\x00-\x1f\x7f]*\S)?$')
+
+def _label_errors(platform: str, instruments: Mapping[str, Perpetual]) -> list[str]:
+  """`label` tells apart twins: instruments of one platform with the same exchange, base, quote, settlement and multiplier.
+
+  A label is only allowed on an instrument that has a twin (a delisted one counts), and the labels of
+  the listed members of a twin group are distinct, with at most one of them left without. Delisted
+  members are not held to that: a venue that re-keys its markets leaves the old ids delisted beside
+  the new ones.
+  """
+  errors: list[str] = []
+  groups: dict[tuple, list[str]] = {}
+  for id, instrument in instruments.items():
+    key = (
+      instrument.get('exchange'), instrument['base'], instrument['quote'], instrument['settlement'],
+      str(instrument.get('multiplier', 1)),
+    )
+    groups.setdefault(key, []).append(id)
+  for ids in groups.values():
+    labels = [instruments[id].get('label') for id in ids]
+    for id, label in zip(ids, labels):
+      if label is None:
+        continue
+      where = f'Perpetual instrument "{id}" on "{platform}"'
+      if not isinstance(label, str) or len(label) > _LABEL_MAX or not _label_pattern.fullmatch(label):
+        errors.append(f'[PERPETUAL LABEL ERROR] {where} has label {label!r}; a label is 1 to {_LABEL_MAX} characters, without surrounding spaces or control characters')
+      elif len(ids) == 1:
+        errors.append(f'[PERPETUAL LABEL ERROR] {where} has label "{label}" but no twin (same exchange, base, quote, settlement and multiplier); a label only tells twins apart')
+    listed = [(id, label) for id, label in zip(ids, labels) if not instruments[id].get('delisted')]
+    if len(listed) < 2 or not any(label for _, label in listed):
+      continue
+    if (unlabelled := [id for id, label in listed if label is None])[1:]:
+      errors.append(f'[PERPETUAL LABEL ERROR] Perpetual instruments {", ".join(f"{id!r}" for id in unlabelled)} on "{platform}" are listed twins without a label; give all but one a label')
+    seen: dict[str, str] = {}
+    for id, label in listed:
+      if label is not None and (other := seen.setdefault(label, id)) != id:
+        errors.append(f'[PERPETUAL LABEL ERROR] Perpetual instruments "{other}" and "{id}" on "{platform}" are twins with the same label "{label}"')
   return errors
 
 def _peg_root(id: str, assets: Mapping[str, Asset]) -> str:

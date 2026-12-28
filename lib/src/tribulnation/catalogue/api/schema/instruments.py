@@ -57,6 +57,8 @@ class PerpetualInstrument(BaseModel):
   """Contract multiplier for the base asset"""
   quanto: bool | None = None
   """P&L accrues 1 settlement unit per quote price point (times size and multiplier), with no quote/settlement conversion"""
+  label: str | None = None
+  """Short tag shown beside the pair, only where twins would otherwise read the same"""
   exchange: str | None = None
   """Exchange sub-account identifier"""
   delisted: bool | None = None
