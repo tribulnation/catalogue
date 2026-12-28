@@ -299,7 +299,6 @@ SPOT_RULES: dict[str, Rule] = {
   'mexc': lambda id, inst, sym: 'https://www.mexc.com/exchange/{}_{}'.format(*sym.split('mexc', id, inst)),
   'nado': nado_spot_url,
   'okx': lambda id, inst, sym: f'https://www.okx.com/trade-spot/{id.lower()}',
-  'ondo-perps': lambda id, inst, sym: f'https://app.ondoperps.xyz/trade/spot/{id}',
   'pionex': lambda id, inst, sym: f'https://www.pionex.com/en/trade/{id}/Bot',
   'phemex': lambda id, inst, sym: f'https://phemex.com/spot/trade/{id.removeprefix("s")}',
   'whitebit': lambda id, inst, sym: f'https://whitebit.com/trade/{id}',
