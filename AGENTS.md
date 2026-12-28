@@ -332,6 +332,31 @@ by GMX's name for it (`/v1/tokens`) and its price, never by ticker alone.
 token list also has a `BTC`, which is wrapped Bitcoin. The `k` names are priced per 1 token,
 so they take no `multiplier`. A market is never removed, only marked `delisted`.
 
+### Veranta
+
+Veranta (formerly Avantis) has one exchange, `perp` (Base, USDC only), and one
+instrument per pair keyed by the venue's `FROM/TO` name (`BTC/USD`, `USD/JPY`,
+`005930/KRW`, `SK HYNIX/USD`). `data/instruments/perpetual/veranta.json` is generated;
+do not edit it by hand. `scripts/veranta.py` builds it from
+`https://prod-api.veranta.xyz/data/v2/trading`, recorded in
+`scripts/veranta_fixture.json`.
+
+```sh
+# re-record the API and rebuild the file
+PYTHONPATH=lib/src .venv/bin/python scripts/veranta.py --refresh
+```
+
+Base and quote assets come from `data/asset_translations/veranta.json` (ticker without
+`_UPSIDE` -> asset id). Map a new ticker by its oracle feed (`feed.attributes.symbol`:
+`Equity.US.SPY` is `US500`, `Equity.US.SKHY` is `SK HYNIX`) and its price, never by
+ticker alone: `DASH` and `STX` are DoorDash and Seagate there, not the coins. The
+`_UPSIDE` pairs are zero-fee twins of the plain pair on the same oracle and stay their
+own instruments. Pairs quoted in something other than USD (`USD/JPY`, the Korea Exchange
+stocks in KRW) are `quanto: true`: P&L converts at the rate locked at open. A pair the
+API stops listing, or puts in close-only mode, stays marked `delisted` (no `url`).
+`lib/tests/test_veranta.py` fails CI when the committed file differs from what the
+fixture gives.
+
 ### Hyperliquid
 
 Perpetual instrument IDs use Hyperliquid's `coin` name from the `meta` response. Enumerate perpetual markets with:

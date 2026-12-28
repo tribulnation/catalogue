@@ -16,6 +16,8 @@ import argparse
 import json
 import re
 from pathlib import Path
+from urllib.parse import quote
+
 from typing_extensions import Callable, Mapping
 
 Instrument = Mapping[str, object]
@@ -246,6 +248,12 @@ def gmx_url(id: str, instrument: Instrument, symbols: Symbols) -> str | None:
   return f'https://app.gmx.io/trade/long?market={base.removeprefix("k")}&pool={pool}&chainId=42161'
 
 
+def veranta_url(id: str, instrument: Instrument, symbols: Symbols) -> str:
+  """`BTC/USD` trades at `/trade?asset=BTC-USD`; the Upside twin `ETH_UPSIDE/USD` at
+  `?asset=ETH_UPSIDE-USD`, and `SK HYNIX/USD` with its space encoded (`SK%20HYNIX-USD`)."""
+  return 'https://www.veranta.xyz/trade?asset=' + quote(id.replace('/', '-'))
+
+
 def pionex_perpetual_url(id: str, instrument: Instrument, symbols: Symbols) -> str:
   """`BTC_USDT_PERP` trades at `/futures/BTC.PERP_USDT/Manual`."""
   base, quote, _ = id.split('_')
@@ -350,6 +358,7 @@ PERPETUAL_RULES: dict[str, Rule] = {
   'gate': lambda id, inst, sym: f'https://www.gate.com/futures/USDT/{id}',
   'gmx': gmx_url,
   'gtrade': gtrade_url,
+  'veranta': veranta_url,
   'grvt': lambda id, inst, sym: 'https://grvt.io/exchange/perpetual/' + id.removesuffix('_Perp').replace('_', '-'),
   'htx': lambda id, inst, sym: f'https://www.htx.com/en-us/futures/linear_swap/exchange#contract_code={id}&contract_type=swap',
   'hyperliquid': lambda id, inst, sym: f'https://app.hyperliquid.xyz/trade/{id}',

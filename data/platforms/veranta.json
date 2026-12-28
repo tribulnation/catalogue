@@ -1,0 +1,13 @@
+{
+  "display_name": "Veranta",
+  "kind": "dex",
+  "about": {
+    "en": "Veranta (formerly Avantis) is a decentralized perpetuals exchange on Base: leveraged trading on crypto, forex, metals, oil, US equities and indices, and Korean equities, with USDC as the only collateral. There is no order book; trades fill against the platform's USDC liquidity vault at a Pyth Pro oracle price plus a spread, and positions pay funding and a borrow fee per side. Its \"Upside\" markets are twins of the crypto majors with no opening or closing fee that take a share of the profit on winning closes instead."
+  },
+  "urls": {
+    "Website": "https://www.veranta.xyz/",
+    "Documentation": "https://docs.veranta.xyz/",
+    "Trading Interface": "https://www.veranta.xyz/trade"
+  },
+  "icon": "icons/platform/veranta.svg"
+}
