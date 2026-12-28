@@ -322,6 +322,12 @@ check, which fails the run when it disagrees.
   (`[BTC-USDC]` on gmxapi.io, `[WBTC.b-USDC]` on gmxinfra). The exchange is the chain and the
   pool's short token (the last symbol in the brackets, lower-cased: `arbitrum-usdg`,
   `avalanche-xaut0`, `megaeth-usdm`), as gTrade's is the chain and the collateral vault.
+  The id repeats the exchange in front of the address, as every chain-vault venue's id does
+  (gTrade's `arbitrum-usdc:BTC/USD`): consumers key a market by `<platform>:<exchange>` and the
+  id together, and the prefix keeps ids unique across chains and readable in logs. The cost:
+  if GMX renamed a pool's short token, that pool's exchange and id would change with its
+  address unchanged, and the old id would have to stay delisted beside the new one, as the
+  symbol ids below do.
   Swap-only pools are left out. `scripts/gmx.py` generates them from GMX's API
   (`https://<chain>.gmxapi.io/v1/markets`), recorded in `scripts/gmx_fixture.json`; do not
   edit them by hand, `url` included (the script writes it from GMX's names, which the id no
