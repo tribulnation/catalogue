@@ -54,7 +54,7 @@ print(catalogue.perpetual_for('hyperliquid', 'kPEPE'))
 ```
 bitcoin
 bnb-chain
-PerpetualInstrument(platform='hyperliquid', id='kPEPE', base='pepe', quote='tether', settlement='usd-coin', multiplier=Decimal('1000'), delisted=False, quanto=None)
+PerpetualInstrument(platform='hyperliquid', id='kPEPE', base='pepe', quote='tether', settlement='usd-coin', multiplier=Decimal('1000'), delisted=False, quanto=None, label=None)
 ```
 
 ---

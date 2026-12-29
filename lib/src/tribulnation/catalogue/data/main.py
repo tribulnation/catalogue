@@ -61,6 +61,8 @@ class PerpetualInstrument:
   `False`: the venue converts `quote` P&L to `settlement` at the exchange rate.
   `None`: not stated. Always the case when `quote` and `settlement` are the same currency (it makes no
   difference there); on a non-stock perp with different currencies (e.g. an unverified FX perp) it means unknown."""
+  label: str | None = None
+  """Short tag shown beside the pair where the venue has twins that would otherwise read the same, e.g. `BTC-backed`"""
 
 
 @dataclass(frozen=True)
@@ -262,6 +264,7 @@ class Catalogue:
       multiplier=Decimal(instrument.get('multiplier', 1)),
       delisted=instrument.get('delisted', False),
       quanto=instrument.get('quanto'),
+      label=instrument.get('label'),
     )
 
   def debt_for(self, platform: str, raw_id: str) -> DebtInstrument | None:

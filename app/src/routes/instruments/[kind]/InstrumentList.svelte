@@ -112,6 +112,7 @@
 					<tr>
 						<td class="mono">
 							{#if inst.url}<a href={inst.url} target="_blank" rel="noopener noreferrer">{inst.id}</a>{:else}{inst.id}{/if}
+							{#if inst.label}<span class="label-tag">{inst.label}</span>{/if}
 							{#if inst.delisted}<span class="delisted-badge">Delisted</span>{/if}
 						</td>
 						<td><a href={`/assets/${inst.base}`}>{inst.base}</a></td>
@@ -272,6 +273,20 @@
 	}
 
 	.asset-tag:hover { color: #c4c2ff; text-decoration: none; }
+	.label-tag {
+		display: inline-block;
+		margin-left: 0.5rem;
+		padding: 0.15rem 0.4rem;
+		border: 1px solid #2a2a40;
+		border-radius: 4px;
+		background: #1a1a28;
+		color: #a5a3ff;
+		font-family: sans-serif;
+		font-size: 0.7rem;
+		line-height: 1.2;
+		vertical-align: middle;
+	}
+
 	.delisted-badge {
 		display: inline-block;
 		margin-left: 0.5rem;

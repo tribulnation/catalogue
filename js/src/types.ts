@@ -76,6 +76,8 @@ export type PerpetualInstrument = {
   multiplier?: number
   /** P&L accrues 1 settlement unit per quote price point (times size and multiplier), with no quote/settlement conversion */
   quanto?: boolean
+  /** Short tag shown beside the pair, only where twins (same exchange, base, quote, settlement, multiplier) would otherwise read the same, e.g. `BTC-backed` */
+  label?: string
   exchange?: string
   delisted?: boolean
   url?: string
