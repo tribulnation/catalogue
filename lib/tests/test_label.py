@@ -51,7 +51,7 @@ class LabelValidationTest(unittest.TestCase):
 
   def test_delisted_twins_need_no_label(self):
     """A re-keyed venue leaves its old ids delisted beside the new ones; only listed twins must differ."""
-    old = {**SOL, 'delisted': True}
+    old: Perpetual = {**SOL, 'delisted': True}
     self.assertEqual(errors({'old1': old, 'old2': old, 'a': SOL, 'b': {**SOL, 'label': 'X'}}), [])
 
   def test_shape(self):
