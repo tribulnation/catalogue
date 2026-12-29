@@ -1,0 +1,21 @@
+{
+  "id": "sol-wormhole",
+  "display_name": "SOL (Wormhole)",
+  "symbol": "SOL",
+  "category": "crypto",
+  "about": {
+    "en": "SOL (Wormhole) is SOL locked on Solana and minted as an ERC-20 on other chains by the Wormhole token bridge, so it is Wormhole's claim on SOL rather than SOL itself. Its Arbitrum contract is 0x2bcC6D6CdBbDC0a4071e48bb3B969b06B3330c07 (symbol SOL, name Wrapped SOL, 9 decimals); GMX names it Wrapped SOL (Wormhole) and uses it as the collateral of its SOL/USD [SOL-SOL] pool."
+  },
+  "urls": {
+    "Website": "https://wormhole.com/"
+  },
+  "external": {
+    "coingecko": "sol-wormhole"
+  },
+  "pegged_to": {
+    "asset": "solana"
+  },
+  "tags": [
+    "Bridge"
+  ]
+}

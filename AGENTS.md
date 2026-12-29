@@ -314,23 +314,48 @@ check, which fails the run when it disagrees.
 
 `data/instruments/perpetual/gmx.json` holds two sets:
 
-- `arbitrum-usdc:SOL/USD [SOL-USDC]`: one instrument per pool, as the SDK names it, for the
-  perpetuals on Arbitrum whose short token is native USDC. `scripts/gmx.py` generates them
-  from GMX's API (`https://arbitrum.gmxapi.io/v1/markets`), recorded in
-  `scripts/gmx_fixture.json`; do not edit them by hand. `lib/tests/test_gmx.py` fails when
-  the file differs from what the fixture gives.
+- `<chain>-<short>:<market token address>`, e.g.
+  `arbitrum-usdc:0x09400D9DB990D5ed3f35D7be61DfAEB900Af03C9` (GMX's `SOL/USD [SOL-USDC]`): one
+  instrument per perpetual pool, on every chain where GMX v2 serves its API publicly
+  (Arbitrum, Avalanche, MegaETH). The address is GMX's own id for the pool, EIP-55
+  checksummed; GMX's display name is not used, since it differs between GMX's APIs
+  (`[BTC-USDC]` on gmxapi.io, `[WBTC.b-USDC]` on gmxinfra). The exchange is the chain and the
+  pool's short token (the last symbol in the brackets, lower-cased: `arbitrum-usdg`,
+  `avalanche-xaut0`, `megaeth-usdm`), as gTrade's is the chain and the collateral vault.
+  The id repeats the exchange in front of the address, as every chain-vault venue's id does
+  (gTrade's `arbitrum-usdc:BTC/USD`): consumers key a market by `<platform>:<exchange>` and the
+  id together, and the prefix keeps ids unique across chains and readable in logs. The cost:
+  if GMX renamed a pool's short token, that pool's exchange and id would change with its
+  address unchanged, and the old id would have to stay delisted beside the new one, as the
+  symbol ids below do.
+  Swap-only pools are left out. `scripts/gmx.py` generates them from GMX's API
+  (`https://<chain>.gmxapi.io/v1/markets`), recorded in `scripts/gmx_fixture.json`; do not
+  edit them by hand, `url` included (the script writes it from GMX's names, which the id no
+  longer holds). `lib/tests/test_gmx.py` fails when the file differs from what the fixture
+  gives. The earlier ids by symbol (`arbitrum-usdc:SOL/USD [SOL-USDC]`) stay, delisted.
 - `SOL/USD`, with exchange `perp`: one per index, whatever the pool. The script leaves them alone.
+
+GMX's synthetic pools put a second pool on an index, backed by another asset's token
+(`SOL/USD [BTC-USDC]` beside `SOL/USD [SOL-USDC]`). The script labels the backed one by its
+long token's asset (`BACKED`: `BTC-backed`, `ETH-backed`; see "Instrument labels") and fails
+on any twin it cannot label.
 
 ```sh
 # re-record the API and rebuild the file
 PYTHONPATH=lib/src .venv/bin/python scripts/gmx.py --refresh
 ```
 
-A new index token fails the run until its address is in `ASSETS` in the script; identify it
-by GMX's name for it (`/v1/tokens`) and its price, never by ticker alone.
+A new index token fails the run until its address is in `ASSETS` (per chain) in the script;
+identify it by GMX's name for it (`/v1/tokens`) and its price, never by ticker alone.
+`settlement` is the short token's asset through the chain's asset translations
+(`data/asset_translations/<chain>.json`, by contract address, under "EVM addresses"); an
+unmapped short token fails the run, and so does a short symbol that names two tokens on one
+chain. `quanto` is `false` on a pool settled in a non-dollar token (WETH, BTC, SOL, XAUt0,
+...): GMX keeps a position's P&L in USD and pays it in the collateral at the oracle price.
 `data/asset_translations/gmx.json` only has the assets the SDK names (`USDC`, `WETH`): GMX's
 token list also has a `BTC`, which is wrapped Bitcoin. The `k` names are priced per 1 token,
 so they take no `multiplier`. A market is never removed, only marked `delisted`.
+GMX on Botanix is not covered: its API hosts did not answer on 2026-12-27.
 
 ### Hyperliquid
 
