@@ -16,12 +16,12 @@ import gtrade  # noqa: E402  # pyright: ignore[reportMissingImports]
 
 
 def chain(pairs: list[list], vaults: dict[str, list[str]], inactive: tuple[str, ...] = (),
-          trading_state: int = 0) -> dict:
+          trading_state: int = 0, groups: tuple[str, ...] = ('crypto',)) -> dict:
   """A minimal recorded chain: `pairs` as `[from, to, group, maxLeverage]`, each vault's
   open-interest caps; `inactive` names the collateral symbols the backend reports
   `isActive` false; `trading_state` 1 is a close-only chain."""
   return {
-    'refreshed': None, 'trading_state': trading_state, 'groups': ['crypto'], 'pairs': pairs,
+    'refreshed': None, 'trading_state': trading_state, 'groups': list(groups), 'pairs': pairs,
     'collaterals': [{'symbol': s, 'address': a, 'active': s not in inactive, 'pairs': rows} for (s, a), rows in
                     ((tuple(k.split('@')), v) for k, v in vaults.items())],
   }
@@ -30,7 +30,8 @@ def chain(pairs: list[list], vaults: dict[str, list[str]], inactive: tuple[str, 
 USDC = 'USDC@0xaf88d065e77c8cC2239327C5EDb3A432268e5831'
 WETH = 'WETH@0x82aF49447D8a07e3bd95BD0d56f35241523fBab1'
 DAI = 'DAI@0xDA10009cBd5D07dd0CeCc66161FC93D7c9000da1'
-TICKERS = {'BTC': 'bitcoin', 'BTCDEGEN': 'bitcoin', 'TSLA': 'tesla', 'USD': 'usd', 'JPY': 'japanese-yen'}
+TICKERS = {'BTC': 'bitcoin', 'BTCDEGEN': 'bitcoin', 'BTC1000': 'bitcoin', 'TSLA': 'tesla', 'USD': 'usd', 'JPY': 'japanese-yen'}
+GROUPS = ('crypto', 'crypto-degen-ladder', 'crypto-top-ladder', 'stocks')
 
 
 class GtradeTest(unittest.TestCase):
@@ -181,10 +182,35 @@ class GtradeTest(unittest.TestCase):
     self.assertIn('- ... and 1 more', gtrade.changes({}, {'a': {}, 'b': {}}, limit=1))
 
   def test_degen_pairs_are_separate_instruments(self):
-    """DEGEN pairs share the base asset but keep their own id (no schema field marks them)."""
+    """DEGEN pairs share the base asset, keep their own id and carry a label."""
     out = json.loads(gtrade.OUTPUT.read_text())
     degen = out['arbitrum-usdc:BTCDEGEN/USD']
     self.assertEqual(degen['base'], out['arbitrum-usdc:BTC/USD']['base'])
+    self.assertEqual((degen['label'], out['arbitrum-usdc:BTC1000/USD']['label']), ('Degen', '1000x'))
+    self.assertNotIn('label', out['arbitrum-usdc:BTC/USD'])
+
+  def test_twins_are_labelled_by_group(self):
+    """A Degen or 1000x pair is labelled where its vault also lists the plain pair, and only there."""
+    fx = {'arbitrum': chain(
+      [['BTC', 'USD', 0, 0], ['BTCDEGEN', 'USD', 1, 0], ['BTC1000', 'USD', 2, 0]],
+      {USDC: ['1', '1', '1'], WETH: ['0', '1', '0']}, groups=GROUPS,
+    )}
+    out = gtrade.instruments(fx, {}, TICKERS)
+    self.assertEqual({id: inst.get('label') for id, inst in out.items()}, {
+      'arbitrum-usdc:BTC/USD': None, 'arbitrum-usdc:BTC1000/USD': '1000x', 'arbitrum-usdc:BTCDEGEN/USD': 'Degen',
+      'arbitrum-weth:BTCDEGEN/USD': None,
+    })
+    self.assertEqual(list(out['arbitrum-usdc:BTCDEGEN/USD']), ['exchange', 'base', 'quote', 'settlement', 'label', 'url'])
+
+  def test_twin_in_an_unlabelled_group_fails(self):
+    fx = {'arbitrum': chain([['BTC', 'USD', 0, 0], ['BTCDEGEN', 'USD', 3, 0]], {USDC: ['1', '1']}, groups=GROUPS)}
+    with self.assertRaisesRegex(ValueError, r'arbitrum-usdc:BTCDEGEN/USD \(stocks\)'):
+      gtrade.instruments(fx, {}, TICKERS)
+
+  def test_committed_labels(self):
+    out = json.loads(gtrade.OUTPUT.read_text())
+    labels = [inst['label'] for inst in out.values() if 'label' in inst]
+    self.assertEqual((labels.count('Degen'), labels.count('1000x')), (39, 6))
 
 
 if __name__ == '__main__':

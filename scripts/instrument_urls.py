@@ -238,16 +238,6 @@ def gtrade_url(id: str, instrument: Instrument, symbols: Symbols) -> str:
   return f'https://gains.trade/trading#{base.split("_")[0]}-{quote}'
 
 
-def gmx_url(id: str, instrument: Instrument, symbols: Symbols) -> str | None:
-  """`arbitrum-usdc:SOL/USD [BTC-USDC]` trades at `?market=SOL&pool=BTC-USDC`. The app knows
-  `kPEPE` as `PEPE`, and opens BTC/USD for a name it doesn't know. None for the ids that
-  name no pool (`SOL/USD`)."""
-  if '[' not in id:
-    return None
-  base, pool = id.split(':', 1)[1].removesuffix(']').split('/USD [')
-  return f'https://app.gmx.io/trade/long?market={base.removeprefix("k")}&pool={pool}&chainId=42161'
-
-
 def veranta_url(id: str, instrument: Instrument, symbols: Symbols) -> str:
   """`BTC/USD` trades at `/trade?asset=BTC-USD`; the Upside twin `ETH_UPSIDE/USD` at
   `?asset=ETH_UPSIDE-USD`, and `SK HYNIX/USD` with its space encoded (`SK%20HYNIX-USD`)."""
@@ -307,7 +297,6 @@ SPOT_RULES: dict[str, Rule] = {
   'mexc': lambda id, inst, sym: 'https://www.mexc.com/exchange/{}_{}'.format(*sym.split('mexc', id, inst)),
   'nado': nado_spot_url,
   'okx': lambda id, inst, sym: f'https://www.okx.com/trade-spot/{id.lower()}',
-  'ondo-perps': lambda id, inst, sym: f'https://app.ondoperps.xyz/trade/spot/{id}',
   'pionex': lambda id, inst, sym: f'https://www.pionex.com/en/trade/{id}/Bot',
   'phemex': lambda id, inst, sym: f'https://phemex.com/spot/trade/{id.removeprefix("s")}',
   'whitebit': lambda id, inst, sym: f'https://whitebit.com/trade/{id}',
@@ -356,7 +345,6 @@ PERPETUAL_RULES: dict[str, Rule] = {
   'edgex': lambda id, inst, sym: f'https://pro.edgex.exchange/en-US/perpetuals/{id}',
   'extended': lambda id, inst, sym: f'https://app.extended.exchange/trade/{id}',
   'gate': lambda id, inst, sym: f'https://www.gate.com/futures/USDT/{id}',
-  'gmx': gmx_url,
   'gtrade': gtrade_url,
   'veranta': veranta_url,
   'grvt': lambda id, inst, sym: 'https://grvt.io/exchange/perpetual/' + id.removesuffix('_Perp').replace('_', '-'),

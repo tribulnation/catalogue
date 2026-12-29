@@ -2803,6 +2803,7 @@
     "base": "bnb",
     "quote": "usd",
     "settlement": "usd-coin",
+    "label": "Degen",
     "url": "https://gains.trade/trading#BNBDEGEN-USD"
   },
   "arbitrum-usdc:BONK/USD": {
@@ -2838,6 +2839,7 @@
     "base": "bitcoin",
     "quote": "usd",
     "settlement": "usd-coin",
+    "label": "1000x",
     "url": "https://gains.trade/trading#BTC1000-USD"
   },
   "arbitrum-usdc:BTCDEGEN/USD": {
@@ -2845,6 +2847,7 @@
     "base": "bitcoin",
     "quote": "usd",
     "settlement": "usd-coin",
+    "label": "Degen",
     "url": "https://gains.trade/trading#BTCDEGEN-USD"
   },
   "arbitrum-usdc:CAD/JPY": {
@@ -2965,6 +2968,7 @@
     "base": "dogecoin",
     "quote": "usd",
     "settlement": "usd-coin",
+    "label": "Degen",
     "url": "https://gains.trade/trading#DOGEDEGEN-USD"
   },
   "arbitrum-usdc:DOT/USD": {
@@ -3021,6 +3025,7 @@
     "base": "ethereum",
     "quote": "usd",
     "settlement": "usd-coin",
+    "label": "1000x",
     "url": "https://gains.trade/trading#ETH1000-USD"
   },
   "arbitrum-usdc:ETHDEGEN/USD": {
@@ -3028,6 +3033,7 @@
     "base": "ethereum",
     "quote": "usd",
     "settlement": "usd-coin",
+    "label": "Degen",
     "url": "https://gains.trade/trading#ETHDEGEN-USD"
   },
   "arbitrum-usdc:ETHFI/USD": {
@@ -3208,6 +3214,7 @@
     "base": "hyperliquid",
     "quote": "usd",
     "settlement": "usd-coin",
+    "label": "Degen",
     "url": "https://gains.trade/trading#HYPEDEGEN-USD"
   },
   "arbitrum-usdc:ICP/USD": {
@@ -3306,6 +3313,7 @@
     "base": "chainlink",
     "quote": "usd",
     "settlement": "usd-coin",
+    "label": "Degen",
     "delisted": true
   },
   "arbitrum-usdc:LIT/USD": {
@@ -3649,6 +3657,7 @@
     "base": "solana",
     "quote": "usd",
     "settlement": "usd-coin",
+    "label": "Degen",
     "url": "https://gains.trade/trading#SOLDEGEN-USD"
   },
   "arbitrum-usdc:SPCX/USD": {
@@ -3947,6 +3956,7 @@
     "base": "xrp",
     "quote": "usd",
     "settlement": "usd-coin",
+    "label": "Degen",
     "url": "https://gains.trade/trading#XRPDEGEN-USD"
   },
   "arbitrum-usdc:XTZ/USD": {
@@ -3968,6 +3978,7 @@
     "base": "zcash",
     "quote": "usd",
     "settlement": "usd-coin",
+    "label": "Degen",
     "delisted": true
   },
   "arbitrum-usdc:ZEN/USD": {
@@ -5502,6 +5513,7 @@
     "base": "bnb",
     "quote": "usd",
     "settlement": "bitcoin-usd-btcfi",
+    "label": "Degen",
     "url": "https://gains.trade/trading#BNBDEGEN-USD"
   },
   "base-btcusd:BONK/USD": {
@@ -5530,6 +5542,7 @@
     "base": "bitcoin",
     "quote": "usd",
     "settlement": "bitcoin-usd-btcfi",
+    "label": "Degen",
     "url": "https://gains.trade/trading#BTCDEGEN-USD"
   },
   "base-btcusd:CAD/JPY": {
@@ -5587,6 +5600,7 @@
     "base": "dogecoin",
     "quote": "usd",
     "settlement": "bitcoin-usd-btcfi",
+    "label": "Degen",
     "delisted": true
   },
   "base-btcusd:DOT/USD": {
@@ -5622,6 +5636,7 @@
     "base": "ethereum",
     "quote": "usd",
     "settlement": "bitcoin-usd-btcfi",
+    "label": "Degen",
     "url": "https://gains.trade/trading#ETHDEGEN-USD"
   },
   "base-btcusd:EUR/AUD": {
@@ -5844,6 +5859,7 @@
     "base": "chainlink",
     "quote": "usd",
     "settlement": "bitcoin-usd-btcfi",
+    "label": "Degen",
     "delisted": true
   },
   "base-btcusd:LIT/USD": {
@@ -6117,6 +6133,7 @@
     "base": "solana",
     "quote": "usd",
     "settlement": "bitcoin-usd-btcfi",
+    "label": "Degen",
     "delisted": true
   },
   "base-btcusd:SPCX/USD": {
@@ -6359,6 +6376,7 @@
     "base": "xrp",
     "quote": "usd",
     "settlement": "bitcoin-usd-btcfi",
+    "label": "Degen",
     "delisted": true
   },
   "base-btcusd:ZEC/USD": {
@@ -6373,6 +6391,7 @@
     "base": "zcash",
     "quote": "usd",
     "settlement": "bitcoin-usd-btcfi",
+    "label": "Degen",
     "delisted": true
   },
   "base-usdc:1INCH/USD": {
@@ -6578,6 +6597,7 @@
     "base": "bitcoin",
     "quote": "usd",
     "settlement": "usd-coin",
+    "label": "1000x",
     "url": "https://gains.trade/trading#BTC1000-USD"
   },
   "base-usdc:BTCDEGEN/USD": {
@@ -6585,6 +6605,7 @@
     "base": "bitcoin",
     "quote": "usd",
     "settlement": "usd-coin",
+    "label": "Degen",
     "url": "https://gains.trade/trading#BTCDEGEN-USD"
   },
   "base-usdc:CAD/JPY": {
@@ -6705,6 +6726,7 @@
     "base": "dogecoin",
     "quote": "usd",
     "settlement": "usd-coin",
+    "label": "Degen",
     "delisted": true
   },
   "base-usdc:DOT/USD": {
@@ -6761,6 +6783,7 @@
     "base": "ethereum",
     "quote": "usd",
     "settlement": "usd-coin",
+    "label": "1000x",
     "url": "https://gains.trade/trading#ETH1000-USD"
   },
   "base-usdc:ETHDEGEN/USD": {
@@ -6768,6 +6791,7 @@
     "base": "ethereum",
     "quote": "usd",
     "settlement": "usd-coin",
+    "label": "Degen",
     "url": "https://gains.trade/trading#ETHDEGEN-USD"
   },
   "base-usdc:ETHFI/USD": {
@@ -6948,6 +6972,7 @@
     "base": "hyperliquid",
     "quote": "usd",
     "settlement": "usd-coin",
+    "label": "Degen",
     "delisted": true
   },
   "base-usdc:ICP/USD": {
@@ -7046,6 +7071,7 @@
     "base": "chainlink",
     "quote": "usd",
     "settlement": "usd-coin",
+    "label": "Degen",
     "delisted": true
   },
   "base-usdc:LIT/USD": {
@@ -7382,6 +7408,7 @@
     "base": "solana",
     "quote": "usd",
     "settlement": "usd-coin",
+    "label": "Degen",
     "delisted": true
   },
   "base-usdc:SPCX/USD": {
@@ -7687,6 +7714,7 @@
     "base": "zcash",
     "quote": "usd",
     "settlement": "usd-coin",
+    "label": "Degen",
     "delisted": true
   },
   "base-usdc:ZEN/USD": {
@@ -7878,6 +7906,7 @@
     "base": "bnb",
     "quote": "usd",
     "settlement": "megausd",
+    "label": "Degen",
     "delisted": true
   },
   "megaeth-usdm:BONK/USD": {
@@ -7913,6 +7942,7 @@
     "base": "bitcoin",
     "quote": "usd",
     "settlement": "megausd",
+    "label": "Degen",
     "delisted": true
   },
   "megaeth-usdm:CAD/JPY": {
@@ -8033,6 +8063,7 @@
     "base": "dogecoin",
     "quote": "usd",
     "settlement": "megausd",
+    "label": "Degen",
     "delisted": true
   },
   "megaeth-usdm:DOT/USD": {
@@ -8089,6 +8120,7 @@
     "base": "ethereum",
     "quote": "usd",
     "settlement": "megausd",
+    "label": "Degen",
     "delisted": true
   },
   "megaeth-usdm:ETHFI/USD": {
@@ -8269,6 +8301,7 @@
     "base": "hyperliquid",
     "quote": "usd",
     "settlement": "megausd",
+    "label": "Degen",
     "delisted": true
   },
   "megaeth-usdm:ICP/USD": {
@@ -8367,6 +8400,7 @@
     "base": "chainlink",
     "quote": "usd",
     "settlement": "megausd",
+    "label": "Degen",
     "delisted": true
   },
   "megaeth-usdm:LIT/USD": {
@@ -8703,6 +8737,7 @@
     "base": "solana",
     "quote": "usd",
     "settlement": "megausd",
+    "label": "Degen",
     "delisted": true
   },
   "megaeth-usdm:SPCX/USD": {
@@ -8994,6 +9029,7 @@
     "base": "xrp",
     "quote": "usd",
     "settlement": "megausd",
+    "label": "Degen",
     "delisted": true
   },
   "megaeth-usdm:XTZ/USD": {
@@ -9015,6 +9051,7 @@
     "base": "zcash",
     "quote": "usd",
     "settlement": "megausd",
+    "label": "Degen",
     "delisted": true
   },
   "megaeth-usdm:ZEN/USD": {
@@ -10352,6 +10389,7 @@
     "base": "bitcoin",
     "quote": "usd",
     "settlement": "usd-coin",
+    "label": "1000x",
     "url": "https://gains.trade/trading#BTC1000-USD"
   },
   "polygon-usdc:BTCDEGEN/USD": {
@@ -10359,6 +10397,7 @@
     "base": "bitcoin",
     "quote": "usd",
     "settlement": "usd-coin",
+    "label": "Degen",
     "url": "https://gains.trade/trading#BTCDEGEN-USD"
   },
   "polygon-usdc:CAD/JPY": {
@@ -10472,6 +10511,7 @@
     "base": "dogecoin",
     "quote": "usd",
     "settlement": "usd-coin",
+    "label": "Degen",
     "url": "https://gains.trade/trading#DOGEDEGEN-USD"
   },
   "polygon-usdc:DOT/USD": {
@@ -10528,6 +10568,7 @@
     "base": "ethereum",
     "quote": "usd",
     "settlement": "usd-coin",
+    "label": "1000x",
     "url": "https://gains.trade/trading#ETH1000-USD"
   },
   "polygon-usdc:ETHDEGEN/USD": {
@@ -10535,6 +10576,7 @@
     "base": "ethereum",
     "quote": "usd",
     "settlement": "usd-coin",
+    "label": "Degen",
     "url": "https://gains.trade/trading#ETHDEGEN-USD"
   },
   "polygon-usdc:ETHFI/USD": {
@@ -10785,6 +10827,7 @@
     "base": "chainlink",
     "quote": "usd",
     "settlement": "usd-coin",
+    "label": "Degen",
     "url": "https://gains.trade/trading#LINKDEGEN-USD"
   },
   "polygon-usdc:LIT/USD": {
@@ -11093,6 +11136,7 @@
     "base": "solana",
     "quote": "usd",
     "settlement": "usd-coin",
+    "label": "Degen",
     "url": "https://gains.trade/trading#SOLDEGEN-USD"
   },
   "polygon-usdc:SPY/USD": {
@@ -11391,6 +11435,7 @@
     "base": "zcash",
     "quote": "usd",
     "settlement": "usd-coin",
+    "label": "Degen",
     "url": "https://gains.trade/trading#ZECDEGEN-USD"
   },
   "polygon-usdc:ZEN/USD": {
