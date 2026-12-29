@@ -3430,5 +3430,11 @@
     "quote": "tether",
     "settlement": "usd-coin",
     "url": "https://app.hyperliquid.xyz/trade/io:LMT"
+  },
+  "io:UVXY": {
+    "base": "proshares-ultra-vix-short-term-futures-etf",
+    "exchange": "io",
+    "quote": "tether",
+    "settlement": "usd-coin"
   }
 }
