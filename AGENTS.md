@@ -338,7 +338,9 @@ check, which fails the run when it disagrees.
   edit them by hand, `url` included (the script writes it from GMX's names, which the id no
   longer holds). `lib/tests/test_gmx.py` fails when the file differs from what the fixture
   gives. The earlier ids by symbol (`arbitrum-usdc:SOL/USD [SOL-USDC]`) stay, delisted.
-- `SOL/USD`, with exchange `perp`: one per index, whatever the pool. The script leaves them alone.
+- `SOL/USD`, with exchange `perp`: one per index, whatever the pool. Retired, all `delisted`:
+  the pool ids above replace them (the index had no single funding rate or open interest). They
+  stay so that old references resolve. The script leaves them alone.
 
 GMX's synthetic pools put a second pool on an index, backed by another asset's token
 (`SOL/USD [BTC-USDC]` beside `SOL/USD [SOL-USDC]`). The script labels the backed one by its

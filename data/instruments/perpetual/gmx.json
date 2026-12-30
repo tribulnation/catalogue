@@ -3,619 +3,722 @@
     "exchange": "perp",
     "base": "zero-gravity",
     "quote": "usd",
-    "settlement": "usd-coin"
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "AAVE/USD": {
     "exchange": "perp",
     "base": "aave",
     "quote": "usd",
-    "settlement": "usd-coin"
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "ADA/USD": {
     "exchange": "perp",
     "base": "cardano",
     "quote": "usd",
-    "settlement": "usd-coin"
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "AERO/USD": {
     "exchange": "perp",
     "base": "aerodrome",
     "quote": "usd",
-    "settlement": "usd-coin"
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "AIXBT/USD": {
     "exchange": "perp",
     "base": "aixbt",
     "quote": "usd",
-    "settlement": "usd-coin"
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "ALGO/USD": {
     "exchange": "perp",
     "base": "algorand",
     "quote": "usd",
-    "settlement": "usd-coin"
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "ANIME/USD": {
     "exchange": "perp",
     "base": "animecoin",
     "quote": "usd",
-    "settlement": "usd-coin"
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "APE/USD": {
     "exchange": "perp",
     "base": "apecoin",
     "quote": "usd",
-    "settlement": "usd-coin"
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "APT/USD": {
     "exchange": "perp",
     "base": "aptos",
     "quote": "usd",
-    "settlement": "usd-coin"
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "AR/USD": {
     "exchange": "perp",
     "base": "arweave",
     "quote": "usd",
-    "settlement": "usd-coin"
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "ARB/USD": {
     "exchange": "perp",
     "base": "arbitrum",
     "quote": "usd",
-    "settlement": "usd-coin"
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "ASTER/USD": {
     "exchange": "perp",
     "base": "aster",
     "quote": "usd",
-    "settlement": "usd-coin"
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "ATOM/USD": {
     "exchange": "perp",
     "base": "cosmos",
     "quote": "usd",
-    "settlement": "usd-coin"
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "AVAX/USD": {
     "exchange": "perp",
     "base": "avalanche",
     "quote": "usd",
-    "settlement": "usd-coin"
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "AVNT/USD": {
     "exchange": "perp",
     "base": "avantis",
     "quote": "usd",
-    "settlement": "usd-coin"
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "BCH/USD": {
     "exchange": "perp",
     "base": "bitcoin-cash",
     "quote": "usd",
-    "settlement": "usd-coin"
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "BERA/USD": {
     "exchange": "perp",
     "base": "berachain",
     "quote": "usd",
-    "settlement": "usd-coin"
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "BNB/USD": {
     "exchange": "perp",
     "base": "bnb",
     "quote": "usd",
-    "settlement": "usd-coin"
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "BONK/USD": {
     "exchange": "perp",
     "base": "bonk",
     "quote": "usd",
-    "settlement": "usd-coin"
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "BRENTOIL/USD": {
     "exchange": "perp",
     "base": "brent",
     "quote": "usd",
-    "settlement": "usd-coin"
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "BTC/USD": {
     "exchange": "perp",
     "base": "bitcoin",
     "quote": "usd",
-    "settlement": "usd-coin"
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "CAKE/USD": {
     "exchange": "perp",
     "base": "pancakeswap",
     "quote": "usd",
-    "settlement": "usd-coin"
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "CC/USD": {
     "exchange": "perp",
     "base": "canton",
     "quote": "usd",
-    "settlement": "usd-coin"
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "CHZ/USD": {
     "exchange": "perp",
     "base": "chiliz",
     "quote": "usd",
-    "settlement": "usd-coin"
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "CRO/USD": {
     "exchange": "perp",
     "base": "cronos",
     "quote": "usd",
-    "settlement": "usd-coin"
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "CRV/USD": {
     "exchange": "perp",
     "base": "curve-dao",
     "quote": "usd",
-    "settlement": "usd-coin"
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "CVX/USD": {
     "exchange": "perp",
     "base": "convex-finance",
     "quote": "usd",
-    "settlement": "usd-coin"
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "DASH/USD": {
     "exchange": "perp",
     "base": "dash",
     "quote": "usd",
-    "settlement": "usd-coin"
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "DOGE/USD": {
     "exchange": "perp",
     "base": "dogecoin",
     "quote": "usd",
-    "settlement": "usd-coin"
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "DOLO/USD": {
     "exchange": "perp",
     "base": "dolomite",
     "quote": "usd",
-    "settlement": "usd-coin"
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "DOT/USD": {
     "exchange": "perp",
     "base": "polkadot",
     "quote": "usd",
-    "settlement": "usd-coin"
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "DYDX/USD": {
     "exchange": "perp",
     "base": "dydx",
     "quote": "usd",
-    "settlement": "usd-coin"
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "EIGEN/USD": {
     "exchange": "perp",
     "base": "eigen-layer",
     "quote": "usd",
-    "settlement": "usd-coin"
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "ENA/USD": {
     "exchange": "perp",
     "base": "ethena",
     "quote": "usd",
-    "settlement": "usd-coin"
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "ETH/USD": {
     "exchange": "perp",
     "base": "ethereum",
     "quote": "usd",
-    "settlement": "usd-coin"
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "FARTCOIN/USD": {
     "exchange": "perp",
     "base": "fartcoin",
     "quote": "usd",
-    "settlement": "usd-coin"
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "FET/USD": {
     "exchange": "perp",
     "base": "fetch-ai",
     "quote": "usd",
-    "settlement": "usd-coin"
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "FIL/USD": {
     "exchange": "perp",
     "base": "filecoin",
     "quote": "usd",
-    "settlement": "usd-coin"
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "FLOKI/USD": {
     "exchange": "perp",
     "base": "floki",
     "quote": "usd",
-    "settlement": "usd-coin"
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "GMX/USD": {
     "exchange": "perp",
     "base": "gmx",
     "quote": "usd",
-    "settlement": "usd-coin"
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "GOLD/USD": {
     "exchange": "perp",
     "base": "gold",
     "quote": "usd",
-    "settlement": "usd-coin"
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "HBAR/USD": {
     "exchange": "perp",
     "base": "hedera",
     "quote": "usd",
-    "settlement": "usd-coin"
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "HYPE/USD": {
     "exchange": "perp",
     "base": "hyperliquid",
     "quote": "usd",
-    "settlement": "usd-coin"
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "ICP/USD": {
     "exchange": "perp",
     "base": "internet-computer",
     "quote": "usd",
-    "settlement": "usd-coin"
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "INJ/USD": {
     "exchange": "perp",
     "base": "injective",
     "quote": "usd",
-    "settlement": "usd-coin"
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "JTO/USD": {
     "exchange": "perp",
     "base": "jito",
     "quote": "usd",
-    "settlement": "usd-coin"
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "JUP/USD": {
     "exchange": "perp",
     "base": "jupiter",
     "quote": "usd",
-    "settlement": "usd-coin"
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "KAS/USD": {
     "exchange": "perp",
     "base": "kaspa",
     "quote": "usd",
-    "settlement": "usd-coin"
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "LDO/USD": {
     "exchange": "perp",
     "base": "lido-dao",
     "quote": "usd",
-    "settlement": "usd-coin"
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "LINEA/USD": {
     "exchange": "perp",
     "base": "linea",
     "quote": "usd",
-    "settlement": "usd-coin"
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "LINK/USD": {
     "exchange": "perp",
     "base": "chainlink",
     "quote": "usd",
-    "settlement": "usd-coin"
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "LIT/USD": {
     "exchange": "perp",
     "base": "lighter",
     "quote": "usd",
-    "settlement": "usd-coin"
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "LTC/USD": {
     "exchange": "perp",
     "base": "litecoin",
     "quote": "usd",
-    "settlement": "usd-coin"
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "MEGA/USD": {
     "exchange": "perp",
     "base": "megaeth",
     "quote": "usd",
-    "settlement": "usd-coin"
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "MET/USD": {
     "exchange": "perp",
     "base": "meteora",
     "quote": "usd",
-    "settlement": "usd-coin"
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "MNT/USD": {
     "exchange": "perp",
     "base": "mantle",
     "quote": "usd",
-    "settlement": "usd-coin"
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "MON/USD": {
     "exchange": "perp",
     "base": "monad",
     "quote": "usd",
-    "settlement": "usd-coin"
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "MOODENG/USD": {
     "exchange": "perp",
     "base": "moo-deng",
     "quote": "usd",
-    "settlement": "usd-coin"
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "MORPHO/USD": {
     "exchange": "perp",
     "base": "morpho",
     "quote": "usd",
-    "settlement": "usd-coin"
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "NATGAS/USD": {
     "exchange": "perp",
     "base": "natural-gas",
     "quote": "usd",
-    "settlement": "usd-coin"
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "NEAR/USD": {
     "exchange": "perp",
     "base": "near",
     "quote": "usd",
-    "settlement": "usd-coin"
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "OKB/USD": {
     "exchange": "perp",
     "base": "okb",
     "quote": "usd",
-    "settlement": "usd-coin"
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "ONDO/USD": {
     "exchange": "perp",
     "base": "ondo",
     "quote": "usd",
-    "settlement": "usd-coin"
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "OP/USD": {
     "exchange": "perp",
     "base": "optimism",
     "quote": "usd",
-    "settlement": "usd-coin"
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "ORDI/USD": {
     "exchange": "perp",
     "base": "ordi",
     "quote": "usd",
-    "settlement": "usd-coin"
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "PENDLE/USD": {
     "exchange": "perp",
     "base": "pendle",
     "quote": "usd",
-    "settlement": "usd-coin"
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "PENGU/USD": {
     "exchange": "perp",
     "base": "pudgy-penguins",
     "quote": "usd",
-    "settlement": "usd-coin"
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "PEPE/USD": {
     "exchange": "perp",
     "base": "pepe",
     "quote": "usd",
-    "settlement": "usd-coin"
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "POL/USD": {
     "exchange": "perp",
     "base": "polygon",
     "quote": "usd",
-    "settlement": "usd-coin"
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "PUMP/USD": {
     "exchange": "perp",
     "base": "pump",
     "quote": "usd",
-    "settlement": "usd-coin"
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "QQQ/USD": {
     "exchange": "perp",
     "base": "invesco-qqq",
     "quote": "usd",
-    "settlement": "usd-coin"
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "RENDER/USD": {
     "exchange": "perp",
     "base": "render",
     "quote": "usd",
-    "settlement": "usd-coin"
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "S/USD": {
     "exchange": "perp",
     "base": "sonic",
     "quote": "usd",
-    "settlement": "usd-coin"
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "SEI/USD": {
     "exchange": "perp",
     "base": "sei",
     "quote": "usd",
-    "settlement": "usd-coin"
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "SHIB/USD": {
     "exchange": "perp",
     "base": "shiba-inu",
     "quote": "usd",
-    "settlement": "usd-coin"
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "SILVER/USD": {
     "exchange": "perp",
     "base": "silver",
     "quote": "usd",
-    "settlement": "usd-coin"
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "SKY/USD": {
     "exchange": "perp",
     "base": "sky",
     "quote": "usd",
-    "settlement": "usd-coin"
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "SOL/USD": {
     "exchange": "perp",
     "base": "solana",
     "quote": "usd",
-    "settlement": "usd-coin"
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "SPCX/USD": {
     "exchange": "perp",
     "base": "spacex",
     "quote": "usd",
-    "settlement": "usd-coin"
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "SPX6900/USD": {
     "exchange": "perp",
     "base": "spx6900",
     "quote": "usd",
-    "settlement": "usd-coin"
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "SPY/USD": {
     "exchange": "perp",
     "base": "spdr-sp500-etf-trust",
     "quote": "usd",
-    "settlement": "usd-coin"
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "STX/USD": {
     "exchange": "perp",
     "base": "stacks",
     "quote": "usd",
-    "settlement": "usd-coin"
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "SUI/USD": {
     "exchange": "perp",
     "base": "sui",
     "quote": "usd",
-    "settlement": "usd-coin"
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "SYRUP/USD": {
     "exchange": "perp",
     "base": "syrup",
     "quote": "usd",
-    "settlement": "usd-coin"
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "TAO/USD": {
     "exchange": "perp",
     "base": "bittensor",
     "quote": "usd",
-    "settlement": "usd-coin"
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "TIA/USD": {
     "exchange": "perp",
     "base": "celestia",
     "quote": "usd",
-    "settlement": "usd-coin"
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "TRUMP/USD": {
     "exchange": "perp",
     "base": "official-trump",
     "quote": "usd",
-    "settlement": "usd-coin"
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "TRX/USD": {
     "exchange": "perp",
     "base": "tron",
     "quote": "usd",
-    "settlement": "usd-coin"
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "UNI/USD": {
     "exchange": "perp",
     "base": "uniswap",
     "quote": "usd",
-    "settlement": "usd-coin"
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "VIRTUAL/USD": {
     "exchange": "perp",
     "base": "virtuals-protocol",
     "quote": "usd",
-    "settlement": "usd-coin"
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "VVV/USD": {
     "exchange": "perp",
     "base": "venice-token",
     "quote": "usd",
-    "settlement": "usd-coin"
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "WIF/USD": {
     "exchange": "perp",
     "base": "dogwifcoin",
     "quote": "usd",
-    "settlement": "usd-coin"
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "WLD/USD": {
     "exchange": "perp",
     "base": "worldcoin",
     "quote": "usd",
-    "settlement": "usd-coin"
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "WLFI/USD": {
     "exchange": "perp",
     "base": "world-liberty-financial",
     "quote": "usd",
-    "settlement": "usd-coin"
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "WTIOIL/USD": {
     "exchange": "perp",
     "base": "west-texas-intermediate",
     "quote": "usd",
-    "settlement": "usd-coin"
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "XAUT.v2/USD": {
     "exchange": "perp",
     "base": "tether-gold",
     "quote": "usd",
-    "settlement": "usd-coin"
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "XLM/USD": {
     "exchange": "perp",
     "base": "stellar",
     "quote": "usd",
-    "settlement": "usd-coin"
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "XMR/USD": {
     "exchange": "perp",
     "base": "monero",
     "quote": "usd",
-    "settlement": "usd-coin"
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "XPL/USD": {
     "exchange": "perp",
     "base": "plasma",
     "quote": "usd",
-    "settlement": "usd-coin"
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "XRP/USD": {
     "exchange": "perp",
     "base": "xrp",
     "quote": "usd",
-    "settlement": "usd-coin"
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "ZEC/USD": {
     "exchange": "perp",
     "base": "zcash",
     "quote": "usd",
-    "settlement": "usd-coin"
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "ZORA/USD": {
     "exchange": "perp",
     "base": "zora",
     "quote": "usd",
-    "settlement": "usd-coin"
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "ZRO/USD": {
     "exchange": "perp",
     "base": "layer-zero",
     "quote": "usd",
-    "settlement": "usd-coin"
+    "settlement": "usd-coin",
+    "delisted": true
   },
   "arbitrum-arb:0x672fEA44f4583DdaD620d60C1Ac31021F47558Cb": {
     "exchange": "arbitrum-arb",
