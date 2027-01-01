@@ -184,3 +184,15 @@ IDs untranslated until the actual project has its own verified Catalogue identit
 
 The [Kraken Spot qualification report](reports/kraken-spot-2026-09-19.md) records
 the verified additions and remaining gaps.
+
+## MEXC used `SPONGE` for two tokens
+
+The ticker first named `sponge` on Polygon (`0x53dF3254…`, supply 150 billion).
+MEXC ended support for it on 9 September 2024
+([notice](https://www.mexc.com/support/articles/17827791518443)), then reused the
+ticker in July 2025 for Sponge Bob on BNB Chain
+(`0x03BFB0F2536E82569D1DC54f0d1cB36A57105eC6`, supply 420 quadrillion,
+[notice](https://www.mexc.com/support/articles/17827791525360)).
+
+A translation has no dates, so either mapping prices the other token's records
+wrongly, by many orders of magnitude. The ticker is left **unmapped** on MEXC.
