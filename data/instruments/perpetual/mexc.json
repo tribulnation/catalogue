@@ -6578,5 +6578,19 @@
     "quote": "tether",
     "settlement": "tether",
     "url": "https://www.mexc.com/futures/KNTQ_USDT"
+  },
+  "PAL_USDT": {
+    "exchange": "perp",
+    "base": "palio",
+    "quote": "tether",
+    "settlement": "tether",
+    "delisted": true
+  },
+  "XO_USDT": {
+    "exchange": "perp",
+    "base": "xociety",
+    "quote": "tether",
+    "settlement": "tether",
+    "delisted": true
   }
 }
